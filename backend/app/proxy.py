@@ -25,7 +25,7 @@ from starlette.requests import HTTPConnection
 from websockets.asyncio.client import ClientConnection, connect
 from websockets.exceptions import ConnectionClosed, InvalidHandshake
 
-from .rtc import SIGNALING, GuestSignaling
+from .rtc import SIGNALING, GuestSignaling, home_address, reveal
 from .security import COOKIE, hash_token, same_origin, user_for_token
 from .sessions import PlaySession, Stream
 
@@ -207,6 +207,14 @@ def _may_send(message: str, slot: int) -> bool:
 Filter = Callable[[str | bytes], str | bytes | None]
 
 
+def _revealing(allow: Filter | None, address: str) -> Filter:
+    def passed(data: str | bytes) -> str | bytes | None:
+        data = allow(data) if allow else data
+        return reveal(data, address) if isinstance(data, str) else data
+
+    return passed
+
+
 def _guest_filter(slot: int, signaling: bool) -> Filter:
     if signaling:
         allow = GuestSignaling(slot).allow
@@ -260,21 +268,23 @@ async def proxy_ws(ws: WebSocket, slug: str, path: str):
         return
 
     session, stream = opened
-    target, allow = _target(ws), None
-    if session.shares:
-        signaling = _plain(path) in SIGNALING
+    target, allow, guest = _target(ws), None, session.shares
+    signaling = _plain(path) in SIGNALING
+    if guest:
         allow = _guest_filter(stream.slot, signaling)
-    if session.shares and signaling:
+    if signaling and (address := home_address(ws.client.host if ws.client else None)):
+        allow = _revealing(allow, address)
+    if guest and signaling:
         target = f"/play/{session.stream_slug}/api/webrtc/signaling"
-    elif session.shares:
+    elif guest:
         target = f"/play/{session.stream_slug}/api/websockets?role=viewer" + (f"&slot={stream.slot}" if stream.slot else "")
     try:
-        await _relay(ws, session.stream_slug, target, stream, allow)
+        await _relay(ws, session.stream_slug, target, stream, allow, guest)
     finally:
         state.sessions.close_stream(session, stream)
 
 
-async def _relay(ws: WebSocket, slug: str, target: str, stream: Stream, allow: Filter | None) -> None:
+async def _relay(ws: WebSocket, slug: str, target: str, stream: Stream, allow: Filter | None, guest: bool) -> None:
     headers = _forwarded(ws)
     if cookies := _cookies(ws):
         headers["cookie"] = cookies
@@ -302,7 +312,7 @@ async def _relay(ws: WebSocket, slug: str, target: str, stream: Stream, allow: F
         await ws.accept(subprotocol=upstream.subprotocol)
         tasks = [
             asyncio.create_task(_browser_to_game(ws, upstream, stream, allow)),
-            asyncio.create_task(_game_to_browser(ws, upstream, stream, allow is not None)),
+            asyncio.create_task(_game_to_browser(ws, upstream, stream, guest)),
             asyncio.create_task(stream.closed.wait()),
         ]
         done, _ = await asyncio.wait(tasks, return_when=asyncio.FIRST_COMPLETED)

@@ -7,7 +7,7 @@ import stat
 import httpx
 import pytest
 from app.config import Settings
-from app.rtc import GuestSignaling
+from app.rtc import GuestSignaling, home_address, reveal
 from pydantic import ValidationError
 from test_new_consoles import env_of, games, play  # noqa: F401
 from test_rooms import room, seats, views, watch  # noqa: F401
@@ -107,6 +107,33 @@ def test_a_guest_cannot_choose_who_they_are():
     # The connection of one seat cannot be carried on from another.
     keys = {GuestSignaling(n).allow("HELLO client " + json.dumps(HELLO)) for n in (2, 2, 3)}
     assert len(keys) == 2
+
+
+def test_home_addresses():
+    for client, address in {
+        "192.168.1.20": "192.168.1.20", "10.0.0.5": "10.0.0.5", "::ffff:192.168.1.20": "192.168.1.20", "100.101.2.3": "100.101.2.3",
+        "127.0.0.1": None, "8.8.8.8": None, "fd00::1": None, "testclient": None, "": None, None: None,
+    }.items():  # fmt: skip
+        assert home_address(client) == address, client
+    name = "00591be6-b8c5-4496-bdb5-c583a6d67fcc.local"
+    line = 'server-1 {"ice": {"candidate": "candidate:1 1 udp 2113937151 %s 59152 typ host"}}'
+    assert reveal(line % name, "192.168.1.20") == line % "192.168.1.20"
+    assert reveal(line % name, None) == line % name
+    for other in ("203.0.113.9", "printer.local", f"x.{name}", f"{name}.example"):
+        assert reveal(line % other, "192.168.1.20") == line % other
+
+
+@pytest.mark.parametrize("who", ["ana", "bob"])
+async def test_players_at_home_are_reached_directly(portal, rtc_room, selkies, who):  # noqa: F811
+    """Behind a reverse proxy too, which tells the player's address."""
+    headers = {"Cookie": "; ".join(f"{k}={v}" for k, v in rtc_room[who].cookies.items()), "X-Forwarded-For": "192.168.1.20"}
+    ice = 'server-1 {"ice": {"candidate": "candidate:1 1 udp 1 %s 5 typ host"}}'
+    url = f"ws://127.0.0.1:{portal.port}/play/{who}/api/webrtc/signaling/"
+    async with connect(url, origin=portal.url, additional_headers=headers, proxy=None) as ws:
+        await ws.send("HELLO client " + json.dumps(HELLO))
+        await asyncio.wait_for(ws.recv(), 5)
+        await ws.send(ice % "00591be6-b8c5-4496-bdb5-c583a6d67fcc.local")
+        assert await asyncio.wait_for(ws.recv(), 5) == ice % "192.168.1.20"
 
 
 async def test_containers_without_turn_stay_on_websockets(portal, docker, settings, games, container):  # noqa: F811

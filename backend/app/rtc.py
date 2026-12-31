@@ -8,12 +8,36 @@ refuses all other input, and drops the connection as soon as the portal closes t
 """
 
 import hashlib
+import ipaddress
 import json
+import re
 
 # Under /play/<slug>/. Both are the same to Selkies.
 SIGNALING = {"api/ws", "api/webrtc/signaling"}
 # What a guest's page may tell about itself. The rest is about who it is, or about the host's screen.
 ABOUT = ("client_tab_id", "cc_start_kbps", "fullcolor_codecs", "tenbit_codecs")
+# What browsers call themselves instead of telling their address in the home network.
+HIDDEN = re.compile(r"(?<![\w.-])[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}\.local(?![\w.-])", re.I)
+
+
+def home_address(client: str | None) -> str | None:
+    """The address of a player in the same private network as the server."""
+    try:
+        address = ipaddress.ip_address(client or "")
+    except ValueError:
+        return None
+    address = getattr(address, "ipv4_mapped", None) or address
+    usable = address.version == 4 and not (address.is_global or address.is_loopback or address.is_unspecified or address.is_multicast)
+    return str(address) if usable else None
+
+
+def reveal(message: str, address: str | None) -> str:
+    """Puts the player's address in the place of the hidden one.
+
+    Selkies looks such names up by multicast, which does not leave Docker's network. The container
+    could then never reach a player at home, whose stream would take the TURN server on the internet.
+    """
+    return HIDDEN.sub(address, message) if address and ".local" in message else message
 
 
 def ice_config(servers: list[dict]) -> str:
