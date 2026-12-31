@@ -388,6 +388,13 @@ Running games survive a portal restart. The latest emulator images are fetched w
 
 ## Licences
 
+Emu-Portal's own code is free to use, change and share under the [MIT licence](LICENSE). That does not cover the work of others, which keeps its own terms:
+
+- **Game tables:** some of the `.tsv` files in `backend/app` contain data from other projects. The source, and the licence where there is one, is at the top of each file and below.
+- **The Docker image you build** also contains emulators. Most are under the GPL, and Snes9x and Genesis Plus GX only allow **non-commercial** use. Keep to their terms if you pass a built image on.
+
+The details:
+
 - The portal's image includes EmulatorJS and its melonDS core, unmodified, under the GPL-3.0. The licence is at `/player/emulatorjs-4.2.3/LICENSE`. Source: [EmulatorJS](https://github.com/EmulatorJS/EmulatorJS) and [its melonDS core](https://github.com/EmulatorJS/melonDS).
 - More cores for the browser, also unmodified: [Mupen64Plus-Next](https://github.com/EmulatorJS/mupen64plus-libretro-nx), [PCSX ReARMed](https://github.com/libretro/pcsx_rearmed) [Gambatte](https://github.com/libretro/gambatte-libretro), [FCEUmm](https://github.com/libretro/libretro-fceumm), [Stella 2014](https://github.com/libretro/stella2014-libretro), [a5200](https://github.com/libretro/a5200), [ProSystem](https://github.com/libretro/prosystem-libretro), [Virtual Jaguar](https://github.com/libretro/virtualjaguar-libretro) and the Beetle cores for the Virtual Boy, TurboGrafx-16, Neo Geo Pocket and WonderSwan (GPL), [Handy](https://github.com/libretro/libretro-handy) (zlib), [Genesis Plus GX](https://github.com/libretro/Genesis-Plus-GX) (**non-commercial** only), [mGBA](https://github.com/mgba-emu/mgba) (MPL-2.0), and [Azahar](https://github.com/rom-weaver/azahar), release `emulatorjs-2127.1.1-rw11` (GPL-3.0).
 - For RetroArch it includes [gpSP](https://github.com/libretro/gpsp), [Mupen64Plus-Next](https://github.com/libretro/mupen64plus-libretro-nx) and [PCSX ReARMed](https://github.com/libretro/pcsx_rearmed), all GPL-2.0, built from the commits named in the Dockerfile. `controllers/controllers.c` is added to Mupen64Plus-Next, PCSX ReARMed and the server's Snes9x, to plug in controllers while a game runs, and `controllers/playstation.c` to PCSX ReARMed, to change discs. Their licences are next to them in `/app/cores`.
