@@ -6,6 +6,7 @@ and only the stream of that person connects again.
 """
 
 import logging
+import time
 
 from .sessions import PlayError, PlaySession, SessionManager
 
@@ -30,6 +31,7 @@ class Rooms:
     def _place(self, session: PlaySession, slot: int) -> None:
         """Slot 0 is a spectator's."""
         session.spectator, session.slot, session.wants = slot == 0, slot, None
+        session.last_active = time.monotonic()
         self.manager._cut(session, code=1012)  # it comes back by itself, with the new role
 
     def _done(self) -> None:

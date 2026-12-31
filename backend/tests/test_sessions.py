@@ -8,6 +8,7 @@ import pytest
 from app.consoles import CONSOLES
 from app.models import utcnow
 from app.orchestrator import OrchestratorError
+from app.sessions import Stream
 
 
 async def test_create_payload(portal, docker):
@@ -117,22 +118,65 @@ async def test_first_launch_pulls_the_image(portal, docker):
 
 
 async def test_reaper(portal, docker, settings):
-    ana, bob = await portal.player("ana"), await portal.player("bob")
-    await portal.play(ana, "ana")
+    bob = await portal.player("bob")
     await portal.play(bob, "bob")
-    old = time.monotonic() - settings.idle_timeout_minutes * 60 - 1
-    portal.sessions.sessions["ana"].last_active = old
-    portal.sessions.sessions["bob"].last_active = old
-    portal.sessions.sessions["bob"].streams.add(object())  # still watching
     await portal.sessions.reap()
-    portal.sessions.sessions["bob"].streams.clear()
-    portal.sessions.sessions["bob"].last_active = time.monotonic()
     assert list(portal.sessions.sessions) == ["bob"]
     docker.containers["emu-portal-user-bob"]["State"]["Status"] = "exited"  # crashed
     docker.add("emu-portal-user-old", {"emu-portal.managed": "true", "emu-portal.user": "old"})
     await portal.sessions.reap()
     assert not portal.sessions.sessions and not docker.containers
     assert portal.sessions.errors["bob"]
+
+
+async def test_inactive_players(portal, docker):
+    manager = portal.sessions
+    ana, bob = await portal.player("ana"), await portal.player("bob")
+    await portal.play(ana, "ana")
+    await portal.play(bob, "bob")
+
+    def away(slug, minutes):
+        manager.sessions[slug].last_active = time.monotonic() - minutes * 60
+
+    async def left(c, slug):
+        return next(s["closes_in"] for s in (await c.get("/api/sessions")).json()["sessions"] if s["slug"] == slug)
+
+    manager.sessions["ana"].streams.add(Stream("token"))  # an open page alone does not count
+    away("ana", 12.9)
+    await manager.close_inactive()
+    assert await left(ana, "ana") is None
+    seen = portal.app.state.hub.version
+    away("ana", 14)
+    await manager.close_inactive()
+    assert 58 <= await left(ana, "ana") <= 60 and await left(bob, "ana") is None and portal.app.state.hub.version > seen
+    assert (await ana.post("/api/sessions/active")).status_code == 204
+    assert await left(ana, "ana") is None
+    away("ana", 15.1)
+    await manager.close_inactive()
+    assert list(manager.sessions) == ["bob"] and list(docker.containers) == ["emu-portal-user-bob"]
+    snap = (await ana.get("/api/sessions")).json()
+    assert snap["error"] == "Your game was closed because you were inactive for 15 minutes."
+    assert (await ana.post("/api/sessions/active")).status_code == 204  # late, and harmless
+    assert (await portal.client().post("/api/sessions/active")).status_code == 401
+
+
+async def test_admins_set_the_time(portal, settings):
+    manager = portal.sessions
+    c, bob = await portal.login(), await portal.player("bob")
+    path = "/api/admin/idle-timeout"
+    assert (await bob.put(path, json={"minutes": 5})).status_code == 403
+    for wrong in (0, -1, 1441, 2.5, None):
+        assert (await c.put(path, json={"minutes": wrong})).status_code == 422
+    await portal.play(bob, "bob")
+    manager.sessions["bob"].last_active -= 10 * 60
+    assert (await c.put(path, json={"minutes": 5})).status_code == 204
+    assert (await c.get("/api/admin/status")).json()["idle_timeout_minutes"] == 5
+    await manager.close_inactive()  # warned first, although 10 minutes have gone
+    snap = (await bob.get("/api/sessions")).json()["sessions"]
+    assert 115 <= snap[0]["closes_in"] <= 120
+    manager.idle_minutes = settings.idle_timeout_minutes
+    await manager.load_idle()  # as after a restart
+    assert manager.idle_minutes == 5
 
 
 async def test_reconcile(portal, docker):

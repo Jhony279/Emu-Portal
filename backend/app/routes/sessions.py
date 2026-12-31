@@ -140,6 +140,12 @@ async def play_offline(game_id: int, body: PlayOffline, request: Request, user: 
     return Response(save, media_type="application/octet-stream", headers=headers)
 
 
+@router.post("/sessions/active", status_code=204)
+async def active(request: Request, user: CurrentUser):
+    """The player's page sends this while they press something. With WebRTC, their input does not pass through here."""
+    request.app.state.sessions.active(user.storage_slug)
+
+
 @router.post("/sessions/party", status_code=204)
 async def change_party(body: PartyChange, request: Request, user: CurrentUser):
     try:

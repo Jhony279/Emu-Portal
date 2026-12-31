@@ -106,6 +106,7 @@ def create_app(settings: Settings | None = None, background: bool = True) -> Fas
             folder.mkdir(parents=True, exist_ok=True)
         await state.db.create()
         await state.library.load_imports()
+        await state.sessions.load_idle()
         await bootstrap_admin(state.db, settings)
         tasks = []
         if background:

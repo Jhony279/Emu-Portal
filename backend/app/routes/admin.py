@@ -32,6 +32,10 @@ class UserChange(BaseModel):
     is_admin: bool | None = None
 
 
+class IdleTimeout(BaseModel):
+    minutes: int = Field(ge=1, le=1440)
+
+
 def view(user: User) -> dict:
     return {
         "id": user.id,
@@ -209,6 +213,11 @@ async def rescan(request: Request):
         raise HTTPException(409, str(e)) from e
 
 
+@router.put("/idle-timeout", status_code=204)
+async def idle_timeout(body: IdleTimeout, request: Request):
+    await request.app.state.sessions.set_idle(body.minutes)
+
+
 @router.get("/status")
 async def status(request: Request, db: DB):
     state = request.app.state
@@ -228,6 +237,6 @@ async def status(request: Request, db: DB):
         "blocked": state.sessions.blocked,
         "pulling": state.sessions.pulling,
         "images": state.settings.images,
-        "idle_timeout_minutes": state.settings.idle_timeout_minutes,
+        "idle_timeout_minutes": state.sessions.idle_minutes,
         "max_sessions": state.settings.max_concurrent_containers,
     }

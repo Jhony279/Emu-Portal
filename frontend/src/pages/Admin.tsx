@@ -106,9 +106,7 @@ function Containers() {
                   <td className="whitespace-nowrap">
                     {c.status !== "running"
                       ? c.status
-                      : c.streams > 0
-                        ? "Connected"
-                        : `Idle ${Math.floor((c.idle_seconds ?? 0) / 60)} min`}
+                      : `${c.streams > 0 ? "Connected" : "Page closed"}${(c.idle_seconds ?? 0) >= 60 ? `, inactive ${Math.floor(c.idle_seconds! / 60)} min` : ""}`}
                   </td>
                   <td className="text-right">
                     <button
@@ -137,6 +135,40 @@ function found(games: string[]): string {
   if (games.length === 0) return "No new games found.";
   const names = games.length > 12 ? [...games.slice(0, 10), `${games.length - 10} more`] : games;
   return `${games.length} new ${games.length === 1 ? "game" : "games"}: ${new Intl.ListFormat("en").format(names)}.`;
+}
+
+function IdleTimeout({ minutes, onSaved }: { minutes: number; onSaved: () => unknown }) {
+  const [draft, setDraft] = useState<string | null>(null);
+  const { busy, error, run } = useAction();
+  const save = async (e: FormEvent) => {
+    e.preventDefault();
+    const done = await run("idle", async () => {
+      await api("/admin/idle-timeout", "PUT", { minutes: Number(draft) });
+      await onSaved();
+    });
+    if (done) setDraft(null);
+  };
+  return (
+    <section aria-labelledby="idle" className="card md:col-span-2">
+      <h2 id="idle" className="mb-3 text-[17px] font-semibold">
+        Inactive players
+      </h2>
+      <form onSubmit={(e) => void save(e)} className="flex flex-wrap items-center gap-3 text-sm">
+        <label className="flex items-center gap-3">
+          Close a game after
+          <input type="number" className="field w-24!" required min={1} max={1440} step={1} value={draft ?? minutes} onChange={(e) => setDraft(e.target.value)} />
+          minutes without input
+        </label>
+        <button className="btn btn-primary" disabled={busy !== null || draft === null || Number(draft) === minutes}>
+          Save
+        </button>
+      </form>
+      {error && <p role="alert" className="mt-3 text-sm text-bad">{error}</p>}
+      <p className="mt-3 text-xs text-dim">
+        Players are warned first, for up to two minutes. Spectators and offline play are not affected. A new time counts at once, also for games that are running.
+      </p>
+    </section>
+  );
 }
 
 function System() {
@@ -203,12 +235,12 @@ function System() {
             : "DS games still run on melonDS's built-in BIOS. DS Download Play needs all three, placed in the bios folder of the data directory."}
         </p>
       </section>
+      <IdleTimeout minutes={data.idle_timeout_minutes} onSaved={reload} />
       <section className="text-sm text-dim md:col-span-2">
         {data.blocked && <Notice tone="bad">Launches are disabled: {data.blocked}</Notice>}
         <p className="mt-2">
           {new Intl.ListFormat("en").format(data.images)}
-          {data.pulling ? " (downloading)" : ""}. Up to {data.max_sessions} games at once, stopped after{" "}
-          {data.idle_timeout_minutes} idle minutes.
+          {data.pulling ? " (downloading)" : ""}. Up to {data.max_sessions} games at once.
         </p>
       </section>
     </div>

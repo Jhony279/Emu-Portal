@@ -11,6 +11,8 @@ import { partyOf } from "../components/Party";
 import RoomPanel, { SwapRequests } from "../components/RoomPanel";
 import ControlsModal from "../components/ControlsModal";
 import TouchLayer from "../components/TouchLayer";
+import InactiveWarning from "../components/InactiveWarning";
+import { useActivity } from "../activity";
 import { useConnection } from "../connection";
 import { attachPads } from "../pad";
 import { setTransport } from "../peer";
@@ -70,6 +72,7 @@ export default function SessionPage({ portal }: { portal: Portal }) {
     reload: () => setOpened((n) => n + 1),
     fallBack: () => void api("/sessions/fallback", "POST").catch(() => {}), // tried again if it stays away
   });
+  const watchInput = useActivity(running && !spectator, mine?.closes_in != null, frame);
   // Before the frame's page runs.
   useLayoutEffect(() => {
     if (running && mine) setTransport(me.slug, mine.transport);
@@ -197,6 +200,7 @@ export default function SessionPage({ portal }: { portal: Portal }) {
           </div>
         </div>
       )}
+      {mine.closes_in !== null && <InactiveWarning mine={mine} />}
       <SwapRequests portal={portal} mine={mine} />
       {mine.host_left && (
         <div role="alert" className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-line bg-panel px-3 py-2 text-sm">
@@ -244,6 +248,7 @@ export default function SessionPage({ portal }: { portal: Portal }) {
               allow="autoplay; fullscreen; gamepad; microphone; clipboard-read; clipboard-write; keyboard-map"
               className="size-full border-0"
               onLoad={(e) => {
+                watchInput(e.currentTarget.contentWindow); // before attachPads, which keeps some keys to itself
                 attachPads(e.currentTarget, {
                   platform: mine.platform,
                   keyboard: shares || mine.platform === "3ds" || mine.platform === "wii",

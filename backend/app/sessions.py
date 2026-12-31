@@ -21,7 +21,7 @@ from .consoles import PSX, Console, console_of
 from .db import Database
 from .events import EventHub
 from .library import lookup, rom_file, save_name, title_of
-from .models import Game, Play, User, utcnow
+from .models import Game, Meta, Play, User, utcnow
 from .orchestrator import SHARED_PLAYERS, Orchestrator, OrchestratorError
 from .savefile import SaveError
 from .seeder import LaunchOptions
@@ -33,6 +33,7 @@ T = TypeVar("T")
 # How long to start someone's games with WebSockets after WebRTC did not get through to them.
 WITHOUT_WEBRTC = 3600
 MAX_SPECTATORS = 8  # of one player: each gets a stream of their own from the server
+IDLE = "idle_minutes"  # in the meta table
 
 
 class PlayError(Exception):
@@ -62,7 +63,9 @@ class PlaySession:
     status: str = "starting"  # starting | running | stopping
     detail: str = ""
     streams: set[Stream] = field(default_factory=set)
+    # Players: their last input, as their page tells. Spectators: when they closed the page.
     last_active: float = field(default_factory=time.monotonic)
+    warned: bool = False  # this game is about to close
     options: LaunchOptions = LaunchOptions()
     user_id: int | None = None
     title: str = ""  # shared by all versions of the game
@@ -107,7 +110,8 @@ class PlaySession:
 
     @property
     def idle_seconds(self) -> float:
-        return 0.0 if self.streams else time.monotonic() - self.last_active
+        # Those who only watch have nothing to press.
+        return 0.0 if self.spectator and self.streams else time.monotonic() - self.last_active
 
 
 class SessionManager:
@@ -118,6 +122,7 @@ class SessionManager:
         self.blocked: str | None = "Emu-Portal is still connecting to Docker"
         self.reconciled = False  # until then a game may be running that we do not know of
         self.pulling = False
+        self.idle_minutes = settings.idle_timeout_minutes  # or what an admin chose since
         self._locks: defaultdict[str, asyncio.Lock] = defaultdict(asyncio.Lock)
         self._slot_locks: defaultdict[str, asyncio.Lock] = defaultdict(asyncio.Lock)
         self._switch_locks: defaultdict[str, asyncio.Lock] = defaultdict(asyncio.Lock)
@@ -791,13 +796,13 @@ class SessionManager:
             return None
         stream = Stream(token_hash, session.slot)
         session.streams.add(stream)
-        session.last_active = time.monotonic()
         self.hub.notify()
         return session, stream
 
     def close_stream(self, session: PlaySession, stream: Stream) -> None:
         session.streams.discard(stream)
-        session.last_active = time.monotonic()
+        if session.spectator:
+            session.last_active = time.monotonic()
         self.hub.notify()
 
     def _cut(self, session: PlaySession, token_hash: str | None = None, code: int = 1008) -> None:
@@ -811,18 +816,65 @@ class SessionManager:
         if session := self.sessions.get(slug):
             self._cut(session, token_hash)
 
+    # --- inactive players --------------------------------------------------------------
+
+    async def load_idle(self) -> None:
+        async with self.db.session() as db:
+            if meta := await db.get(Meta, IDLE):
+                self.idle_minutes = float(meta.value)
+
+    async def set_idle(self, minutes: int) -> None:
+        async with self.db.session() as db:
+            await db.merge(Meta(key=IDLE, value=str(minutes)))
+            await db.commit()
+        self.idle_minutes = float(minutes)
+        # With less time than before, nobody is closed without the warning.
+        latest = time.monotonic() - minutes * 60 + self._warning
+        for session in self.sessions.values():
+            session.last_active = max(session.last_active, latest)
+        self.hub.notify()
+
+    @property
+    def _warning(self) -> float:
+        """How many seconds before the end players are asked whether they are still there."""
+        return min(120.0, self.idle_minutes * 30)
+
+    def active(self, slug: str) -> None:
+        """This player has just pressed something."""
+        if session := self.sessions.get(slug):
+            session.last_active = time.monotonic()
+            self._warn()
+
+    def _closes_in(self, session: PlaySession) -> float:
+        # Friends who play on this console keep it running.
+        idle = min(s.idle_seconds for s in (session, *(g for g in self._guests(session) if g.shares)))
+        return self.idle_minutes * 60 - idle
+
+    def _warn(self) -> None:
+        changed = False
+        for session in self.sessions.values():
+            warned = session.status == "running" and self._closes_in(session) <= self._warning
+            changed |= warned != session.warned
+            session.warned = warned
+        if changed:
+            self.hub.notify()
+
+    async def close_inactive(self) -> None:
+        """Save and end the games of players who are away, so that others can have their place."""
+        self._warn()
+        for session in list(self.sessions.values()):
+            if self._live(session) and session.status == "running" and self._closes_in(session) < 0:
+                log.info("stopping %s after %g minutes without input", session.slug, self.idle_minutes)
+                await self.stop(session.slug)
+                if session.slug not in self.sessions:
+                    what = "Your game was closed" if session.keeps_save else "You left the game"
+                    self.errors[session.slug] = f"{what} because you were inactive for {self.idle_minutes:g} minutes."
+                    self.hub.notify()
+
     # --- housekeeping ------------------------------------------------------------------
 
     async def reap(self) -> None:
-        """Stop idle sessions and clear up containers that died or lost their session."""
-        limit = self.settings.idle_timeout_minutes * 60
-        for session in list(self.sessions.values()):
-            # Friends who play on this console keep it running.
-            idle = min(s.idle_seconds for s in (session, *(g for g in self._guests(session) if g.shares)))
-            if session.status == "running" and idle > limit:
-                log.info("stopping %s after %.0f idle minutes", session.slug, idle / 60)
-                await self.stop(session.slug)
-
+        """Clear up containers that died or lost their session."""
         containers = {m.slug: m for m in await asyncio.to_thread(self.docker.managed)}
         for session in list(self.sessions.values()):
             found = containers.get(session.slug)
@@ -889,6 +941,7 @@ class SessionManager:
                 "discs": s.options.discs,
                 "remote": s.options.remote,
                 "save": s.save if s.slug == slug else None,
+                "closes_in": max(0, round(self._closes_in(s))) if s.slug == slug and s.warned else None,
                 "relay": s.relay if s.slug == slug else False,
             }
 

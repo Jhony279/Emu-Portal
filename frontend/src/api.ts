@@ -166,6 +166,8 @@ export interface Session {
   remote: Remote | null;
   /** Which of the player's own saves it uses. Null for other players, and on a friend's console. */
   save: string | null;
+  /** Seconds until the game closes because this player is inactive. Null until shortly before, and for others. */
+  closes_in: number | null;
 }
 /** How to show a player. */
 export interface Person {

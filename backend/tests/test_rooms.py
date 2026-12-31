@@ -57,7 +57,7 @@ async def test_spectators_take_no_place(portal, docker, settings, room):
     # Nobody plays any more: a spectator does not keep the console running.
     for name in ("ana", "bob"):
         portal.sessions.sessions[name].last_active -= 10**6
-    await portal.sessions.reap()
+    await portal.sessions.close_inactive()
     assert not portal.sessions.sessions and portal.sessions.errors["cat"] == "ana has ended the game."
 
 

@@ -225,7 +225,7 @@ async def test_guests_only_get_a_controller(portal, games, selkies):
         assert await ws.recv() == "hello"
         # A friend who plays keeps the console running, even if the host has closed the page.
         portal.sessions.sessions["ana"].last_active = time.monotonic() - 10**6
-        await portal.sessions.reap()
+        await portal.sessions.close_inactive()
         assert set(portal.sessions.sessions) == {"ana", "bob"}
         # And is cut off with it.
         assert (await ana.post("/api/sessions/stop")).status_code == 204

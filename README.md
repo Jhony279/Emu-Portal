@@ -351,7 +351,10 @@ HOST_DATA_PATH/
 - Back up `HOST_DATA_PATH`. Players can pick games and download those saves from **Saves**. One save downloads as a single file, several as a zip.
 - Save inside the game first. Stopping a session writes the last in-game save to disk, but does not create one.
 - Always stop games through the portal. It asks the emulator to save and quit first, which a plain `docker stop` does not do reliably.
-- A session with no open stream for `IDLE_TIMEOUT_MINUTES` is saved and stopped.
+- **Inactive players:** a game on the server is stopped after 15 minutes without input from its player: no key, mouse, touch or controller. The page warns them for the last two minutes, and any input keeps the game open. What they saved inside the game is kept, and the rest is lost, as with **Stop & save**. Admins change the time under **Admin > Inactive players**, from 1 to 1440 minutes. `IDLE_TIMEOUT_MINUTES` is only the value until then.
+  - Friends who play on a host's console keep it running while the host is away. A friend who is away leaves it, and their controller is free again.
+  - Spectators do not need to press anything, but do not keep a game running either.
+  - Having the game run while its page is closed counts as inactive.
 
 ## Updating
 
