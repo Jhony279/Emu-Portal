@@ -95,6 +95,10 @@ class Settings(BaseSettings):
     turn_username: str = ""
     turn_credential: str = ""
     stun_url: str = "stun:stun.l.google.com:19302"  # or off
+    # The server's address in the home network. Players there then connect to a UDP port of the
+    # server, one for each game from LAN_UDP_PORT on. Empty publishes no port. Needs TURN_URL.
+    lan_address: str = ""
+    lan_udp_port: int = Field(default=59000, ge=1024, le=65000)
     game_network: str = "emu_lan"
     max_concurrent_containers: int = Field(default=6, ge=1)
     container_memory_limit: str = "3g"
@@ -116,6 +120,12 @@ class Settings(BaseSettings):
     @field_validator("wfc_dns")
     @classmethod
     def _dns_address(cls, value: str) -> str:
+        value = value.strip().lower()
+        return "" if value in ("", "off", "none") else str(ipaddress.IPv4Address(value))
+
+    @field_validator("lan_address")
+    @classmethod
+    def _lan_address(cls, value: str) -> str:
         value = value.strip().lower()
         return "" if value in ("", "off", "none") else str(ipaddress.IPv4Address(value))
 

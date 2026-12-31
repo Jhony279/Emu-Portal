@@ -4,8 +4,11 @@ The methods block; callers run them in worker threads.
 """
 
 import logging
+import re
 import socket
+import threading
 import time
+from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
@@ -60,6 +63,7 @@ class Orchestrator:
     def __init__(self, settings: Settings, seeder: Seeder):
         self.settings, self.seeder = settings, seeder
         self._client: docker.DockerClient | None = None
+        self._port_lock = threading.Lock()
 
     @property
     def client(self) -> docker.DockerClient:
@@ -219,21 +223,55 @@ class Orchestrator:
         }
         if host:
             labels[LABEL + "host"] = host
-        try:
+
+        def run(port: int | None = None) -> None:
+            direct, more = {}, {}
+            if port:
+                # Nothing but WebRTC answers there, and only to who has the signaling, through the portal.
+                direct = {"SELKIES_WEBRTC_UDP_MUX_PORT": str(port), "SELKIES_WEBRTC_PUBLIC_IP": s.lan_address}
+                more = {"ports": {f"{port}/udp": port}}
             self.client.containers.run(
                 s.image_of(console),
                 name=container_name(slug),
                 detach=True,
                 network=s.game_network,
-                environment=environment,
-                labels=labels,
+                environment=environment | direct,
+                labels=labels | ({LABEL + "port": str(port)} if port else {}),
                 volumes=volumes,
                 devices=["/dev/dri:/dev/dri"] if s.enable_igpu else [],
                 shm_size="1g",
                 mem_limit=s.container_memory_limit,
+                **more,
             )
+
+        try:
+            if webrtc and s.lan_address:
+                self._run_with_port(slug, run)
+            else:
+                run()
         except (DockerException, RequestException) as e:
             raise OrchestratorError(f"Could not start the game: {_explain(e)}") from e
+
+    def _run_with_port(self, slug: str, run: Callable[..., None]) -> None:
+        """Starts a game with a UDP port of its own, or without one if there is none."""
+        s = self.settings
+        with self._port_lock:
+            containers = self.client.containers.list(all=True, filters={"label": LABEL + "managed=true"}, ignore_removed=True)
+            used = {c.labels.get(LABEL + "port") for c in containers}
+            for port in range(s.lan_udp_port, s.lan_udp_port + s.max_concurrent_containers):
+                if str(port) in used:
+                    continue
+                try:
+                    return run(port)
+                except APIError as e:
+                    # Another program has it. Docker has made the container by then.
+                    if not re.search(r"already allocated|already in use|failed to bind|ports are not available", _explain(e)) or "container name" in _explain(e):
+                        raise
+                    log.warning("UDP port %d is not free: %s", port, _explain(e))
+                    if container := self._get(slug):
+                        container.remove(force=True)
+        log.warning("%s: no free UDP port for the home network", slug)
+        run()
 
     def is_running(self, slug: str) -> bool:
         try:

@@ -22,6 +22,7 @@ class FakeDocker:
         self.creates: list[dict] = []
         self.has_image = True
         self.fail_start = False
+        self.taken_ports: set[str] = set()  # by other programs
         self.self_mounts: list[dict] | None = None
         self.clean_exit = True
         fake = self
@@ -86,6 +87,7 @@ class FakeDocker:
                 return h.reply(409, {"message": "name in use"})
             self.creates.append(body)
             self.add(name, body["Labels"], "created")
+            self.containers[name]["Ports"] = body["HostConfig"].get("PortBindings") or {}
             return h.reply(201, {"Id": name, "Warnings": []})
         if path == "/containers/json":
             return h.reply(200, [{"Id": n} for n in list(self.containers)])
@@ -106,6 +108,9 @@ class FakeDocker:
         if action == "start":
             if self.fail_start:
                 return h.reply(500, {"message": "error gathering device information: /dev/dri"})
+            for binding in (b for bs in c.get("Ports", {}).values() for b in bs):
+                if binding["HostPort"] in self.taken_ports:
+                    return h.reply(500, {"message": f"failed to bind host port 0.0.0.0:{binding['HostPort']}/udp: address already in use"})
             c["State"]["Status"] = "running"
             labels = c["Config"]["Labels"]
             self._autostart(labels["emu-portal.user"], console_of(labels["emu-portal.game"]).profile)

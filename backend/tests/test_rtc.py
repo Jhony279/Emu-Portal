@@ -109,6 +109,41 @@ def test_a_guest_cannot_choose_who_they_are():
     assert len(keys) == 2
 
 
+async def test_ports_for_players_at_home(portal, docker, settings, games, container):  # noqa: F811
+    async def start(name):
+        c = await portal.player(name)
+        await play(portal, c, name, 21)
+        body = docker.creates[-1]
+        env = env_of(body)
+        return c, body["HostConfig"].get("PortBindings") or {}, env.get("SELKIES_WEBRTC_UDP_MUX_PORT"), env.get("SELKIES_WEBRTC_PUBLIC_IP")
+
+    ana, ports, *env = await start("ana")
+    assert not ports and env == [None, None]  # not without the setting
+    settings.lan_address, settings.max_concurrent_containers = "192.168.1.10", 4
+    docker.taken_ports = {"59001"}
+    bob, ports, *env = await start("bob")
+    assert ports == {"59000/udp": [{"HostIp": "", "HostPort": "59000"}]} and env == ["59000", "192.168.1.10"]
+    _, ports, *env = await start("cat")  # one is a player's, and one another program's
+    assert list(ports) == ["59002/udp"] and env[0] == "59002"
+    assert {c["State"]["Status"] for c in docker.containers.values()} == {"running"}
+    await bob.post("/api/sessions/stop")
+    assert (await start("dan"))[2] == "59000"  # free again
+    docker.taken_ports |= {"59003"}
+    await ana.post("/api/sessions/stop")
+    _, ports, *env = await start("eve")
+    assert not ports and env[0] is None  # none left: the game starts all the same
+    settings.turn_url = ""
+    await ana.post("/api/sessions/stop")
+    assert not (await start("eve2"))[1]
+
+
+def test_the_home_address_setting():
+    assert Settings(admin_password="password1", lan_address=" 192.168.1.10 ", _env_file=None).lan_address == "192.168.1.10"
+    assert Settings(admin_password="password1", lan_address="off", _env_file=None).lan_address == ""
+    with pytest.raises(ValidationError):
+        Settings(admin_password="password1", lan_address="play.example.com", _env_file=None)
+
+
 def test_home_addresses():
     for client, address in {
         "192.168.1.20": "192.168.1.20", "10.0.0.5": "10.0.0.5", "::ffff:192.168.1.20": "192.168.1.20", "100.101.2.3": "100.101.2.3",
