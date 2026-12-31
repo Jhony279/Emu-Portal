@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<!-- Managed by Emu-Portal: window rules for the game container.
+     The game window gets no title bar. Dialogs keep theirs, because the LAN window
+     has to be dragged aside while playing. -->
+<labwc_config>
+  <applications>
+    <application type="normal">
+      <decor>no</decor>
+    </application>
+  </applications>
+</labwc_config>

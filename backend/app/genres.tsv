@@ -1,0 +1,155 @@
+# The genres of games that the other tables file badly, or do not know. The first one is the main
+# genre, whose row on the home page shows the game. The others are for the filter and the search.
+# Names are written as versions.file_key() makes them: lower case, no punctuation, and no the, a or an.
+# A * at the end stands for any ending. The longest name that fits counts.
+# name<tab>genres
+007 world is not enough	shooter
+1080 snowboarding	sports,racing
+aerostar	shooter
+arcade classic no 1*	shooter
+arcade classic no 2*	shooter
+arcade classic no 3*	shooter
+arcade classic no 4*	action
+asteroids*	shooter
+battle arena toshinden*	fighting
+battle unit zeoth	shooter
+blast corps	action,puzzle
+blues brothers 2000	platformer,action
+boxxle*	puzzle
+bugs bunny crazy castle*	puzzle,platformer
+bugs life	platformer,action
+bust move*	puzzle
+castlevania*	platformer,action
+centipede	shooter
+charlie blasts territory	puzzle
+cosmo tank	shooter
+crystal quest	action
+daffy duck	platformer,action
+dark rift	fighting
+dementium*	shooter,action
+diddy kong racing*	racing,adventure
+donald duck goin quackers	platformer,action
+doom*	shooter
+dragons lair legend	platformer,action
+dual heroes	fighting
+duck dodgers*	platformer,action
+ducktales*	platformer,action
+duke nukem*	shooter
+ecw*	sports,fighting
+fifa*	sports
+fighter destiny*	fighting
+fighters destiny*	fighting
+fist of north star	fighting
+frank thomas big hurt baseball	sports
+game boy camera*	
+game of harmony	puzzle
+gauntlet*	action,role-playing
+heiankyo alien	action
+humans	puzzle
+hunchback of notre dame 5 foolishly fun topsy turvy games	party
+hyper lode runner	puzzle,action
+iggys reckin balls	racing,platformer
+indiana jones and infernal machine	adventure,action
+infogenius*	educational
+international superstar soccer*	sports
+iron man x o manowar*	platformer,action
+kid dracula	platformer,adventure
+kid icarus*	platformer,action
+killer instinct*	fighting
+king of fighters*	fighting
+kirby canvas curse	platformer,puzzle
+kobe bryant*	sports
+kung fu master	beat 'em up
+legend of zelda*	adventure,action,role-playing
+lego star wars*	action,adventure,platformer
+lemmings*	puzzle,strategy
+lode runner*	puzzle,action
+magical tetris*	puzzle
+mario kart*	racing,party
+mario party*	party,board
+mazing tater	puzzle
+mega man 64	action,adventure,role-playing
+mega man 7	platformer,action
+mega man 8	platformer,action
+mega man battle network*	role-playing,strategy
+mega man legends*	action,adventure,role-playing
+mega man vii	platformer,action
+mega man x*	platformer,action
+metroid fusion	adventure,platformer
+metroid ii*	adventure,platformer
+metroid zero mission	adventure,platformer
+midways greatest arcade hits*	action
+mischief makers	platformer,action
+missile command	shooter
+mole mania	puzzle,action
+mortal kombat mythologies*	action,fighting
+mortal kombat*	fighting
+mulan	platformer,action
+mystical ninja starring goemon	adventure,action,platformer
+namco museum*	action
+nascar*	racing
+nba jam*	sports,action
+nba*	sports
+new tetris	puzzle
+nfl*	sports
+nhl*	sports
+olympic hockey*	sports
+pga*	sports
+pilotwings*	simulation
+pokemon blue*	role-playing,adventure
+pokemon crystal*	role-playing,adventure
+pokemon diamond*	role-playing,adventure
+pokemon emerald*	role-playing,adventure
+pokemon firered*	role-playing,adventure
+pokemon gold*	role-playing,adventure
+pokemon leafgreen*	role-playing,adventure
+pokemon pearl*	role-playing,adventure
+pokemon platinum*	role-playing,adventure
+pokemon red*	role-playing,adventure
+pokemon ruby*	role-playing,adventure
+pokemon sapphire*	role-playing,adventure
+pokemon silver*	role-playing,adventure
+pokemon stadium*	role-playing,strategy
+pokemon ultra*	role-playing,adventure
+pokemon yellow*	role-playing,adventure
+primal rage	fighting
+q billion	puzzle
+quake*	shooter
+r type*	shooter
+raging fighter	fighting
+rampage*	action
+rampart	strategy,puzzle
+rayman*	platformer,adventure
+road rash*	racing
+roadsters	racing
+rolans curse*	role-playing,action
+rugrats scavenger hunt	party,board
+sesame street*	educational
+shadowgate*	adventure,puzzle
+shanghai*	puzzle,board
+side pocket	sports
+snow brothers	platformer,action
+snowboard kids*	racing,sports
+solarstriker	shooter
+solomons club	puzzle
+sonic battle	fighting
+south park chefs luv shack	party,quiz
+star fox*	shooter
+street fighter*	fighting
+super mario kart	racing,party
+super metroid	adventure,platformer
+super street fighter*	fighting
+talespin	platformer,action
+tarzan*	platformer,adventure
+tecmo bowl	sports
+tetris*	puzzle
+tiggers honey hunt	platformer,action
+tonic trouble	platformer,adventure
+transformers beast wars*	fighting
+trax	shooter
+ultimate doom	shooter
+warioware*	party,action
+wave race*	racing
+wcw*	sports,fighting
+wwf*	sports,fighting
+zoop	puzzle

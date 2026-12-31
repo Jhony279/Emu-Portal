@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+/* Matches RomM's own dark interface: translucent surfaces over near-black, violet accents. */
+@theme {
+  --color-shell: #07070f;
+  --color-panel: #100c1c;
+  --color-raised: rgb(255 255 255 / 0.08);
+  --color-hover: rgb(255 255 255 / 0.14);
+  --color-line: rgb(255 255 255 / 0.13);
+  --color-ink: #ffffff;
+  --color-dim: rgb(255 255 255 / 0.66);
+  --color-brand: #7357dc;
+  --color-touch: #ad9dff;
+  --color-top: #e9b5a2;
+  --color-good: #4ade80;
+  --color-bad: #f98a8a;
+  --color-live: #dc2f45;
+  --color-cover: #1a1a2e;
+  --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, system-ui, "Inter", Roboto, sans-serif;
+  --shadow-cover: 0 8px 30px rgb(0 0 0 / 0.6);
+  --ease-glide: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scrollbar-color: color-mix(in srgb, var(--color-brand) 60%, transparent) var(--color-shell);
+  }
+  body {
+    @apply bg-shell text-ink antialiased;
+  }
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+  option {
+    background: var(--color-panel);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-touch);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-lg px-4 text-sm font-medium whitespace-nowrap transition-colors disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply bg-brand text-white not-disabled:hover:bg-[#8067e6];
+  }
+  .btn-plain {
+    @apply bg-raised text-ink not-disabled:hover:bg-hover;
+  }
+  .btn-danger {
+    @apply bg-bad/15 text-bad not-disabled:hover:bg-bad/25;
+  }
+  .field {
+    @apply min-h-10 w-full rounded-lg border border-line bg-raised px-3 text-ink placeholder:text-dim hover:border-white/25;
+  }
+  /* The page's side margin. Rows of covers scroll underneath it to the screen edge. */
+  .gutter {
+    @apply px-3.5 sm:px-5 lg:px-9;
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-white/5 p-5;
+  }
+  .glass {
+    @apply border border-line bg-shell/70 backdrop-blur-xl;
+  }
+  .backdrop-plain {
+    background:
+      radial-gradient(55rem 38rem at 90% 100%, #b0604f 0%, transparent 65%),
+      radial-gradient(75rem 55rem at 5% 0%, #5b3bb8 0%, transparent 70%),
+      radial-gradient(50rem 40rem at 60% 40%, #371f69 0%, transparent 70%), var(--color-shell);
+  }
+  /* An animation, so it runs as soon as a layer appears. The time is also in Backdrop.tsx. */
+  .backdrop-in {
+    animation: backdrop-in 900ms ease-in-out both;
+    will-change: opacity;
+  }
+  .menu-in {
+    transform-origin: top left;
+    animation: menu-in 200ms var(--ease-glide);
+  }
+  /* Small round controls that sit on artwork. */
+  .on-art {
+    @apply grid place-content-center rounded-full border border-white/15 bg-black/75 text-white hover:border-white/30 hover:bg-black/90;
+  }
+}
+
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-0.4rem) scale(0.97);
+  }
+}
+
+@keyframes backdrop-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

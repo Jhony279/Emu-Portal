@@ -1,0 +1,8472 @@
+# Nintendo DS games by cartridge code: players with a cartridge each, players from one
+# cartridge (DS Download Play), 1 if it used Nintendo Wi-Fi Connection, save type, genres.
+# Players, online play and genres come from GameTDB (https://www.gametdb.com). Where a
+# region's entry lists no multiplayer, the best entry of its other regions is used.
+# Save types come from melonDS 1.1's ROM list (GPL-3.0); - means not listed there.
+# Corrections belong in catalog.py, not here.
+12ES	1	1	0	3	
+A22E	1	1	0	2	action,party
+A22J	1	1	0	-	action,party
+A22P	1	1	0	2	action,party
+A23E	1	1	0	8	
+A24E	1	1	0	-	
+A26E	1	1	0	8	adventure,party,puzzle
+A26P	1	1	0	8	adventure,party,puzzle
+A27J	1	1	0	-	action,platformer
+A27P	1	1	0	8	action,platformer
+A28J	1	1	0	-	
+A29E	1	1	0	8	action,puzzle
+A29P	1	1	0	8	action,puzzle
+A2AJ	4	1	0	2	
+A2BJ	4	4	0	1	simulation,sports
+A2DC	4	1	0	2	action,adventure,platformer
+A2DE	4	4	0	2	action,adventure,platformer
+A2DJ	4	1	0	2	action,adventure,platformer
+A2DK	4	1	0	2	action,adventure,platformer
+A2DP	4	4	0	2	action,adventure,platformer
+A2FJ	1	1	0	3	
+A2GE	1	1	0	3	adventure,simulation
+A2GJ	1	1	0	3	adventure,simulation
+A2GP	1	1	0	3	adventure,simulation
+A2GX	1	1	0	3	adventure,simulation
+A2HE	1	1	0	1	educational,puzzle
+A2HJ	1	1	0	5	educational,puzzle
+A2HP	1	1	0	5	educational,puzzle
+A2IE	1	1	0	1	educational,puzzle
+A2IJ	1	1	0	5	educational,puzzle
+A2IP	1	1	0	5	educational,puzzle
+A2JJ	1	1	0	3	
+A2KJ	2	1	0	5	
+A2LE	4	1	0	3	strategy
+A2LP	4	1	0	3	strategy
+A2ME	1	1	0	1	
+A2MP	1	1	0	1	
+A2OE	4	1	1	3	action
+A2OJ	4	1	1	3	action
+A2OP	4	4	1	3	action
+A2RJ	1	1	0	3	
+A2SE	1	1	0	2	
+A2TE	1	1	0	1	
+A2TP	1	1	0	1	
+A2UJ	2	1	0	2	
+A2VE	1	1	0	1	puzzle
+A2VP	1	1	0	1	puzzle
+A2WE	4	1	0	1	action,adventure
+A2WJ	4	1	0	1	action,adventure
+A2WX	4	1	0	1	action,adventure
+A2WY	4	1	0	1	action,adventure
+A2XJ	2	1	0	2	
+A2XK	2	1	0	2	
+A2YJ	1	1	0	7	
+A2ZJ	5	1	0	1	
+A32E	1	1	0	8	
+A32J	1	1	0	-	
+A36C	1	1	0	8	simulation
+A36E	1	1	0	8	simulation
+A36J	1	1	0	0	simulation
+A36P	1	1	0	8	simulation
+A37J	1	1	0	-	
+A38J	1	1	0	-	
+A39E	1	1	0	8	party,racing
+A39J	1	1	0	0	party,racing
+A3AJ	1	1	0	6	
+A3BJ	1	1	0	2	
+A3DJ	2	1	0	3	
+A3EE	2	1	0	2	action,puzzle
+A3EP	2	1	0	2	action,puzzle
+A3FJ	2	1	0	5	
+A3FK	2	1	0	5	
+A3GJ	2	1	0	5	
+A3GK	2	1	0	5	
+A3HE	2	1	1	1	action,adventure
+A3HP	2	1	1	1	action,adventure
+A3IE	1	1	0	2	
+A3IJ	1	1	0	2	
+A3IP	1	1	0	2	
+A3KJ	1	1	0	3	
+A3LJ	1	1	0	2	
+A3ME	3	1	1	2	action,fighting
+A3MJ	3	1	1	2	action,fighting
+A3MK	3	1	1	2	action,fighting
+A3MP	3	1	1	2	action,fighting
+A3OE	2	1	0	1	
+A3OJ	2	1	0	1	
+A3OP	2	1	0	1	
+A3PJ	1	1	0	1	
+A3QJ	1	1	0	3	
+A3RP	1	1	0	2	
+A3SD	3	1	0	1	action,adventure
+A3SE	3	1	0	1	action,adventure
+A3SF	3	1	0	1	action,adventure
+A3SH	3	1	0	1	action,adventure
+A3SI	3	1	0	1	action,adventure
+A3SP	3	1	0	1	action,adventure
+A3SS	3	1	0	1	action,adventure
+A3TE	1	1	0	2	action,platformer
+A3TP	1	1	0	2	action,platformer
+A3TX	1	1	0	2	action,platformer
+A3UJ	1	1	0	1	
+A3VE	2	1	0	3	
+A3VJ	2	1	0	3	
+A3WE	4	4	1	2	racing
+A3WP	4	4	1	2	racing
+A3WU	4	4	1	2	racing
+A3WX	4	4	1	2	racing
+A3XE	1	1	0	1	action,fighting
+A3XP	1	1	0	1	action,fighting
+A3YD	2	1	1	-	action,adventure
+A3YE	2	2	1	3	action,adventure
+A3YJ	2	1	1	3	action,adventure
+A3YK	2	1	1	3	action,adventure
+A3YP	2	2	1	3	action,adventure
+A3ZJ	2	1	0	2	
+A42J	1	1	0	-	
+A43E	1	1	0	8	educational,puzzle
+A43J	1	1	0	0	educational,puzzle
+A43P	1	1	0	8	educational,puzzle
+A45P	1	1	0	8	educational,puzzle
+A48J	1	1	0	-	
+A49J	1	1	0	0	
+A4CE	1	1	0	3	simulation
+A4CJ	1	1	0	3	simulation
+A4CP	1	1	0	3	simulation
+A4CX	1	1	0	3	simulation
+A4DJ	1	1	0	3	
+A4EE	1	1	0	-	
+A4GJ	1	1	0	2	
+A4HJ	1	1	0	2	
+A4IE	1	1	0	1	racing
+A4IP	1	1	0	1	racing
+A4JJ	2	1	0	2	
+A4KJ	2	1	0	2	
+A4LJ	1	1	0	2	
+A4NJ	2	1	0	2	
+A4OE	2	1	0	5	simulation
+A4OJ	2	1	0	5	simulation
+A4OP	2	1	0	5	simulation
+A4PE	4	1	0	2	racing
+A4PP	4	1	0	2	racing
+A4QJ	1	1	0	1	
+A4RJ	2	1	0	2	
+A4UJ	2	1	1	2	
+A4VJ	1	1	0	5	
+A4YJ	4	1	0	3	
+A4YK	4	1	0	3	
+A4ZE	1	1	0	1	sports
+A4ZP	1	1	0	1	sports
+A53J	1	1	0	-	
+A54J	1	1	0	0	action,platformer
+A55E	1	1	0	8	
+A57E	1	1	0	8	action,role-playing
+A57J	1	1	0	-	action,role-playing
+A57P	1	1	0	8	action,role-playing
+A58E	1	1	0	8	adventure,role-playing
+A58P	1	1	0	8	adventure,role-playing
+A59E	1	1	0	8	
+A5AE	2	1	0	1	action,adventure
+A5AJ	2	1	0	1	action,adventure
+A5AP	2	2	0	1	action,adventure
+A5AX	2	2	0	1	action,adventure
+A5BJ	1	1	0	2	
+A5CJ	1	1	0	1	
+A5DJ	1	1	0	2	
+A5EJ	1	1	0	1	
+A5FE	1	1	1	2	adventure,puzzle
+A5FJ	1	1	1	3	adventure,puzzle
+A5FK	1	1	1	2	adventure,puzzle
+A5FP	1	1	1	2	adventure,puzzle
+A5GE	1	1	0	1	
+A5HE	1	1	0	1	
+A5IE	1	1	0	1	
+A5KJ	2	2	0	3	
+A5LE	4	1	0	2	strategy
+A5LP	4	2	0	2	strategy
+A5MJ	1	1	0	2	
+A5OE	1	1	0	1	
+A5OP	1	1	0	1	
+A5PE	2	1	0	1	action,adventure
+A5PJ	2	1	0	1	action,adventure
+A5PP	2	2	0	1	action,adventure
+A5PX	2	2	0	1	action,adventure
+A5QJ	1	1	0	1	
+A5RJ	1	1	0	2	
+A5TE	8	1	0	5	adventure,role-playing
+A5TJ	8	1	0	5	adventure,role-playing
+A5TP	8	1	0	5	adventure,role-playing
+A5UE	8	2	0	5	sports
+A5UP	8	2	0	5	sports
+A5ZE	1	1	0	1	
+A62P	1	1	0	8	simulation
+A63E	1	1	0	8	
+A6AE	2	1	0	5	
+A6AJ	2	1	0	5	
+A6AP	2	1	0	5	
+A6BE	2	1	0	5	action,role-playing
+A6BJ	2	1	0	5	action,role-playing
+A6BP	7	1	0	5	action,role-playing
+A6CE	2	1	1	5	action,role-playing
+A6CJ	2	1	1	5	action,role-playing
+A6CP	7	1	1	5	action,role-playing
+A6DJ	2	1	0	2	action,adventure
+A6EJ	1	1	0	3	
+A6FE	1	1	0	3	strategy
+A6FJ	1	1	0	3	strategy
+A6FP	1	1	0	3	strategy
+A6GJ	4	1	0	2	
+A6GK	4	1	0	2	
+A6HJ	4	1	0	2	action,shooter
+A6IJ	2	1	0	3	
+A6JJ	1	1	0	2	
+A6KE	2	1	0	3	
+A6KJ	2	1	0	3	
+A6KP	2	1	0	3	
+A6LJ	1	1	0	2	
+A6NE	4	1	1	3	role-playing,simulation
+A6NJ	4	1	1	3	role-playing,simulation
+A6NP	4	1	1	3	role-playing,simulation
+A6OJ	1	1	0	2	
+A6PJ	1	1	0	3	
+A6QJ	1	1	0	1	
+A6RE	2	1	0	3	
+A6RJ	2	1	0	3	
+A6SE	1	1	0	1	
+A6SP	1	1	0	1	
+A6TE	1	1	0	1	
+A6TP	1	1	0	1	
+A6UJ	4	1	0	1	
+A6WE	2	2	0	2	sports
+A6WP	2	2	0	2	sports
+A6XJ	2	1	0	2	
+A6YE	1	1	0	2	
+A6YP	1	1	0	2	
+A6ZJ	4	1	0	2	
+A72E	1	1	0	0	
+A72J	1	1	0	-	
+A74P	1	1	0	8	
+A76E	1	1	0	8	action,shooter
+A79J	1	1	0	0	action,adventure,role-playing
+A79P	1	1	0	8	action,adventure,role-playing
+A7AE	1	2	0	1	
+A7AP	1	2	0	1	
+A7BE	1	1	0	1	
+A7BP	1	1	0	1	
+A7CE	1	2	0	1	
+A7CP	1	2	0	1	
+A7DE	1	2	0	1	
+A7DP	1	2	0	1	
+A7EE	1	2	0	1	
+A7EP	1	2	0	1	
+A7FP	1	2	0	1	
+A7GE	1	1	0	1	
+A7HE	1	2	0	1	
+A7HP	1	2	0	1	
+A7IE	1	2	0	1	
+A7IP	1	2	0	1	
+A7JE	1	1	0	1	
+A7KE	1	1	0	1	
+A7LE	1	1	0	1	
+A7ME	1	1	0	1	
+A7NE	1	1	0	1	
+A7OE	1	1	0	1	
+A7PE	1	1	0	1	
+A7QE	1	1	0	1	
+A7RE	1	1	0	1	
+A7SE	1	1	0	1	
+A7TE	1	1	0	1	
+A85E	1	1	0	8	action,platformer
+A85J	1	1	0	-	action,platformer
+A85P	1	1	0	8	action,platformer
+A8AJ	4	1	0	1	
+A8BP	1	1	0	2	
+A8CE	1	1	0	2	action,educational,puzzle
+A8CJ	1	1	0	2	action,educational,puzzle
+A8CK	1	1	0	2	action,educational,puzzle
+A8CP	1	1	0	2	action,educational,puzzle
+A8DJ	1	1	0	2	simulation
+A8DP	1	1	0	2	simulation
+A8EJ	2	1	0	1	
+A8FJ	4	1	0	1	
+A8GJ	1	1	0	2	
+A8HJ	2	1	0	1	
+A8IJ	4	1	0	2	
+A8KJ	1	1	0	3	
+A8NE	4	4	1	5	puzzle,strategy
+A8NJ	4	4	1	5	puzzle,strategy
+A8NP	4	4	1	5	puzzle,strategy
+A8PJ	2	1	0	2	
+A8QE	2	1	0	5	simulation
+A8QJ	2	1	0	5	simulation
+A8QP	2	1	0	5	simulation
+A8RJ	1	1	0	5	
+A8SP	2	1	0	2	strategy
+A8SX	2	1	0	2	strategy
+A8SY	2	1	0	2	strategy
+A8TE	1	4	0	2	party
+A8TJ	4	1	0	2	party
+A8TK	4	1	0	2	party
+A8TP	1	4	0	2	party
+A8UJ	4	1	0	2	
+A8VJ	1	1	0	2	
+A8WJ	2	1	0	1	
+A8XJ	1	1	0	2	
+A8YJ	3	1	0	1	
+A8ZJ	1	1	0	2	
+A95E	1	1	0	8	
+AAFA	1	1	0	4	
+AAIJ	1	1	0	-	
+AAQE	1	1	0	0	
+AARE	1	1	0	8	
+AB2E	1	1	0	2	strategy
+AB2P	1	1	0	2	strategy
+AB3E	4	4	0	3	sports
+AB3J	4	1	0	3	sports
+AB3P	4	4	0	3	sports
+AB4E	1	1	0	5	
+AB4J	1	1	0	5	
+AB4K	1	1	0	5	
+AB5J	1	1	0	1	
+AB6E	4	1	0	1	
+AB6J	4	1	0	1	
+AB6P	4	1	0	1	
+AB7E	1	1	0	1	
+AB7P	1	1	0	1	
+AB8E	1	4	0	1	simulation,sports
+AB8P	1	4	0	1	simulation,sports
+AB9E	4	1	0	1	
+AB9J	4	1	0	1	
+AB9P	4	1	0	1	
+ABAE	1	1	0	1	
+ABAP	1	1	0	1	
+ABBJ	1	1	0	5	
+ABCE	1	1	0	5	simulation
+ABCJ	1	1	0	5	simulation
+ABCK	1	1	0	5	simulation
+ABCP	1	1	0	5	simulation
+ABDE	1	1	0	1	
+ABEE	1	1	0	1	
+ABFJ	16	1	0	5	
+ABHE	4	1	0	2	action,shooter
+ABHJ	4	1	0	2	action,shooter
+ABHP	4	1	0	2	action,shooter
+ABIJ	16	1	0	5	
+ABJE	2	1	1	5	simulation
+ABJJ	2	1	1	5	simulation
+ABJK	2	1	1	5	simulation
+ABJP	4	1	1	5	simulation
+ABKE	2	1	0	1	
+ABKJ	2	1	0	1	
+ABKP	2	1	0	1	
+ABLE	4	4	1	2	action,fighting
+ABLJ	4	1	1	2	action,fighting
+ABLP	4	1	1	2	action,fighting
+ABME	1	8	0	1	action
+ABMJ	8	1	0	1	action
+ABMP	1	8	0	1	action
+ABNJ	8	1	1	2	puzzle,role-playing
+ABNP	8	8	1	2	puzzle,role-playing
+ABOE	1	1	0	1	
+ABOP	1	1	0	1	
+ABRE	1	2	0	2	
+ABRP	1	2	0	2	
+ABSJ	16	1	0	5	
+ABTE	5	5	0	1	puzzle
+ABTP	5	5	0	1	puzzle
+ABUE	4	1	0	5	action,platformer
+ABUJ	4	1	0	5	action,platformer
+ABUP	4	1	0	5	action,platformer
+ABVJ	2	1	0	2	
+ABXE	8	8	1	2	action,adventure
+ABXJ	8	8	1	2	action,adventure
+ABXK	8	1	1	2	action,adventure
+ABXP	8	8	1	2	action,adventure
+ABZE	4	1	1	3	fighting
+ABZJ	4	1	1	3	fighting
+ABZP	4	4	1	3	fighting
+AC2E	2	1	0	1	action,adventure
+AC2J	2	1	0	1	action,adventure
+AC2P	2	1	0	1	action,adventure
+AC3E	2	1	0	5	simulation,strategy
+AC3J	2	1	0	5	simulation,strategy
+AC3K	2	1	0	5	simulation,strategy
+AC3P	2	1	0	5	simulation,strategy
+AC4E	2	1	0	1	
+AC4J	2	1	0	1	
+AC4P	2	1	0	1	
+AC5J	4	1	0	5	
+AC6D	1	1	0	2	adventure
+AC6E	1	1	0	2	adventure
+AC6P	1	1	0	2	adventure
+AC6X	1	1	0	2	adventure
+AC6Y	1	1	0	2	adventure
+AC7E	2	1	0	2	simulation
+AC7J	2	1	0	2	simulation
+AC7P	2	1	0	2	simulation
+AC9D	1	1	0	1	action,platformer
+AC9E	1	1	0	1	action,platformer
+AC9F	1	1	0	1	action,platformer
+AC9I	1	1	0	1	action,platformer
+AC9P	1	1	0	1	action,platformer
+AC9S	1	1	0	1	action,platformer
+ACAE	5	1	0	1	simulation,strategy
+ACAP	5	1	0	1	simulation,strategy
+ACBE	4	1	1	3	action,adventure
+ACBJ	4	1	1	3	action,adventure
+ACBP	4	1	1	3	action,adventure
+ACCE	1	4	0	1	simulation
+ACCJ	1	5	0	1	simulation
+ACCK	5	1	0	1	simulation
+ACCP	1	4	0	1	simulation
+ACCX	1	4	0	1	simulation
+ACEJ	2	1	0	2	
+ACFE	4	1	0	2	party
+ACFJ	4	1	0	2	party
+ACFP	4	4	0	2	party
+ACGE	1	1	0	2	
+ACHJ	1	1	0	5	adventure
+ACHP	1	1	0	5	adventure
+ACIE	2	1	0	2	simulation
+ACIJ	2	1	0	2	simulation
+ACIP	2	1	0	2	simulation
+ACIS	2	1	0	-	simulation
+ACJE	1	1	0	1	action,platformer
+ACJP	1	1	0	1	action,platformer
+ACKJ	4	1	0	5	
+ACLE	2	2	1	3	action,fighting,role-playing
+ACLJ	2	2	1	3	action,fighting,role-playing
+ACLP	2	2	1	3	action,fighting,role-playing
+ACME	4	1	0	1	
+ACMJ	4	1	0	1	
+ACMP	4	1	0	1	
+ACNE	1	1	0	2	educational,puzzle
+ACNJ	1	1	0	2	educational,puzzle
+ACNP	1	1	0	2	educational,puzzle
+ACOE	8	1	1	5	role-playing
+ACOJ	8	1	1	5	role-playing
+ACOP	8	1	1	5	role-playing
+ACPE	1	1	0	2	puzzle
+ACPJ	1	1	0	2	puzzle
+ACPP	1	1	0	2	puzzle
+ACQJ	5	1	0	1	
+ACRE	1	1	0	1	
+ACRP	1	1	0	1	
+ACTE	4	1	0	1	racing
+ACTJ	4	1	0	1	racing
+ACTP	4	1	0	1	racing
+ACUE	4	1	1	5	action,adventure
+ACUJ	4	1	1	5	action,adventure
+ACUX	4	1	1	5	action,adventure
+ACUY	4	1	1	5	action,adventure
+ACVE	2	1	0	2	action,adventure,platformer
+ACVJ	2	1	0	2	action,adventure,platformer
+ACVP	2	1	0	2	action,adventure,platformer
+ACWJ	1	1	0	2	
+ACXE	2	2	0	3	
+ACXP	2	2	0	3	
+ACYJ	2	1	0	5	
+ACZD	2	1	0	1	racing
+ACZE	2	1	0	1	racing
+ACZI	2	1	0	1	racing
+ACZJ	2	1	0	1	racing
+ACZP	2	1	0	1	racing
+ACZX	2	1	0	1	racing
+ACZY	2	1	0	1	racing
+ACZZ	2	1	0	1	racing
+AD2E	2	1	0	5	simulation
+AD2J	2	1	0	5	simulation
+AD2K	2	1	0	5	simulation
+AD2P	2	1	0	5	simulation
+AD3E	2	1	0	5	simulation
+AD3J	2	1	0	5	simulation
+AD3K	2	1	0	5	simulation
+AD3P	2	1	0	5	simulation
+AD4E	2	1	0	5	simulation
+AD4P	2	1	0	5	simulation
+AD4U	2	1	0	-	simulation
+AD5E	2	1	0	5	simulation
+AD7E	2	1	0	5	simulation
+AD7P	2	1	0	5	simulation
+AD8J	2	1	0	2	
+AD9E	2	2	1	3	
+AD9J	2	1	1	3	
+AD9P	2	2	1	3	
+ADAD	8	1	1	6	action,adventure,role-playing
+ADAE	8	1	1	6	action,adventure,role-playing
+ADAF	8	1	1	6	action,adventure,role-playing
+ADAI	8	1	1	6	action,adventure,role-playing
+ADAJ	8	1	1	6	action,adventure,role-playing
+ADAK	8	1	1	6	action,adventure,role-playing
+ADAP	8	1	1	-	action,adventure,role-playing
+ADAS	8	1	1	6	action,adventure,role-playing
+ADBJ	2	1	0	2	action,fighting
+ADBP	2	1	0	2	action,fighting
+ADCE	5	1	0	1	
+ADCJ	5	1	0	1	
+ADCP	5	1	0	1	
+ADDE	2	1	0	1	action
+ADDJ	2	1	0	1	action
+ADDP	2	1	0	1	action
+ADEJ	2	1	0	3	
+ADFE	2	1	0	1	action,shooter
+ADFP	2	1	0	1	action,shooter
+ADGE	2	1	0	5	simulation
+ADGJ	2	1	0	5	simulation
+ADGK	2	1	0	5	simulation
+ADGP	2	1	0	5	simulation
+ADHJ	1	1	0	5	
+ADIJ	2	1	0	1	
+ADJJ	16	1	0	5	
+ADKJ	4	1	0	5	
+ADLE	1	1	0	3	action,adventure,role-playing
+ADLJ	1	1	0	3	action,adventure,role-playing
+ADLP	1	1	0	3	action,adventure,role-playing
+ADME	4	1	1	5	simulation
+ADMJ	4	1	1	5	simulation
+ADMK	4	1	1	5	simulation
+ADMP	4	1	1	5	simulation
+ADNE	2	1	1	3	action,role-playing
+ADNJ	2	1	1	3	action,role-playing
+ADPJ	2	1	0	2	
+ADPK	2	1	0	2	
+ADPP	2	1	0	2	
+ADQE	16	1	0	2	
+ADQJ	16	1	0	2	
+ADRE	5	5	0	2	puzzle
+ADRJ	5	1	0	2	puzzle
+ADRP	5	5	0	2	puzzle
+ADUJ	2	1	0	3	
+ADVE	1	1	0	1	
+ADVJ	1	1	0	1	
+ADVP	1	1	0	1	
+ADWK	1	1	0	2	
+ADXJ	3	1	0	2	
+ADZE	4	4	0	2	puzzle,strategy
+ADZJ	4	4	0	2	puzzle,strategy
+ADZP	4	4	0	2	puzzle,strategy
+AE2J	1	1	0	1	
+AE3E	1	1	0	1	
+AE4J	2	1	0	2	
+AE5J	2	1	0	3	
+AE6J	2	1	0	3	
+AE7J	1	1	0	2	
+AE8J	1	1	0	2	
+AE9J	1	1	0	2	educational
+AEAE	4	1	0	1	
+AEAP	4	1	0	1	
+AEBE	1	1	0	8	sports
+AECE	5	1	0	1	
+AECJ	5	1	0	1	
+AECP	5	1	0	1	
+AEDP	1	1	0	1	
+AEEJ	4	4	1	3	party,strategy
+AEFE	1	1	0	1	
+AEFX	1	1	0	1	
+AEGE	1	1	0	1	action,adventure
+AEGP	1	1	0	1	action,adventure
+AEHE	4	1	1	2	action,adventure,role-playing
+AEHJ	4	1	1	2	action,adventure,role-playing
+AEHP	4	1	1	2	action,adventure,role-playing
+AEJJ	1	1	0	2	
+AEKE	4	1	0	2	strategy
+AEKP	4	1	0	2	strategy
+AEKX	4	1	0	2	strategy
+AELJ	1	1	0	2	
+AEMJ	2	1	0	3	
+AENE	4	1	1	2	action,fighting,platformer
+AENJ	4	1	1	2	action,fighting,platformer
+AENP	4	1	1	2	action,fighting,platformer
+AEOJ	1	1	0	1	
+AEPJ	1	1	0	3	
+AEQJ	1	1	0	2	
+AERE	4	1	0	2	
+AERJ	4	1	0	2	
+AERP	4	1	0	2	
+AETJ	1	1	0	1	
+AEUJ	1	1	0	3	
+AEVJ	1	1	0	2	
+AEWJ	1	1	0	2	
+AEXJ	1	1	0	2	
+AEYJ	2	1	0	2	
+AEYK	2	1	0	2	
+AEZJ	1	1	0	2	
+AF2J	1	1	0	2	
+AF3E	1	1	0	1	
+AF3P	1	1	0	1	
+AF6E	4	2	0	2	sports
+AF6P	4	2	0	2	sports
+AF7E	4	1	0	2	sports
+AF7P	4	1	0	2	sports
+AF8J	2	1	0	2	
+AF9E	1	1	0	1	
+AF9P	1	1	0	1	
+AFAE	1	1	0	3	
+AFAJ	1	1	0	3	
+AFAK	1	1	0	3	
+AFBE	1	1	0	1	
+AFBP	1	1	0	1	
+AFCP	4	1	0	1	racing
+AFDE	1	1	0	2	action,platformer
+AFDP	1	1	0	2	action,platformer
+AFEE	4	1	0	3	action
+AFEJ	4	1	0	3	action
+AFEK	4	1	0	3	action
+AFEP	4	4	0	3	action
+AFFE	2	1	1	3	adventure,role-playing
+AFFJ	2	1	1	3	adventure,role-playing
+AFFP	2	1	1	3	adventure,role-playing
+AFGE	1	1	0	1	
+AFGP	1	1	0	1	
+AFHJ	4	1	0	2	
+AFIP	1	1	0	2	simulation,strategy
+AFIX	1	1	0	2	simulation,strategy
+AFKP	1	1	0	1	
+AFLE	1	1	0	1	
+AFMJ	2	1	1	2	role-playing
+AFMK	2	1	1	2	role-playing
+AFND	2	1	0	2	action
+AFNE	2	1	0	2	action
+AFNJ	2	1	0	2	action
+AFNP	2	1	0	2	action
+AFNX	2	1	0	2	action
+AFNY	2	1	0	2	action
+AFOE	1	1	0	3	
+AFOJ	1	1	0	3	
+AFPJ	1	1	0	1	
+AFQE	2	1	0	2	simulation,sports
+AFQJ	2	1	0	2	simulation,sports
+AFQK	2	1	0	3	simulation,sports
+AFQP	2	1	0	2	simulation,sports
+AFRE	1	1	0	1	
+AFRP	1	1	0	1	
+AFSE	2	1	0	2	sports
+AFSP	2	1	0	2	sports
+AFTE	1	1	0	1	
+AFTP	1	1	0	1	
+AFUE	2	1	1	3	role-playing
+AFUJ	2	1	1	3	role-playing
+AFUP	2	1	1	3	role-playing
+AFVE	1	1	0	1	
+AFVP	1	1	0	1	
+AFWE	1	1	0	1	
+AFWP	1	1	0	1	
+AFXE	4	1	1	3	action,role-playing
+AFXJ	4	1	1	3	action,role-playing
+AFXP	4	1	1	3	action,role-playing
+AFYD	4	1	1	1	action,adventure
+AFYE	4	1	1	1	action,adventure
+AFYF	4	1	1	1	action,adventure
+AFYI	4	1	1	1	action,adventure
+AFYP	4	1	1	1	action,adventure
+AFYS	4	1	1	1	action,adventure
+AFZD	4	1	1	1	action,adventure
+AFZE	4	1	1	1	action,adventure
+AFZF	4	1	1	1	action,adventure
+AFZI	4	1	1	1	action,adventure
+AFZP	4	1	1	1	action,adventure
+AFZS	4	1	1	1	action,adventure
+AG2E	4	1	0	1	fighting
+AG2P	4	1	0	1	fighting
+AG3E	1	2	0	5	puzzle
+AG3J	1	2	0	5	puzzle
+AG3K	1	2	0	5	puzzle
+AG3P	1	2	0	5	puzzle
+AG5E	1	1	0	1	
+AG5P	1	1	0	1	
+AG6J	4	1	0	2	
+AG7E	2	1	0	2	party,simulation
+AG7J	2	5	0	2	party,simulation
+AG7P	4	4	0	2	party,simulation
+AG8E	2	5	0	3	party,simulation
+AG8J	2	5	0	3	party,simulation
+AG8P	2	5	0	3	party,simulation
+AG9J	4	1	0	3	
+AGCE	1	1	0	3	adventure,simulation
+AGCJ	1	1	0	3	adventure,simulation
+AGCP	1	1	0	3	adventure,simulation
+AGCX	1	1	0	3	adventure,simulation
+AGCY	1	1	0	3	adventure,simulation
+AGDJ	2	1	0	3	
+AGEE	8	1	0	1	action,shooter
+AGEF	4	8	0	1	action,shooter
+AGEJ	4	8	0	1	action,shooter
+AGEP	4	8	0	1	action,shooter
+AGFE	4	4	0	2	sports
+AGFJ	4	4	0	2	sports
+AGFP	4	4	0	2	sports
+AGGJ	8	1	0	2	action,role-playing
+AGLE	1	2	0	1	action,shooter
+AGLJ	1	2	0	1	action,shooter
+AGLP	1	2	0	1	action,shooter
+AGNE	1	1	0	1	
+AGNP	1	1	0	1	
+AGOJ	2	1	0	5	
+AGPE	2	1	0	2	
+AGPJ	2	1	0	2	
+AGPP	2	1	0	2	
+AGQE	2	1	1	3	simulation
+AGRJ	4	1	0	5	action,sports
+AGRP	4	1	0	5	action,sports
+AGTJ	1	1	0	2	
+AGUJ	4	1	0	2	
+AGVE	1	1	0	2	
+AGVP	1	1	0	2	
+AGWE	4	1	0	2	
+AGWJ	4	1	0	2	
+AGWP	4	1	0	2	
+AGXE	1	1	0	3	
+AGXP	1	1	0	3	
+AGYE	1	1	0	5	adventure,simulation
+AGYJ	1	1	0	5	adventure,simulation
+AGYP	1	1	0	5	adventure,simulation
+AGYX	1	1	0	3	adventure,simulation
+AGZJ	4	1	0	1	
+AH2J	1	1	0	3	
+AH3E	2	1	0	3	
+AH3J	2	1	0	3	
+AH3P	2	1	0	3	
+AH3X	2	1	0	3	
+AH4J	2	1	0	1	
+AH5D	1	2	0	1	action,platformer
+AH5E	1	2	0	1	action,platformer
+AH5F	1	2	0	1	action,platformer
+AH5H	1	2	0	1	action,platformer
+AH5I	1	2	0	1	action,platformer
+AH5P	1	2	0	1	action,platformer
+AH5S	1	2	0	1	action,platformer
+AH6E	1	1	0	1	
+AH6J	1	1	0	1	
+AH6P	1	1	0	1	
+AH7J	1	1	0	2	
+AH8E	4	1	0	1	action,shooter
+AH8J	4	1	0	1	action,shooter
+AH8P	4	1	0	1	action,shooter
+AH9E	2	1	0	5	sports
+AH9P	2	1	0	5	sports
+AHBE	4	1	0	2	party
+AHBP	4	1	0	2	party
+AHDE	1	1	0	2	music
+AHDJ	1	1	0	2	music
+AHDP	1	1	0	2	music
+AHEE	2	1	0	5	adventure,role-playing
+AHEJ	2	1	0	5	adventure,role-playing
+AHEP	2	1	0	5	adventure,role-playing
+AHFE	2	1	0	1	action,party
+AHFP	2	1	0	1	action,party
+AHGJ	4	1	0	3	
+AHHE	2	1	0	1	action,fighting
+AHHP	2	1	0	1	action,fighting
+AHIJ	1	1	0	3	
+AHJE	1	1	0	2	
+AHJP	1	1	0	2	
+AHJX	1	1	0	2	
+AHJY	1	1	0	2	
+AHKE	2	1	0	3	
+AHKF	2	1	0	3	
+AHKJ	2	1	0	3	
+AHKK	2	1	0	3	
+AHKP	2	1	0	3	
+AHLJ	1	1	0	3	
+AHMJ	9	1	0	2	
+AHNE	1	1	0	1	adventure,simulation
+AHNP	1	1	0	1	adventure,simulation
+AHOJ	1	1	0	2	
+AHPE	2	1	0	1	action,adventure
+AHPJ	2	1	0	1	action,adventure
+AHPP	2	1	0	1	action,adventure
+AHQE	1	1	0	1	
+AHQP	1	1	0	1	
+AHRE	1	1	0	2	action,adventure,fighting
+AHRJ	1	1	0	2	action,adventure,fighting
+AHRP	1	1	0	2	action,adventure,fighting
+AHSE	1	1	0	2	
+AHSJ	1	1	0	2	
+AHSP	1	1	0	2	
+AHTP	1	1	0	1	
+AHVE	1	1	0	1	
+AHVP	1	1	0	1	
+AHXE	1	1	0	1	
+AHXP	1	1	0	1	
+AHZE	2	1	0	1	
+AHZH	2	1	0	1	
+AHZP	2	1	0	1	
+AI2E	2	1	0	2	music
+AI2P	2	1	0	2	music
+AI3P	1	1	0	2	simulation
+AI3W	1	1	0	2	simulation
+AI3X	1	1	0	2	simulation
+AI3Y	1	1	0	2	simulation
+AI3Z	1	1	0	2	simulation
+AI4J	2	1	0	3	
+AI5J	1	1	0	2	
+AI8E	4	1	0	2	action,shooter
+AI8P	4	1	0	2	action,shooter
+AI9J	4	1	0	2	
+AIAE	1	1	0	1	action,platformer
+AIAJ	1	1	0	1	action,platformer
+AIAP	1	1	0	1	action,platformer
+AIBJ	1	1	0	2	
+AICE	1	1	0	1	
+AICJ	1	1	0	1	
+AICP	1	1	0	1	
+AICX	1	1	0	1	
+AIDJ	2	1	0	2	
+AIFJ	1	1	0	2	
+AIGJ	1	1	0	3	
+AIHJ	1	1	0	2	educational
+AIIJ	2	1	0	2	
+AIJJ	2	1	0	3	
+AIKJ	1	1	0	2	
+AILJ	1	1	0	2	
+AIMJ	1	1	0	5	
+AINJ	2	1	0	2	
+AIOJ	1	1	0	5	educational
+AIOP	1	1	0	5	educational
+AIPE	1	1	0	8	
+AIPP	1	1	0	8	
+AIQJ	2	1	0	2	
+AIRJ	1	1	0	1	
+AISE	1	1	0	1	action,shooter
+AISP	1	1	0	1	action,shooter
+AITE	1	1	0	1	
+AITP	1	1	0	1	
+AIVJ	1	1	0	2	
+AIWJ	1	1	0	2	
+AIXJ	4	1	0	2	
+AIYE	1	1	0	1	
+AIZE	16	16	0	2	educational,puzzle
+AIZJ	16	16	0	2	educational,puzzle
+AIZP	16	16	0	2	educational,puzzle
+AJ2P	1	2	0	8	puzzle
+AJAJ	4	1	0	3	
+AJBE	3	1	0	5	
+AJBJ	3	1	0	5	
+AJCJ	1	1	0	2	
+AJDJ	1	1	0	2	
+AJEJ	1	1	0	3	
+AJGJ	4	1	0	5	
+AJHJ	1	1	0	2	
+AJKJ	1	1	0	2	
+AJLE	1	1	0	1	action,role-playing
+AJLP	1	1	0	1	action,role-playing
+AJMJ	2	1	0	3	
+AJNE	1	1	0	2	educational
+AJNJ	1	1	0	2	educational
+AJNP	1	1	0	2	educational
+AJPE	1	1	0	1	action,platformer
+AJPP	1	1	0	1	action,platformer
+AJQE	1	1	0	2	educational
+AJQJ	1	1	0	2	educational
+AJQP	1	1	0	2	educational
+AJRE	2	1	1	5	role-playing
+AJRJ	2	1	1	5	role-playing
+AJRP	2	1	1	5	role-playing
+AJSJ	4	1	0	2	
+AJTE	1	1	0	1	action,platformer
+AJTP	1	1	0	1	action,platformer
+AJUJ	8	4	1	3	action,fighting
+AJVJ	1	1	0	1	
+AJWJ	1	1	0	1	
+AJXJ	1	1	0	1	
+AJYJ	4	1	0	6	
+AJZJ	1	1	0	2	
+AK2E	1	1	0	1	
+AK2J	1	1	0	1	
+AK2X	1	1	0	1	
+AK3E	4	2	1	2	action,platformer
+AK3J	4	2	1	2	action,platformer
+AK3P	4	2	1	2	action,platformer
+AK4J	1	1	0	3	
+AK5E	2	1	0	1	
+AK5J	2	1	0	1	
+AK6E	2	1	0	1	adventure
+AK6P	2	1	0	1	adventure
+AK7J	4	1	0	5	
+AK9J	2	1	0	2	
+AKAE	4	1	0	5	adventure,party,puzzle
+AKAJ	4	1	0	5	adventure,party,puzzle
+AKAP	4	1	0	5	adventure,party,puzzle
+AKBE	4	1	1	3	action,fighting,simulation
+AKBJ	4	1	1	3	action,fighting,simulation
+AKBP	4	4	1	3	action,fighting,simulation
+AKDE	1	1	0	2	adventure,simulation
+AKDJ	1	1	0	2	adventure,simulation
+AKDP	1	1	0	2	adventure,simulation
+AKEJ	2	1	0	2	
+AKFJ	2	1	0	1	
+AKGE	2	1	0	2	
+AKGJ	2	1	0	2	
+AKGP	2	1	0	2	
+AKHJ	1	1	0	2	
+AKJJ	1	1	0	3	
+AKKE	2	1	0	3	simulation
+AKKJ	2	1	0	3	simulation
+AKKP	2	1	0	3	simulation
+AKKX	2	1	0	3	simulation
+AKLJ	1	1	0	5	
+AKMJ	2	1	0	3	
+AKNJ	1	1	0	1	
+AKOJ	8	1	0	3	
+AKPE	1	1	0	1	action
+AKPP	1	1	0	1	action
+AKQE	1	1	0	1	
+AKQJ	1	1	0	1	
+AKQP	1	1	0	1	
+AKRJ	5	1	0	2	
+AKSJ	2	1	0	2	
+AKTJ	1	1	0	1	
+AKUE	4	4	0	1	racing
+AKUP	4	4	0	1	racing
+AKVJ	1	1	0	1	
+AKWE	4	4	0	2	action,adventure,platformer
+AKWJ	4	1	0	2	action,adventure,platformer
+AKWK	4	1	0	2	action,adventure,platformer
+AKWP	4	1	0	2	action,adventure,platformer
+AKXJ	1	1	0	2	
+AKYE	1	1	0	3	role-playing
+AKYJ	1	1	0	3	role-playing
+AKYP	1	1	0	3	role-playing
+AKZJ	2	1	0	2	
+AL2E	1	4	0	2	role-playing
+AL2J	4	1	0	2	role-playing
+AL2P	1	4	0	2	role-playing
+AL3E	4	1	0	1	action,adventure
+AL3J	4	1	0	1	action,adventure
+AL3K	4	1	0	1	action,adventure
+AL3P	4	1	0	1	action,adventure
+AL3X	4	1	0	1	action,adventure
+AL3Y	4	1	0	1	action,adventure
+AL4E	2	1	0	1	
+AL4J	2	1	0	1	
+AL4P	2	1	0	1	
+AL5E	1	1	0	1	action,role-playing
+AL5P	1	1	0	1	action,role-playing
+AL6E	1	1	0	1	
+AL7E	4	1	0	1	action,adventure
+AL7J	4	1	0	1	action,adventure
+AL7P	4	1	0	1	action,adventure
+AL8E	1	1	0	1	
+AL8P	1	1	0	1	
+AL9E	1	1	0	2	
+ALAJ	1	1	0	5	
+ALBJ	2	1	0	3	
+ALCP	1	1	0	8	action,platformer
+ALDE	2	1	0	3	
+ALDJ	2	1	0	5	
+ALDP	2	1	0	3	
+ALEJ	3	1	0	2	
+ALGJ	1	1	0	1	
+ALHE	1	1	0	1	
+ALHJ	1	1	0	1	
+ALHP	1	1	0	1	
+ALHX	1	1	0	1	
+ALHY	1	1	0	1	
+ALJE	1	1	0	1	
+ALJP	1	1	0	1	
+ALKE	1	1	0	3	
+ALKJ	1	1	0	3	
+ALKP	1	1	0	3	
+ALLJ	1	1	0	3	
+ALNE	1	1	0	2	
+ALPE	1	1	0	1	
+ALQP	1	1	0	1	puzzle
+ALRJ	1	1	0	2	
+ALSJ	4	1	0	2	
+ALTE	1	1	0	1	
+ALTP	1	1	0	1	
+ALUJ	2	1	0	2	
+ALUP	2	1	0	2	
+ALVE	2	1	0	2	simulation
+ALVJ	2	1	0	2	simulation
+ALVP	2	1	0	2	simulation
+ALWD	4	1	0	1	action,adventure,platformer
+ALWE	4	1	0	1	action,adventure,platformer
+ALWJ	4	1	0	1	action,adventure,platformer
+ALWP	1	4	0	1	action,adventure,platformer
+ALWU	1	4	0	1	action,adventure,platformer
+ALWX	1	4	0	1	action,adventure,platformer
+ALWY	1	4	0	1	action,adventure,platformer
+ALWZ	1	4	0	1	action,adventure,platformer
+ALXE	1	1	0	1	action,adventure
+ALXP	1	1	0	1	action,adventure
+ALXX	1	1	0	1	action,adventure
+ALYD	2	1	0	1	action,simulation
+ALYE	2	1	0	1	action,simulation
+ALYF	2	1	0	1	action,simulation
+ALYI	2	1	0	1	action,simulation
+ALYP	2	1	0	1	action,simulation
+ALYS	2	1	0	1	action,simulation
+ALZJ	4	1	0	2	
+AM2J	4	1	0	5	
+AM3P	8	1	0	-	party,racing
+AM4E	1	2	0	0	simulation
+AM4P	1	2	0	2	simulation
+AM5J	4	1	0	5	
+AM6E	1	1	0	5	
+AM6P	1	1	0	5	
+AM7E	8	1	0	2	
+AM7J	4	1	0	2	
+AM7K	8	1	0	2	
+AM8E	1	1	0	1	action,adventure
+AM8J	1	1	0	1	action,adventure
+AM8P	1	1	0	1	action,adventure
+AM8X	1	1	0	1	action,adventure
+AM9E	2	1	1	2	adventure,role-playing
+AM9J	2	1	1	2	adventure,role-playing
+AM9P	2	1	1	2	adventure,role-playing
+AMAJ	4	1	0	2	
+AMBJ	1	1	0	2	
+AMCE	8	8	1	5	party,racing
+AMCJ	8	8	1	5	party,racing
+AMCK	8	1	1	5	party,racing
+AMCP	8	8	1	5	party,racing
+AMDE	1	1	0	5	
+AMEJ	1	1	0	2	
+AMFE	4	1	0	1	action,shooter
+AMFP	4	1	0	1	action,shooter
+AMGD	1	1	0	1	action,platformer
+AMGE	1	1	0	1	action,platformer
+AMGF	1	1	0	1	action,platformer
+AMGH	1	1	0	1	action,platformer
+AMGI	1	1	0	1	action,platformer
+AMGJ	1	1	0	1	action,platformer
+AMGP	1	1	0	1	action,platformer
+AMGS	1	1	0	1	action,platformer
+AMHE	4	4	1	5	action,shooter
+AMHJ	4	4	1	5	action,shooter
+AMHK	4	1	1	5	action,shooter
+AMHP	4	4	1	5	action,shooter
+AMIJ	4	1	0	2	
+AMJJ	4	1	0	5	strategy
+AMKJ	2	1	0	2	
+AMLE	1	1	0	2	
+AMLP	1	1	0	2	
+AMMJ	4	1	0	1	
+AMNJ	2	1	0	5	
+AMOE	4	1	0	2	action,puzzle
+AMOJ	4	1	0	2	action,puzzle
+AMOP	4	1	0	2	action,puzzle
+AMPE	1	1	0	2	action,role-playing,strategy
+AMQE	2	2	1	5	puzzle
+AMQJ	2	2	1	5	puzzle
+AMQP	2	2	1	5	puzzle
+AMRJ	2	1	0	3	
+AMSJ	1	1	0	3	
+AMTE	4	1	0	2	puzzle
+AMTJ	4	1	0	2	puzzle
+AMTP	4	4	0	2	puzzle
+AMUE	1	1	0	1	
+AMUP	1	1	0	1	
+AMVE	1	1	0	1	
+AMVP	1	1	0	1	
+AMWE	1	1	0	2	
+AMWP	1	1	0	2	
+AMXE	1	1	0	1	
+AMXP	1	1	0	1	
+AMYJ	2	1	0	3	
+AMZJ	1	1	0	2	
+AN2J	2	1	0	2	
+AN4E	4	1	0	1	action,adventure
+AN4J	4	1	0	1	action,adventure
+AN4P	4	1	0	1	action,adventure
+AN5J	1	1	0	3	
+AN6E	1	1	0	1	
+AN6P	1	1	0	1	
+AN7E	4	4	0	2	racing
+AN7P	4	4	0	2	racing
+AN8E	1	1	0	1	
+AN8P	1	1	0	1	
+AN9E	5	1	0	1	
+AN9J	5	1	0	1	
+AN9P	5	1	0	1	
+ANAJ	1	1	0	2	
+ANBJ	8	1	0	5	
+ANCJ	4	1	0	2	
+ANDE	1	16	0	5	educational,puzzle
+ANDJ	16	1	0	5	educational,puzzle
+ANDK	16	1	0	5	educational,puzzle
+ANDP	1	16	0	5	educational,puzzle
+ANDU	1	16	0	8	educational,puzzle
+ANEJ	1	1	0	2	
+ANFE	1	1	0	5	
+ANFP	1	1	0	5	
+ANGJ	8	1	0	5	educational
+ANGK	8	1	0	5	educational
+ANGP	1	8	0	5	educational
+ANHJ	8	1	0	6	educational
+ANHK	8	1	0	6	educational
+ANHP	1	2	0	6	educational
+ANIE	2	1	1	5	role-playing,strategy
+ANIJ	2	1	1	5	role-playing,strategy
+ANIP	2	1	1	5	role-playing,strategy
+ANJE	1	1	0	1	
+ANJP	1	1	0	1	
+ANKE	1	1	0	1	
+ANKJ	1	1	0	1	
+ANKP	1	1	0	1	
+ANLE	1	1	0	1	
+ANLP	1	1	0	1	
+ANME	1	16	0	5	educational,puzzle
+ANMJ	1	16	0	5	educational,puzzle
+ANMK	16	1	0	5	educational,puzzle
+ANMP	1	16	0	5	educational,puzzle
+ANNJ	2	1	0	3	
+ANOE	1	1	0	2	adventure
+ANOJ	1	1	0	2	adventure
+ANOP	1	1	0	2	adventure
+ANPE	2	1	0	1	action,fighting,shooter
+ANPP	2	1	0	1	action,fighting,shooter
+ANQE	1	1	0	2	
+ANQJ	1	1	0	2	
+ANQP	1	1	0	2	
+ANRJ	1	1	0	1	action
+ANRK	1	1	0	1	action
+ANRP	1	1	0	1	action
+ANSE	2	1	0	1	
+ANSJ	2	1	0	1	
+ANSP	2	1	0	1	
+ANTE	2	1	1	2	role-playing
+ANTJ	2	1	1	2	role-playing
+ANUE	1	1	0	1	action,platformer
+ANUP	1	1	0	1	action,platformer
+ANWE	1	1	0	2	racing
+ANWP	1	1	0	2	racing
+ANXE	1	1	0	1	
+ANXP	1	1	0	1	
+ANYE	4	1	0	3	
+ANYJ	4	1	0	3	
+ANYP	4	1	0	3	
+ANZE	4	1	0	1	action,platformer
+ANZJ	4	1	0	1	action,platformer
+ANZP	4	1	0	1	action,platformer
+AO2J	4	4	0	5	music
+AO3E	1	1	0	1	
+AO3P	1	1	0	1	
+AO4J	1	1	0	2	
+AO5J	1	1	0	5	
+AO5P	1	1	0	5	
+AO6E	1	1	0	1	
+AO6J	1	1	0	1	
+AO7J	4	1	0	2	
+AO8E	2	1	1	3	puzzle
+AO8P	2	1	1	3	puzzle
+AO9J	2	1	0	2	
+AOCJ	4	1	0	3	
+AODJ	1	1	0	3	
+AOEJ	1	1	0	3	simulation
+AOFJ	1	1	0	3	
+AOFP	1	1	0	1	
+AOGP	1	1	0	1	
+AOHJ	4	1	0	3	
+AOIJ	1	1	1	6	educational,simulation
+AOJE	1	1	0	2	
+AOJF	1	1	0	2	
+AOJI	1	1	0	2	
+AOJJ	1	1	0	2	
+AOLF	1	1	0	1	
+AOLP	1	1	0	1	
+AOMJ	1	1	0	2	
+AONJ	1	1	0	5	
+AONP	1	1	0	5	
+AOOJ	1	1	0	2	
+AOPE	1	1	0	1	
+AOQJ	1	1	0	1	strategy
+AOQP	1	1	0	1	strategy
+AOSD	4	4	0	5	music
+AOSE	4	4	0	5	music
+AOSF	4	4	0	5	music
+AOSI	4	4	0	5	music
+AOSJ	4	4	0	2	music
+AOSK	4	1	0	5	music
+AOSP	4	4	0	5	music
+AOSS	4	4	0	5	music
+AOTJ	1	1	0	2	
+AOUJ	1	1	0	3	
+AOVJ	4	1	0	2	
+AOWE	1	1	0	1	
+AOWP	1	1	0	1	
+AOXP	1	1	0	1	
+AOYE	1	1	0	2	puzzle
+AOYP	1	1	0	2	puzzle
+AOZE	1	1	0	2	
+AOZF	1	1	0	2	
+AOZI	1	1	0	2	
+AOZJ	1	1	0	2	
+AOZP	1	1	0	2	
+AP2E	1	8	0	1	action
+AP2J	1	8	0	1	action
+AP2P	1	8	0	1	action
+AP8J	2	1	0	5	
+AP9J	2	1	0	2	
+APAD	8	1	1	6	action,adventure,role-playing
+APAE	8	1	1	6	action,adventure,role-playing
+APAF	8	1	1	6	action,adventure,role-playing
+APAI	8	1	1	6	action,adventure,role-playing
+APAJ	8	1	1	6	action,adventure,role-playing
+APAK	8	1	1	6	action,adventure,role-playing
+APAP	8	1	1	-	action,adventure,role-playing
+APAS	8	1	1	6	action,adventure,role-playing
+APBJ	5	1	0	1	
+APCE	1	1	0	1	action,puzzle
+APCJ	1	1	0	1	action,puzzle
+APCK	1	1	0	1	action,puzzle
+APCP	1	1	0	1	action,puzzle
+APDE	6	1	0	2	racing
+APDJ	6	1	0	2	racing
+APDK	6	1	0	2	racing
+APDP	6	1	0	2	racing
+APEJ	1	1	0	1	
+APFJ	8	1	0	2	
+APGE	4	1	0	1	action,fighting,simulation
+APGJ	4	1	0	1	action,fighting,simulation
+APGP	4	4	0	1	action,fighting,simulation
+APHE	1	1	0	5	adventure,role-playing,strategy
+APHJ	1	1	0	3	adventure,role-playing,strategy
+APHK	1	1	0	5	adventure,role-playing,strategy
+APHP	1	1	0	5	adventure,role-playing,strategy
+APIJ	4	1	0	5	
+APIK	2	1	0	2	
+APJJ	1	1	0	5	
+APKJ	2	1	0	5	
+APLE	2	2	0	2	puzzle
+APLJ	2	1	0	2	puzzle
+APLP	2	2	0	2	puzzle
+APMJ	1	1	0	1	
+APNE	1	1	0	1	action,adventure
+APNJ	1	1	0	1	action,adventure
+APNK	1	1	0	1	action,adventure
+APNP	1	1	0	1	action,adventure
+APOJ	1	1	0	1	
+APPD	1	1	0	2	
+APPE	1	1	0	2	
+APPF	1	1	0	2	
+APPP	1	1	0	2	
+APRE	1	1	0	2	action,adventure,party,puzzle
+APRJ	1	1	0	2	action,adventure,party,puzzle
+APRP	1	1	0	2	action,adventure,party,puzzle
+APSJ	1	1	0	5	
+APTE	2	2	0	2	puzzle
+APTJ	2	1	0	2	puzzle
+APTK	2	1	0	2	puzzle
+APTP	2	1	0	2	puzzle
+APUJ	8	8	1	3	puzzle
+APVE	2	1	0	2	
+APVJ	2	1	0	2	
+APWE	1	1	0	1	
+APWP	1	1	0	1	
+APXJ	2	1	1	5	sports
+APYE	8	1	0	2	puzzle
+APYJ	8	1	0	2	puzzle
+APYP	8	8	0	2	puzzle
+APZJ	2	1	0	2	
+AQ2E	1	1	0	2	simulation,strategy
+AQ2P	1	1	0	2	simulation,strategy
+AQ2W	1	1	0	2	simulation,strategy
+AQ2X	1	1	0	2	simulation,strategy
+AQ2Y	1	1	0	2	simulation,strategy
+AQ2Z	1	1	0	2	simulation,strategy
+AQ3D	2	1	0	1	action,adventure
+AQ3E	2	1	0	1	action,adventure
+AQ3F	2	1	0	1	action,adventure
+AQ3I	2	1	0	1	action,adventure
+AQ3J	2	1	0	1	action,adventure
+AQ3P	2	1	0	1	action,adventure
+AQ3S	2	1	0	1	action,adventure
+AQ4E	1	1	0	1	
+AQ4P	1	1	0	1	
+AQ5E	1	1	0	1	party,puzzle
+AQ5P	1	1	0	1	party,puzzle
+AQ6J	1	1	0	2	
+AQ7E	1	1	0	2	
+AQ7J	1	1	0	2	
+AQ7P	1	1	0	2	
+AQ8E	1	1	0	2	
+AQ8J	1	1	0	2	
+AQ8P	1	1	0	2	
+AQ9E	2	1	0	1	simulation
+AQ9J	2	1	0	1	simulation
+AQ9P	2	1	0	1	simulation
+AQ9X	2	1	0	1	simulation
+AQAE	2	1	1	1	action,platformer
+AQAP	2	1	1	1	action,platformer
+AQAX	2	1	1	1	action,platformer
+AQBE	2	1	0	1	
+AQBJ	2	1	0	1	
+AQBP	2	1	0	1	
+AQCI	5	1	0	2	action,platformer
+AQCJ	5	1	0	2	action,platformer
+AQCK	5	1	0	2	action,platformer
+AQCS	5	5	0	2	action,platformer
+AQDJ	2	1	0	3	
+AQEE	1	1	0	2	
+AQEP	1	1	0	2	
+AQEX	1	1	0	2	
+AQFJ	4	1	0	2	
+AQGJ	4	1	0	2	
+AQHJ	4	1	0	2	
+AQIE	2	2	0	5	simulation
+AQIJ	2	1	0	5	simulation
+AQIK	2	1	0	5	simulation
+AQIP	2	2	0	5	simulation
+AQJE	1	1	0	1	action,platformer
+AQJP	1	1	0	1	action,platformer
+AQKJ	4	1	0	2	
+AQLE	1	1	0	1	
+AQLP	1	1	0	1	
+AQME	1	1	0	1	
+AQMF	1	1	0	1	
+AQMP	1	1	0	1	
+AQNJ	2	1	0	2	
+AQOJ	1	1	0	3	
+AQPE	4	1	1	2	strategy
+AQPP	4	1	1	2	strategy
+AQQE	2	1	0	2	
+AQQJ	2	1	0	2	
+AQQP	2	1	0	2	
+AQRF	1	1	0	2	
+AQRP	1	1	0	2	
+AQRX	1	1	0	2	
+AQSJ	1	1	0	2	
+AQTE	1	1	0	2	
+AQUJ	2	1	0	2	
+AQVE	1	1	0	2	simulation
+AQVP	1	1	0	2	simulation
+AQVW	1	1	0	2	simulation
+AQVX	1	1	0	2	simulation
+AQVY	1	1	0	2	simulation
+AQVZ	1	1	0	2	simulation
+AQWE	2	1	0	1	adventure,puzzle,role-playing,strategy
+AQWJ	2	1	0	2	adventure,puzzle,role-playing,strategy
+AQWP	2	1	0	1	adventure,puzzle,role-playing,strategy
+AQWX	2	1	0	1	adventure,puzzle,role-playing,strategy
+AQXJ	1	1	0	3	
+AQYJ	4	1	0	2	
+AQZJ	8	1	0	2	
+AR2J	2	1	0	5	
+AR2X	2	1	0	3	
+AR3J	4	1	0	3	
+AR4J	1	1	0	2	
+AR5E	1	1	0	1	action,platformer
+AR5P	1	1	0	1	action,platformer
+AR6E	1	1	0	2	
+AR6J	1	1	0	2	
+AR6P	1	1	0	2	
+AR7J	2	1	0	2	
+AR7K	2	1	0	2	
+AR7P	2	1	0	2	
+AR8J	1	1	0	2	
+AR9J	2	1	0	2	
+ARAE	1	1	0	1	
+ARAP	1	1	0	1	
+ARBE	1	1	0	1	action,adventure
+ARBJ	1	1	0	1	action,adventure
+ARBP	1	1	0	1	action,adventure
+ARCE	1	1	0	2	
+ARDE	4	1	0	1	action,platformer
+ARDP	4	1	0	1	action,platformer
+AREE	2	1	0	1	fighting
+AREJ	2	1	0	1	fighting
+AREP	2	1	0	1	fighting
+ARFE	2	1	1	3	role-playing,simulation
+ARFJ	2	1	1	3	role-playing,simulation
+ARFK	2	1	1	3	role-playing,simulation
+ARFP	2	1	1	3	role-playing,simulation
+ARGE	1	1	0	5	action,adventure,role-playing
+ARGJ	1	1	0	5	action,adventure,role-playing
+ARGP	1	1	0	5	action,adventure,role-playing
+ARIE	1	1	0	1	
+ARIJ	1	1	0	1	
+ARIP	1	1	0	1	
+ARJJ	1	1	0	3	
+ARKJ	2	1	0	2	educational,simulation
+ARLJ	1	1	0	5	
+ARME	1	1	0	2	adventure,role-playing
+ARMJ	1	1	0	2	adventure,role-playing
+ARMK	1	1	0	2	adventure,role-playing
+ARMP	1	1	0	2	adventure,role-playing
+ARNE	2	1	0	1	
+ARNJ	2	1	0	1	
+ARNP	2	1	0	1	
+AROJ	2	1	0	3	
+ARPE	4	4	0	1	action,adventure
+ARPP	4	4	0	1	action,adventure
+ARQJ	1	1	0	3	
+ARRE	6	6	0	2	racing
+ARRP	6	6	0	-	racing
+ARSJ	1	1	0	2	
+ARTJ	2	1	1	2	adventure,educational,puzzle,simulation
+ARUJ	1	1	0	3	
+ARVE	2	1	0	3	adventure
+ARWJ	2	1	0	2	
+ARWK	2	1	0	2	
+ARXJ	4	1	0	1	
+ARYE	1	1	0	2	action,adventure,platformer
+ARYP	1	1	0	2	action,adventure,platformer
+ARZE	1	1	0	2	action,platformer
+ARZJ	1	1	0	2	action,platformer
+ARZP	1	1	0	2	action,platformer
+AS2E	1	1	0	1	action,adventure
+AS2J	1	1	0	1	action,adventure
+AS2P	1	1	0	1	action,adventure
+AS2X	1	1	0	1	action,adventure
+AS3E	4	1	0	1	action,fighting
+AS3P	4	1	0	1	action,fighting
+AS4E	1	1	0	3	
+AS4P	1	1	0	3	
+AS5E	1	1	0	1	
+AS5P	1	1	0	1	
+AS6J	1	1	0	5	
+AS7E	1	1	0	3	
+AS7J	1	1	0	3	
+AS8J	1	2	0	2	
+AS9E	1	1	0	1	action
+AS9P	1	1	0	1	action
+AS9X	1	1	0	1	action
+ASBE	4	1	0	2	sports
+ASBJ	4	1	0	2	sports
+ASBP	4	1	0	2	sports
+ASCE	2	1	0	2	action,adventure,platformer
+ASCJ	2	1	0	2	action,adventure,platformer
+ASCP	2	2	0	2	action,adventure,platformer
+ASDE	1	1	0	1	
+ASDP	1	1	0	1	
+ASEE	4	1	0	2	role-playing
+ASEJ	4	1	0	2	role-playing
+ASEP	4	1	0	2	role-playing
+ASFE	2	6	1	5	action,shooter
+ASFJ	2	6	1	5	action,shooter
+ASFP	2	6	1	5	action,shooter
+ASGJ	1	1	0	5	
+ASHE	4	1	0	2	racing
+ASHJ	4	1	0	2	racing
+ASHP	4	1	0	2	racing
+ASIE	1	1	0	2	adventure,simulation
+ASIJ	1	1	0	2	adventure,simulation
+ASIP	1	1	0	2	adventure,simulation
+ASJE	3	1	0	5	simulation
+ASJJ	3	1	0	5	simulation
+ASJP	3	1	0	5	simulation
+ASKE	1	1	0	2	role-playing
+ASKJ	1	1	0	2	role-playing
+ASKP	1	1	0	2	role-playing
+ASLE	1	1	0	1	
+ASMC	4	1	0	2	action,platformer
+ASME	1	4	0	2	action,platformer
+ASMJ	4	1	0	2	action,platformer
+ASMK	4	1	0	1	action,platformer
+ASMP	4	4	0	2	action,platformer
+ASNC	2	2	0	2	puzzle
+ASNE	2	2	0	2	puzzle
+ASNJ	2	2	0	2	puzzle
+ASNP	2	2	0	2	puzzle
+ASPE	1	1	0	3	action,platformer
+ASPJ	1	1	0	3	action,platformer
+ASPP	1	1	0	3	action,platformer
+ASQE	1	1	0	2	puzzle
+ASQJ	1	1	0	2	puzzle
+ASQP	1	1	0	2	puzzle
+ASRJ	2	1	0	3	
+ASSE	1	1	0	2	action,adventure
+ASSP	1	1	0	2	action,adventure
+ASTE	4	1	0	1	action,adventure
+ASTJ	4	1	0	1	action,adventure
+ASTP	4	1	0	1	action,adventure
+ASUE	16	1	1	3	action,role-playing
+ASUJ	16	1	1	3	action,role-playing
+ASUP	16	1	1	3	action,role-playing
+ASVE	1	1	0	1	
+ASVP	1	1	0	1	
+ASWE	1	1	0	1	
+ASXJ	2	1	0	2	
+ASYJ	2	1	0	1	
+ASZE	1	1	0	1	
+ATAE	4	1	0	1	action
+ATAJ	4	1	0	1	action
+ATAP	4	1	0	-	action
+ATBJ	2	1	0	2	
+ATCE	4	1	0	5	action,adventure
+ATCP	4	1	0	5	action,adventure
+ATDE	8	8	1	2	party,simulation
+ATDJ	8	8	1	2	party,simulation
+ATDP	8	8	1	2	party,simulation
+ATEJ	1	1	0	1	
+ATFP	1	1	0	1	
+ATGJ	8	8	0	2	simulation
+ATHE	1	1	0	1	
+ATHP	1	1	0	1	
+ATIE	1	1	0	8	music
+ATIJ	1	1	0	8	music
+ATIP	1	1	0	8	music
+ATJE	2	1	0	2	action,strategy
+ATJP	2	1	0	2	action,strategy
+ATKE	1	1	0	2	adventure,puzzle
+ATKJ	1	1	0	2	adventure,puzzle
+ATKP	1	1	0	2	adventure,puzzle
+ATLE	1	2	0	1	action,platformer
+ATLP	1	2	0	1	action,platformer
+ATMJ	1	1	0	2	
+ATOJ	4	1	0	2	
+ATPJ	1	1	0	5	
+ATRE	10	1	1	2	puzzle
+ATRJ	10	1	1	2	puzzle
+ATRK	10	1	1	2	puzzle
+ATRP	10	10	1	2	puzzle
+ATUJ	2	1	0	2	
+ATVE	1	1	0	1	
+ATVP	1	1	0	1	
+ATWE	4	1	0	2	sports
+ATWJ	4	1	0	2	sports
+ATWP	4	1	0	-	sports
+ATXE	1	1	0	2	
+ATXF	1	1	0	2	
+ATXP	1	1	0	2	
+AU2J	2	1	0	1	
+AU3E	1	1	0	2	
+AU4J	1	1	0	1	
+AU5E	4	1	0	1	party,strategy
+AU5P	4	1	0	1	party,strategy
+AU6E	2	1	0	2	puzzle
+AU6P	2	1	0	2	puzzle
+AU7E	4	1	0	2	
+AU7J	4	1	0	2	
+AU7P	4	1	0	2	
+AU8J	4	1	0	2	
+AU9J	1	1	0	2	
+AUAJ	1	1	0	5	educational
+AUBJ	1	1	0	5	educational
+AUCJ	1	1	0	5	educational
+AUDJ	1	1	0	5	educational
+AUEJ	1	1	0	5	educational
+AUFE	1	1	0	2	
+AUFJ	1	1	0	2	
+AUFP	1	1	0	2	
+AUGE	2	1	0	2	racing
+AUGP	2	1	0	2	racing
+AUHJ	1	1	0	1	
+AUIE	1	1	0	1	
+AUIP	1	1	0	1	
+AUJE	1	1	0	1	
+AUJP	1	1	0	1	
+AUKJ	1	1	0	1	
+AULE	1	1	0	2	
+AUMJ	1	1	0	5	
+AUNJ	2	1	0	2	
+AUOE	1	1	0	1	party,strategy
+AUOP	1	1	0	1	party,strategy
+AUPJ	1	1	0	1	
+AUQJ	2	1	0	2	
+AURJ	1	1	0	2	
+AUSD	2	1	0	1	action,adventure
+AUSE	2	1	0	1	action,adventure
+AUSF	2	1	0	1	action,adventure
+AUSI	2	1	0	1	action,adventure
+AUSP	2	1	0	1	action,adventure
+AUSS	2	1	0	1	action,adventure
+AUTE	1	1	0	1	
+AUTP	1	1	0	1	
+AUUJ	1	1	0	3	
+AUVJ	1	1	0	2	
+AUWJ	8	1	0	3	
+AUXJ	4	1	0	1	
+AUXK	4	1	0	1	
+AUYJ	1	1	0	2	
+AUZE	1	1	0	5	simulation,strategy
+AUZP	1	1	0	5	simulation,strategy
+AV2J	1	1	0	1	
+AV3J	1	1	0	1	
+AV4J	1	1	0	1	
+AV5J	1	1	0	1	
+AV6J	1	1	0	1	
+AV7J	1	1	0	2	
+AV8E	4	1	0	1	
+AV8J	4	1	0	1	
+AVAE	1	1	0	2	action,adventure
+AVAP	1	1	0	2	action,adventure
+AVBE	1	1	0	1	
+AVCE	6	1	0	5	adventure,role-playing
+AVCJ	6	1	0	5	adventure,role-playing
+AVCP	6	1	0	5	adventure,role-playing
+AVDD	2	2	0	2	action,adventure
+AVDE	2	2	0	2	action,adventure
+AVDF	2	2	0	2	action,adventure
+AVDI	2	2	0	2	action,adventure
+AVDP	2	2	0	2	action,adventure
+AVDS	2	2	0	2	action,adventure
+AVEE	1	1	0	1	strategy
+AVEP	1	1	0	1	strategy
+AVFJ	8	1	0	2	
+AVGJ	1	1	0	2	adventure
+AVHE	1	1	0	2	
+AVHP	1	1	0	2	
+AVHX	1	1	0	2	
+AVIJ	1	1	0	1	
+AVIP	1	1	0	1	
+AVJD	1	1	0	2	action,adventure
+AVJE	1	1	0	2	action,adventure
+AVJF	1	1	0	2	action,adventure
+AVJI	1	1	0	2	action,adventure
+AVJJ	1	1	0	2	action,adventure
+AVJP	1	1	0	2	action,adventure
+AVJS	1	1	0	2	action,adventure
+AVKE	2	1	0	1	action,adventure
+AVKJ	2	1	0	1	action,adventure
+AVKP	2	2	0	1	action,adventure
+AVLJ	4	1	0	2	
+AVMJ	6	1	0	6	educational
+AVNJ	4	1	0	2	
+AVOJ	1	1	0	3	
+AVPJ	1	1	0	2	
+AVQE	1	1	0	2	racing
+AVQP	1	1	0	2	racing
+AVRJ	3	1	0	2	
+AVSE	2	1	0	2	
+AVSJ	2	1	0	2	
+AVSP	2	1	0	2	
+AVTJ	4	1	0	2	
+AVUJ	4	1	0	3	
+AVVJ	1	1	0	3	
+AVWE	2	1	0	2	simulation
+AVWP	4	1	0	2	simulation
+AVXE	1	1	0	1	
+AVXP	1	1	0	1	
+AVYJ	4	1	0	2	
+AVZJ	3	1	0	1	
+AW2E	4	2	1	3	strategy
+AW2P	4	2	1	3	strategy
+AW3E	2	4	0	1	action,adventure
+AW3J	4	1	0	1	action,adventure
+AW3P	2	4	0	1	action,adventure
+AW3R	2	4	0	1	action,adventure
+AW4E	8	2	1	2	strategy
+AW4X	8	2	1	2	strategy
+AW4Y	8	2	1	2	strategy
+AW4Z	8	2	1	2	strategy
+AW5J	3	1	0	3	
+AW6P	1	1	0	1	
+AW7J	4	1	0	2	
+AW8E	2	1	0	1	fighting
+AW8K	2	1	0	1	fighting
+AW8P	2	1	0	1	fighting
+AW8X	2	1	0	1	fighting
+AWAE	1	1	0	2	action,platformer
+AWAJ	1	1	0	2	action,platformer
+AWAP	1	1	0	2	action,platformer
+AWBE	2	1	0	1	sports
+AWBP	2	1	0	1	sports
+AWCE	2	1	0	2	
+AWCJ	2	1	0	2	
+AWDE	8	8	1	5	racing
+AWDP	8	8	1	5	racing
+AWEE	2	1	1	5	sports
+AWEJ	2	1	1	5	sports
+AWEK	2	1	1	5	sports
+AWEP	2	2	1	5	sports
+AWGJ	4	1	0	5	
+AWHE	1	1	0	1	
+AWHP	1	1	0	1	
+AWIE	1	1	0	5	adventure
+AWIJ	1	1	0	5	adventure
+AWIK	1	1	0	5	adventure
+AWIP	1	1	0	5	adventure
+AWKE	1	1	0	3	
+AWKP	1	1	0	3	
+AWLE	4	1	0	3	action,role-playing
+AWLJ	4	1	0	3	action,role-playing
+AWLP	4	1	0	3	action,role-playing
+AWME	1	1	0	1	
+AWNJ	1	1	0	2	
+AWOE	8	1	0	2	action,fighting,platformer
+AWOP	8	1	0	2	action,fighting,platformer
+AWOX	8	1	0	2	action,fighting,platformer
+AWPE	1	1	0	1	simulation,strategy
+AWPP	1	1	0	1	simulation,strategy
+AWQJ	4	1	0	1	party
+AWQP	4	1	0	1	party
+AWRE	8	1	0	5	strategy
+AWRJ	8	1	0	5	strategy
+AWRP	8	8	0	5	strategy
+AWSE	1	4	0	2	strategy
+AWSP	1	4	0	2	strategy
+AWTE	1	1	0	1	
+AWTJ	1	1	0	1	
+AWUE	4	1	0	1	action,adventure
+AWUP	4	1	0	1	action,adventure
+AWVE	1	1	0	1	
+AWVJ	1	1	0	1	
+AWVP	1	1	0	1	
+AWWE	1	1	0	1	
+AWXE	1	1	0	2	action,platformer
+AWXP	1	1	0	2	action,platformer
+AWYJ	4	1	0	3	
+AWZJ	1	1	0	2	
+AX2E	1	1	0	1	
+AX2P	1	1	0	1	
+AX3J	1	1	0	1	
+AX4J	1	1	0	1	
+AX5J	1	1	0	1	
+AX6J	1	1	0	1	
+AX7J	2	1	0	3	
+AX8E	1	1	0	1	
+AX9J	1	1	0	2	
+AXAJ	1	1	0	2	
+AXBJ	8	1	0	8	
+AXCJ	4	1	0	3	
+AXDJ	1	1	0	2	
+AXEJ	1	1	0	2	
+AXFE	1	1	0	3	role-playing
+AXFJ	1	1	0	3	role-playing
+AXFP	1	1	0	3	role-playing
+AXHJ	1	1	0	3	
+AXIJ	1	1	0	2	
+AXJE	3	1	0	3	
+AXJJ	3	1	0	3	
+AXJP	3	1	0	3	
+AXKJ	1	1	0	2	
+AXLE	1	1	0	1	
+AXLP	1	1	0	1	
+AXNJ	1	1	0	2	
+AXOP	1	1	0	2	
+AXOX	1	1	0	2	
+AXOY	1	1	0	2	
+AXPE	5	1	1	5	puzzle
+AXPJ	5	1	1	5	puzzle
+AXPK	5	1	1	5	puzzle
+AXPP	5	5	1	5	puzzle
+AXRJ	1	1	0	2	
+AXSJ	1	1	0	2	role-playing
+AXTE	1	1	0	1	sports
+AXTP	1	1	0	1	sports
+AXUE	8	1	1	1	sports
+AXUP	8	1	1	1	sports
+AXUX	8	1	1	1	sports
+AXVD	2	1	1	3	simulation
+AXVE	2	1	1	3	simulation
+AXVF	2	1	1	3	simulation
+AXVH	2	1	1	3	simulation
+AXVI	2	1	1	3	simulation
+AXVJ	2	1	1	3	simulation
+AXVP	2	1	1	3	simulation
+AXVS	2	1	1	3	simulation
+AXWJ	1	1	0	2	
+AXXJ	1	1	0	2	
+AXYJ	1	1	0	1	
+AXZJ	1	1	0	1	
+AY3J	1	1	0	2	
+AY3P	1	1	0	2	
+AY4J	1	1	0	1	
+AY5E	1	1	0	3	
+AY5J	1	1	0	3	
+AY5P	1	1	0	3	
+AY6E	4	1	0	5	
+AY6J	4	1	0	5	
+AY6P	4	1	0	5	
+AY7E	2	1	1	5	strategy
+AY7J	2	1	1	5	strategy
+AY7P	2	1	1	5	strategy
+AY8E	1	1	0	1	
+AY9E	4	4	1	3	party,sports
+AY9J	4	4	1	3	party,sports
+AY9K	4	1	1	3	party,sports
+AY9P	4	4	1	3	party,sports
+AYAE	8	8	0	2	educational,puzzle
+AYAJ	8	1	0	2	educational,puzzle
+AYAK	8	1	0	2	educational,puzzle
+AYAP	8	8	0	2	educational,puzzle
+AYBJ	1	1	0	2	
+AYCJ	1	1	0	3	
+AYDJ	1	1	0	2	
+AYEJ	1	1	0	2	
+AYGE	2	1	0	2	strategy
+AYGJ	2	1	0	2	strategy
+AYGP	2	1	0	2	strategy
+AYHJ	2	1	0	2	
+AYIC	2	1	0	1	action,platformer,puzzle
+AYIE	2	1	0	1	action,platformer,puzzle
+AYIJ	2	1	0	1	action,platformer,puzzle
+AYIP	2	1	0	1	action,platformer,puzzle
+AYJJ	3	1	0	5	
+AYKJ	1	1	0	5	
+AYLD	2	1	0	2	
+AYLP	2	1	0	2	
+AYLX	2	1	0	2	
+AYMJ	1	1	0	3	
+AYNJ	4	1	0	3	
+AYOJ	4	1	0	3	
+AYQE	2	16	0	2	
+AYQP	2	16	0	2	
+AYRP	4	1	0	1	party,sports
+AYSJ	1	1	0	5	
+AYSP	1	1	0	1	
+AYTJ	3	1	0	3	role-playing
+AYUJ	1	1	0	2	
+AYWE	1	1	0	2	action,adventure,platformer
+AYWJ	1	1	0	2	action,adventure,platformer
+AYWK	1	1	0	2	action,adventure,platformer
+AYWP	1	1	0	2	action,adventure,platformer
+AYXE	2	1	0	5	
+AYXJ	2	1	0	5	
+AYXP	2	1	0	5	
+AYYE	1	1	0	2	
+AYYP	1	1	0	2	
+AYZJ	2	1	0	3	
+AZ2J	4	1	0	2	
+AZ3J	1	1	0	2	
+AZ4J	1	1	0	2	
+AZ6J	1	1	0	5	
+AZ6P	1	1	0	5	
+AZ7J	1	1	0	2	
+AZ8J	1	1	0	2	
+AZ9J	1	1	0	3	
+AZAJ	2	1	0	2	
+AZBJ	4	4	0	1	sports
+AZBP	4	4	0	1	sports
+AZCJ	1	1	0	1	
+AZDE	1	1	0	8	
+AZEE	2	2	1	6	action,adventure
+AZEJ	2	1	1	6	action,adventure
+AZEK	2	1	1	6	action,adventure
+AZEP	2	2	1	6	action,adventure
+AZGJ	1	1	0	3	
+AZHJ	1	1	0	2	
+AZIJ	4	4	0	2	puzzle
+AZIP	4	4	0	2	puzzle
+AZKE	2	1	0	2	puzzle
+AZKJ	2	1	0	2	puzzle
+AZKP	2	1	0	2	puzzle
+AZLE	4	1	1	7	simulation
+AZLJ	4	1	1	7	simulation
+AZLK	4	1	1	7	simulation
+AZLP	4	1	1	7	simulation
+AZMJ	4	1	0	2	
+AZNE	1	1	0	2	
+AZPJ	4	1	0	2	
+AZPP	4	1	0	2	
+AZQP	1	1	0	2	
+AZRJ	4	1	0	2	role-playing
+AZSJ	2	1	0	3	
+AZTE	1	1	0	5	simulation,strategy
+AZTJ	1	1	0	5	simulation,strategy
+AZTP	1	1	0	5	simulation,strategy
+AZTX	1	1	0	5	simulation,strategy
+AZTY	1	1	0	5	simulation,strategy
+AZUJ	12	1	0	2	
+AZVE	8	1	0	1	puzzle
+AZVJ	8	1	0	1	puzzle
+AZVP	8	1	0	1	puzzle
+AZWC	1	1	0	2	action,party
+AZWE	1	1	0	2	action,party
+AZWJ	1	1	0	2	action,party
+AZWK	1	1	0	2	action,party
+AZWP	1	1	0	2	action,party
+AZXJ	2	1	0	2	
+AZYE	2	2	0	2	educational
+AZYF	2	2	0	2	educational
+AZYP	2	2	0	2	educational
+AZYS	2	2	0	2	educational
+AZZJ	4	1	0	5	
+B22J	1	1	0	3	
+B23J	1	1	0	5	
+B24P	1	1	0	1	
+B24X	1	1	0	1	
+B26P	1	1	0	2	sports
+B27P	1	1	0	1	
+B28P	1	1	0	1	
+B2AK	1	1	0	3	
+B2BJ	4	1	0	2	
+B2BX	4	1	0	2	
+B2DP	1	1	0	2	
+B2EE	1	1	0	1	
+B2EP	1	1	0	1	
+B2EX	1	1	0	1	
+B2FE	1	1	0	1	
+B2GD	1	1	0	1	
+B2IE	1	1	0	1	action,adventure
+B2IP	1	1	0	1	action,adventure
+B2JJ	8	1	0	3	
+B2KJ	2	1	0	3	role-playing
+B2LP	1	1	0	1	adventure,puzzle
+B2MP	1	1	0	2	
+B2NE	2	1	0	1	party,sports
+B2NJ	2	1	0	1	party,sports
+B2NP	2	1	0	1	party,sports
+B2OJ	2	1	0	5	
+B2OK	2	1	0	5	
+B2PJ	8	1	0	5	
+B2PK	8	1	0	-	
+B2QJ	1	1	0	1	
+B2SE	1	1	0	2	
+B2SP	1	1	0	2	
+B2TF	1	1	0	1	
+B2UE	2	1	0	1	sports
+B2UP	2	1	0	1	sports
+B2VE	1	1	0	1	
+B2WJ	1	1	0	3	
+B2XE	1	1	0	2	puzzle
+B2XP	1	1	0	2	puzzle
+B2YK	1	1	0	2	
+B2ZP	1	1	0	-	
+B2ZX	1	1	0	1	
+B32J	4	1	0	1	
+B33J	4	1	0	2	
+B34J	2	1	0	1	
+B35J	1	1	0	5	
+B38E	1	1	0	1	puzzle
+B38P	1	1	0	1	puzzle
+B39J	4	1	0	2	
+B3AP	1	1	0	1	
+B3BE	1	1	0	1	action,adventure
+B3BP	1	1	0	1	action,adventure
+B3CE	2	4	0	2	simulation
+B3CJ	4	1	0	2	simulation
+B3CP	2	4	0	2	simulation
+B3CX	2	4	0	2	simulation
+B3DJ	4	1	0	2	
+B3FP	1	1	0	1	
+B3GJ	4	1	0	2	
+B3HJ	1	1	0	2	action,role-playing
+B3IJ	2	1	0	2	
+B3JE	1	1	0	2	
+B3KE	1	1	0	1	
+B3KP	1	1	0	1	
+B3LJ	2	1	0	3	
+B3ME	1	1	0	2	
+B3NE	1	1	0	1	action,adventure,fighting
+B3NP	1	1	0	1	action,adventure,fighting
+B3PE	1	1	0	1	
+B3PP	1	1	0	1	
+B3QP	1	1	0	1	
+B3RE	4	1	1	5	action,adventure,role-playing,strategy
+B3RJ	4	1	1	5	action,adventure,role-playing,strategy
+B3RP	4	1	1	5	action,adventure,role-playing,strategy
+B3SJ	1	1	0	3	
+B3TJ	5	1	0	1	
+B3UE	1	1	0	2	
+B3UP	1	1	0	2	
+B3VE	1	1	0	1	
+B3VP	1	1	0	1	
+B3WE	1	1	0	2	
+B3XE	1	1	0	1	
+B3XJ	1	1	0	1	
+B3YE	1	1	0	1	party
+B3YP	1	1	0	1	party
+B3ZJ	1	1	0	1	
+B42J	2	1	0	2	
+B43J	1	1	0	3	
+B44J	1	1	0	2	
+B46E	1	1	0	1	adventure,puzzle
+B46P	1	1	0	1	adventure,puzzle
+B47E	1	1	0	1	simulation
+B47P	1	1	0	1	simulation
+B48J	4	1	0	2	
+B49P	1	1	0	1	action,adventure
+B4AJ	1	1	0	2	
+B4BE	2	1	0	2	
+B4BJ	2	1	0	2	
+B4BP	2	1	0	2	
+B4CJ	1	1	0	2	
+B4DE	1	1	0	1	
+B4DP	1	1	0	1	
+B4DX	1	1	0	-	
+B4DY	1	1	0	1	
+B4EE	1	1	0	1	puzzle
+B4EP	1	1	0	1	puzzle
+B4EX	1	1	0	1	puzzle
+B4EY	1	1	0	1	puzzle
+B4FJ	2	1	0	3	role-playing
+B4GJ	1	1	0	2	
+B4HE	1	1	0	1	action,platformer
+B4HP	1	1	0	1	action,platformer
+B4IJ	1	1	0	5	
+B4JE	1	1	0	1	
+B4JP	1	1	0	1	
+B4KJ	1	1	0	2	
+B4LJ	1	1	0	2	
+B4MD	1	1	0	1	
+B4ME	1	1	0	1	
+B4MX	1	1	0	1	
+B4NJ	1	1	0	2	
+B4NK	1	1	0	2	
+B4OP	1	1	0	1	
+B4QJ	1	1	0	2	
+B4RE	1	1	0	1	
+B4TE	8	8	1	2	party,puzzle
+B4TJ	8	1	1	2	party,puzzle
+B4TP	8	8	1	2	party,puzzle
+B4UJ	1	1	0	3	
+B4VD	1	1	0	1	
+B4XJ	1	1	0	2	
+B4YJ	2	1	0	1	
+B4ZP	1	1	0	2	
+B52E	1	1	0	1	
+B52P	1	1	0	1	
+B53J	8	1	0	3	
+B54J	1	1	0	2	
+B55E	1	1	0	1	
+B55P	1	1	0	1	
+B56J	1	1	0	5	
+B57E	1	1	0	2	
+B58E	1	1	0	1	
+B58L	1	1	0	-	
+B58P	1	1	0	1	
+B59J	1	1	0	2	
+B5AP	1	1	0	1	
+B5BD	6	1	1	2	action,shooter
+B5BE	6	1	1	2	action,shooter
+B5BF	6	1	1	2	action,shooter
+B5BL	6	1	1	-	action,shooter
+B5BP	6	1	1	2	action,shooter
+B5BX	6	1	1	2	action,shooter
+B5CE	1	1	0	1	
+B5CX	1	1	0	-	
+B5DJ	1	1	0	2	
+B5EJ	1	1	0	3	role-playing,simulation
+B5FJ	1	1	0	5	
+B5GJ	1	1	0	6	
+B5HE	1	1	0	1	
+B5JE	1	1	0	1	
+B5JP	1	1	0	1	
+B5KJ	1	1	0	2	
+B5LH	1	1	0	1	
+B5ME	1	1	0	1	
+B5NE	1	1	0	1	
+B5NP	1	1	0	1	
+B5OE	1	1	0	1	
+B5PJ	1	1	0	1	puzzle,role-playing,sports
+B5RE	4	1	0	1	action,music
+B5RP	4	1	0	1	action,music
+B5TE	1	1	0	1	
+B5UE	1	1	0	2	
+B5VE	1	4	1	1	action,platformer
+B5WN	1	1	0	1	adventure,educational,puzzle
+B5WQ	1	1	0	1	adventure,educational,puzzle
+B5XP	1	1	0	3	
+B5YP	1	1	0	1	
+B5ZE	1	1	0	1	
+B5ZP	1	1	0	1	
+B62J	1	1	0	5	
+B64D	1	1	0	1	
+B65D	1	1	0	1	educational
+B66E	1	1	0	1	role-playing
+B66P	1	1	0	1	role-playing
+B67H	1	1	0	2	
+B68P	1	1	0	1	
+B69P	1	1	0	1	
+B6AE	1	1	0	1	
+B6BE	2	2	0	1	sports
+B6BP	2	2	0	1	sports
+B6CE	1	1	0	2	
+B6EE	1	1	0	1	action,adventure,music
+B6EP	1	1	0	1	action,adventure,music
+B6FE	2	1	0	1	action,adventure
+B6FL	2	1	0	1	action,adventure
+B6FP	2	1	0	1	action,adventure
+B6FX	2	1	0	1	action,adventure
+B6FY	2	1	0	1	action,adventure
+B6GE	1	1	0	1	
+B6GP	1	1	0	1	
+B6HI	1	1	0	1	
+B6IE	1	1	0	2	adventure,puzzle
+B6IP	1	1	0	2	adventure,puzzle
+B6IX	1	1	0	2	adventure,puzzle
+B6JE	1	1	0	1	puzzle
+B6JP	1	1	0	1	puzzle
+B6JZ	1	1	0	1	puzzle
+B6KP	1	1	0	3	action,adventure
+B6LE	1	1	0	2	
+B6NP	1	1	0	1	
+B6OE	4	4	0	1	racing
+B6OP	4	4	0	1	racing
+B6OX	4	4	0	1	racing
+B6PM	1	1	0	1	educational
+B6PN	1	1	0	1	educational
+B6PQ	1	1	0	1	educational
+B6QP	1	1	0	1	puzzle
+B6QY	1	1	0	1	puzzle
+B6QZ	1	1	0	1	puzzle
+B6RE	2	1	0	2	action,role-playing,strategy
+B6RP	4	1	0	2	action,role-playing,strategy
+B6RX	4	1	0	-	action,role-playing,strategy
+B6RZ	4	1	0	2	action,role-playing,strategy
+B6SE	1	1	0	1	action,adventure
+B6SP	1	1	0	1	action,adventure
+B6TE	1	1	0	2	action,adventure
+B6TP	1	1	0	1	action,adventure
+B6TX	1	1	0	1	action,adventure
+B6UD	1	1	0	1	
+B6VE	1	1	0	1	
+B6WE	1	1	0	2	
+B6XJ	2	1	0	3	
+B6YD	1	1	0	2	
+B6ZE	1	1	0	3	action,adventure,platformer
+B6ZJ	1	1	0	3	action,adventure,platformer
+B6ZP	1	1	0	3	action,adventure,platformer
+B72J	1	1	0	1	
+B74J	1	1	0	2	
+B75J	4	1	0	2	
+B76E	1	1	0	1	racing
+B76P	1	1	0	1	racing
+B77F	1	1	0	1	educational
+B78F	1	1	0	1	
+B79P	1	1	0	1	action,adventure,shooter
+B7AP	1	1	0	1	
+B7CP	5	1	0	2	
+B7EE	1	1	0	1	
+B7FE	1	1	0	1	
+B7GP	1	1	0	1	
+B7HE	2	2	0	2	adventure
+B7HP	2	2	0	2	adventure
+B7IP	1	1	0	1	
+B7JP	1	1	0	1	action,platformer
+B7KJ	2	1	0	2	
+B7LE	1	1	0	1	
+B7LP	1	1	0	1	
+B7ME	1	1	0	1	
+B7NE	8	1	0	3	action,adventure,fighting
+B7NP	8	1	0	3	action,adventure,fighting
+B7PJ	4	1	0	3	
+B7QJ	5	1	0	5	
+B7VE	1	1	0	1	
+B7VF	1	1	0	1	
+B7WD	1	1	0	2	
+B7WE	1	1	0	2	
+B7WP	1	1	0	2	
+B7WX	1	1	0	2	
+B7XJ	1	1	0	3	
+B7YE	1	1	0	2	
+B7ZE	1	1	0	1	music
+B7ZP	1	1	0	1	music
+B7ZX	1	1	0	1	music
+B82P	1	1	0	1	
+B83E	1	1	0	1	action,adventure
+B83P	1	1	0	1	action,adventure
+B84E	1	1	0	1	
+B85D	1	1	0	1	educational
+B86E	1	1	0	1	
+B86P	1	1	0	1	
+B89J	4	1	0	5	
+B8AP	1	1	0	1	
+B8BP	1	1	0	2	party
+B8HD	1	1	0	2	
+B8HE	1	1	0	2	
+B8HF	1	1	0	2	
+B8HP	1	1	0	2	
+B8HX	1	1	0	2	
+B8IE	1	1	0	1	
+B8IP	1	1	0	1	
+B8JJ	1	1	0	5	
+B8KD	1	1	0	2	puzzle,sports
+B8KE	1	1	0	2	puzzle,sports
+B8KP	1	1	0	2	puzzle,sports
+B8KX	1	1	0	2	puzzle,sports
+B8MJ	1	1	0	5	
+B8NP	1	1	0	1	
+B8OE	1	1	0	1	
+B8PJ	1	1	0	3	
+B8QP	1	1	0	1	
+B8RJ	1	1	0	2	
+B8SE	1	1	0	2	
+B8TJ	1	1	0	1	
+B8UP	1	1	0	1	
+B8VJ	1	1	0	3	
+B8YP	1	1	0	1	
+B8ZP	1	1	0	1	
+BA2E	1	1	0	1	
+BA3P	1	1	0	1	
+BA4J	1	1	0	2	
+BA5P	1	1	0	1	educational
+BA6D	1	1	0	2	
+BA7J	1	1	0	2	
+BA8E	1	1	0	1	
+BA9J	1	1	0	2	
+BABP	1	1	0	2	simulation
+BAGE	1	1	0	1	adventure
+BAGP	1	1	0	1	adventure
+BAGX	1	1	0	1	adventure
+BAHE	1	1	0	1	
+BAJE	1	1	0	1	
+BALJ	1	1	0	3	
+BAMP	1	1	0	2	
+BANP	1	1	0	2	
+BAOD	1	1	0	1	
+BAOE	1	1	0	1	
+BAOP	1	1	0	1	
+BAOX	1	1	0	1	
+BAPJ	1	1	0	1	
+BAQS	1	1	0	2	educational
+BARJ	1	1	0	5	
+BATE	1	1	0	2	simulation
+BATP	1	1	0	2	simulation
+BAVE	1	1	0	1	music
+BAVX	1	1	0	1	music
+BAWP	1	1	0	1	educational
+BAXP	1	1	0	1	
+BAZF	1	1	0	1	
+BB2E	1	1	0	2	
+BB2P	1	1	0	2	
+BB3E	1	1	0	1	
+BB3P	1	1	0	1	
+BB3X	1	1	0	1	
+BB3Y	1	1	0	1	
+BB4J	4	1	0	2	role-playing
+BB5P	1	1	0	2	
+BB7E	2	1	0	2	simulation
+BB7P	2	1	0	2	simulation
+BB7X	2	1	0	-	simulation
+BB8E	1	1	0	2	
+BB9E	1	1	0	1	action,adventure
+BB9P	1	1	0	1	action,adventure
+BBAE	1	1	0	2	
+BBBD	1	1	0	1	
+BBDJ	1	1	0	-	
+BBED	1	1	0	1	
+BBFD	1	1	0	1	
+BBJJ	2	1	0	3	role-playing
+BBKE	1	1	0	2	action,role-playing,strategy
+BBKP	1	1	0	2	action,role-playing,strategy
+BBLE	1	1	0	1	
+BBLP	1	1	0	1	
+BBME	1	1	0	1	
+BBMP	1	1	0	1	
+BBND	1	2	0	2	strategy
+BBNH	1	2	0	2	strategy
+BBOJ	2	1	0	1	
+BBPF	1	1	0	1	educational
+BBQE	1	1	0	1	
+BBQP	1	1	0	1	
+BBSE	1	1	0	1	
+BBUE	2	2	1	3	action,adventure,role-playing
+BBUJ	2	1	1	3	action,adventure,role-playing
+BBUK	2	1	1	3	action,adventure,role-playing
+BBUP	2	2	1	3	action,adventure,role-playing
+BBUX	2	1	1	3	action,adventure,role-playing
+BBUY	2	1	1	3	action,adventure,role-playing
+BBUZ	2	1	1	3	action,adventure,role-playing
+BBVE	1	1	0	1	
+BBVP	1	1	0	1	
+BBWD	1	1	0	2	
+BBXE	1	1	0	1	educational
+BBXP	1	1	0	1	educational
+BBYE	1	1	0	1	educational
+BBYP	1	1	0	1	educational
+BBZE	1	1	0	1	
+BC3P	1	1	0	1	
+BC4J	1	1	0	2	
+BC5P	1	1	0	2	
+BC7E	1	1	0	1	
+BC8E	1	1	0	1	
+BCAP	5	5	0	2	strategy
+BCCP	1	1	0	2	
+BCDJ	2	1	0	2	
+BCDK	2	1	0	2	
+BCEP	1	1	0	2	sports
+BCEU	1	1	0	2	sports
+BCFP	1	1	0	2	
+BCGE	4	1	0	2	
+BCGJ	4	1	0	2	
+BCGX	4	1	0	2	
+BCHE	1	1	0	1	action,shooter
+BCHP	1	1	0	1	action,shooter
+BCIE	1	1	0	2	adventure
+BCIP	1	1	0	2	adventure
+BCJK	4	1	0	3	
+BCKJ	1	1	0	2	
+BCLE	4	1	0	2	
+BCLJ	4	1	0	2	
+BCME	1	1	0	1	puzzle
+BCMP	1	1	0	1	puzzle
+BCNJ	3	1	0	5	
+BCOP	1	1	0	1	
+BCPE	4	1	0	2	simulation
+BCPX	4	1	0	2	simulation
+BCQE	1	1	0	1	
+BCSE	4	1	0	2	simulation
+BCSJ	4	1	0	2	simulation
+BCSX	4	1	0	2	simulation
+BCUE	1	1	0	1	action,party
+BCWI	1	1	0	1	
+BCXJ	2	1	0	5	
+BCYF	1	1	0	1	
+BCZP	1	1	0	2	
+BD2E	6	1	0	2	sports
+BD2J	6	1	0	2	sports
+BD2P	1	6	0	2	sports
+BD3E	1	1	0	1	action,platformer
+BD3P	1	1	0	1	action,platformer
+BD5D	1	1	0	2	simulation
+BD7E	1	1	0	1	
+BD8X	1	1	0	1	educational
+BD9P	1	1	0	2	
+BDAE	1	1	0	1	
+BDBE	2	1	0	2	action,adventure,fighting
+BDBJ	2	1	0	2	action,adventure,fighting
+BDBP	2	1	0	2	action,adventure,fighting
+BDCE	1	1	0	1	
+BDDP	1	1	0	1	
+BDEE	1	1	0	2	action,adventure
+BDEJ	1	1	0	2	action,adventure
+BDEP	1	1	0	2	action,adventure
+BDGJ	1	1	0	2	
+BDHP	1	1	0	2	
+BDID	1	1	0	1	
+BDIE	1	1	0	1	
+BDIP	1	1	0	1	
+BDIX	1	1	0	1	
+BDJE	1	1	0	-	
+BDLE	1	1	0	1	
+BDMP	1	1	0	2	
+BDNJ	4	1	0	3	role-playing
+BDOX	1	1	0	1	
+BDPE	1	1	0	1	educational
+BDPL	1	1	0	-	educational
+BDPP	1	1	0	1	educational
+BDPX	1	1	0	1	educational
+BDPY	1	1	0	1	educational
+BDRE	2	1	0	5	action,platformer
+BDRP	2	1	0	5	action,platformer
+BDTD	1	1	0	1	
+BDUE	1	1	0	1	action
+BDUP	1	1	0	1	action
+BDVE	1	1	0	1	simulation,strategy
+BDVP	1	1	0	1	simulation,strategy
+BDWE	1	1	0	1	action,platformer,puzzle
+BDWP	1	1	0	1	action,platformer,puzzle
+BDXJ	1	1	0	1	
+BDYD	6	1	1	2	action,shooter,simulation
+BDYE	6	1	1	2	action,shooter,simulation
+BDYF	6	1	1	2	action,shooter,simulation
+BDYP	6	1	1	2	action,shooter,simulation
+BDYX	6	1	1	-	action,shooter,simulation
+BDYY	6	1	1	2	action,shooter,simulation
+BDZE	1	1	0	3	
+BDZP	1	1	0	3	
+BE2E	1	1	0	3	
+BE3D	1	1	0	1	
+BE3P	1	1	0	1	
+BE3X	1	1	0	1	
+BE5J	1	1	0	2	
+BE6E	1	1	0	2	action,adventure
+BE6P	1	1	0	2	action,adventure
+BE7E	1	1	0	2	
+BE7P	1	1	0	2	
+BE8J	4	1	0	3	role-playing,sports
+BE9E	1	1	0	2	
+BE9P	1	1	0	2	
+BEBD	4	1	1	3	role-playing,sports
+BEBF	4	1	1	3	role-playing,sports
+BEBI	4	1	1	3	role-playing,sports
+BEBJ	4	1	1	3	role-playing,sports
+BEBP	4	1	1	3	role-playing,sports
+BEBS	4	1	1	3	role-playing,sports
+BECX	1	1	0	3	
+BEED	4	1	1	3	role-playing,sports
+BEEF	4	1	1	3	role-playing,sports
+BEEI	4	1	1	3	role-playing,sports
+BEEJ	4	1	1	3	role-playing,sports
+BEEP	4	1	1	3	role-playing,sports
+BEES	4	1	1	3	role-playing,sports
+BEFE	4	1	0	1	party
+BEFP	4	1	0	1	party
+BEGE	1	1	0	1	puzzle
+BEGP	1	1	0	1	puzzle
+BEGX	1	1	0	1	puzzle
+BEHE	1	1	0	2	educational
+BEHP	1	1	0	2	educational
+BEIP	1	1	0	1	
+BEJD	1	1	0	1	
+BEKJ	1	1	0	3	
+BELJ	3	1	0	2	role-playing
+BELK	3	1	0	2	role-playing
+BENP	1	1	0	1	
+BEPE	1	1	0	2	educational,music
+BEPP	1	1	0	2	educational,music
+BEQJ	1	1	0	2	
+BERE	1	1	0	1	
+BERU	1	1	0	1	
+BESE	1	1	0	1	
+BETJ	1	1	0	5	
+BEUJ	1	1	0	3	
+BEVJ	1	1	0	3	
+BEWE	1	1	0	2	simulation
+BEWP	1	1	0	2	simulation
+BEXE	1	1	0	1	
+BEYE	1	1	0	1	music
+BEYP	1	1	0	1	music
+BEZJ	1	1	0	3	
+BF2J	2	1	0	5	
+BF4J	1	1	0	2	
+BF5P	1	1	0	2	
+BF6P	1	1	0	1	
+BF7P	1	1	0	1	
+BF8P	1	1	0	1	
+BF9P	1	1	0	1	
+BFAE	4	1	0	3	sports
+BFAK	4	1	0	3	sports
+BFAP	4	1	0	3	sports
+BFBE	1	1	0	2	
+BFBP	1	1	0	2	
+BFCE	1	1	0	1	
+BFCX	1	1	0	1	
+BFDE	1	1	0	1	puzzle,strategy
+BFDX	1	1	0	1	puzzle,strategy
+BFDY	1	1	0	1	puzzle,strategy
+BFEN	1	1	0	1	action
+BFEQ	1	1	0	1	action
+BFGE	1	1	0	3	
+BFJE	1	1	0	2	
+BFKX	1	1	0	1	action,educational
+BFLE	4	2	1	2	action,adventure,racing,simulation
+BFLP	4	2	1	2	action,adventure,racing,simulation
+BFMP	1	1	0	2	
+BFNP	1	1	0	1	
+BFOD	1	1	0	1	
+BFPJ	1	1	0	2	
+BFQP	1	1	0	1	
+BFRD	1	1	0	2	
+BFSX	1	1	0	1	action,adventure,puzzle
+BFTP	1	1	0	1	
+BFUE	1	1	0	1	
+BFVP	1	1	0	1	
+BFWD	1	1	0	1	
+BFXE	4	1	0	2	role-playing
+BFXJ	4	1	0	2	role-playing
+BFXP	4	1	0	2	role-playing
+BFYF	1	1	0	1	
+BFZE	1	1	0	1	
+BFZP	1	1	0	1	
+BG2J	2	1	0	5	
+BG3J	1	1	0	2	
+BG4J	1	1	0	2	
+BG5J	1	1	0	2	
+BG6E	1	1	0	2	
+BG7E	1	1	0	1	
+BG8J	2	1	0	3	
+BG9J	1	1	0	5	
+BGBP	1	1	0	2	
+BGCP	4	1	0	1	party
+BGEE	1	1	0	1	
+BGEP	1	1	0	1	
+BGGE	1	1	0	5	
+BGGP	1	1	0	5	
+BGHE	1	1	0	1	music
+BGHP	1	1	0	1	music
+BGIE	1	1	0	1	action,adventure
+BGIP	1	1	0	1	action,adventure
+BGJD	1	1	0	2	
+BGKP	1	1	0	1	
+BGLE	1	1	0	1	
+BGLP	1	1	0	1	
+BGME	1	1	0	3	action,adventure
+BGMP	1	1	0	3	action,adventure
+BGOP	1	1	0	2	
+BGPP	1	1	0	2	puzzle
+BGQE	1	1	0	2	
+BGQP	1	1	0	2	
+BGRJ	1	1	0	2	
+BGTE	1	1	0	2	adventure,puzzle
+BGTJ	1	1	0	2	adventure,puzzle
+BGTP	1	1	0	2	adventure,puzzle
+BGUJ	1	1	0	3	
+BGVJ	6	1	0	2	
+BGWJ	1	1	0	2	
+BGXP	1	1	0	2	
+BGYP	1	1	0	1	
+BGZE	1	1	0	2	simulation
+BGZP	1	1	0	2	simulation
+BH2E	2	1	1	3	action,platformer,puzzle
+BH2J	2	1	1	3	action,platformer,puzzle
+BH2P	2	1	1	3	action,platformer,puzzle
+BH2X	2	1	1	3	action,platformer,puzzle
+BH3P	2	1	0	2	simulation
+BH4E	1	1	0	1	
+BH6J	2	1	0	2	
+BH7E	1	1	0	1	
+BH8E	1	1	0	1	
+BH9J	1	1	0	2	
+BHBE	1	1	0	1	educational
+BHBP	1	1	0	1	educational
+BHCD	1	1	0	1	adventure
+BHCH	1	1	0	1	adventure
+BHDD	1	1	0	1	
+BHDE	1	1	0	1	
+BHDP	1	1	0	1	
+BHDX	1	1	0	1	
+BHED	1	1	0	2	
+BHFJ	1	1	0	3	
+BHGE	1	1	0	1	
+BHGP	1	1	0	1	
+BHHP	1	1	0	1	action,platformer
+BHIP	1	1	0	2	
+BHKJ	1	1	0	2	
+BHLD	1	1	0	2	simulation
+BHLF	1	1	0	2	simulation
+BHLH	1	1	0	2	simulation
+BHMX	1	1	0	1	action,platformer
+BHMZ	1	1	0	1	action,platformer
+BHNJ	1	1	0	2	
+BHOE	1	1	0	1	
+BHOP	1	1	0	1	
+BHQJ	1	1	0	2	
+BHRD	1	1	0	1	adventure,puzzle
+BHRE	1	1	0	1	adventure,puzzle
+BHRX	1	1	0	1	adventure,puzzle
+BHRY	1	1	0	1	adventure,puzzle
+BHUP	1	1	0	1	
+BHVE	1	1	0	1	party
+BHVP	1	1	0	1	party
+BHWE	1	1	0	1	
+BHXJ	3	1	0	2	
+BHYD	1	1	0	1	adventure
+BHYE	1	1	0	1	adventure
+BHYP	1	1	0	1	adventure
+BHYX	1	1	0	1	adventure
+BHZE	1	1	0	3	
+BHZP	1	1	0	3	
+BIBE	2	1	0	3	simulation
+BIBP	2	1	0	3	simulation
+BIDJ	1	1	0	3	
+BIGE	1	1	0	1	
+BIGP	1	1	0	1	
+BIHE	1	1	0	2	
+BIIE	1	1	0	1	simulation
+BIIX	1	1	0	1	simulation
+BIKJ	1	1	0	5	
+BIMJ	2	1	0	5	
+BINE	1	1	0	1	
+BIOE	1	1	0	1	action,adventure
+BIOP	1	1	0	1	action,adventure
+BIPJ	4	1	0	2	
+BIRE	1	1	0	1	
+BIRP	1	1	0	1	
+BITJ	1	1	0	5	
+BIUE	1	1	0	1	
+BIVE	4	4	0	1	action,platformer,puzzle
+BIVJ	4	1	0	1	action,platformer,puzzle
+BIVP	4	4	0	1	action,platformer,puzzle
+BIWE	1	1	0	2	
+BIWP	1	1	0	2	
+BIWX	1	1	0	2	
+BIYJ	1	1	0	5	
+BIZH	1	1	0	1	
+BJ2E	1	1	0	1	
+BJ2P	1	1	0	1	
+BJ3E	5	1	0	5	
+BJ3J	5	1	0	5	
+BJ4E	1	1	0	1	
+BJ4P	1	1	0	1	
+BJ5P	1	1	0	1	puzzle
+BJ5X	1	1	0	1	puzzle
+BJ5Y	1	1	0	1	puzzle
+BJ7E	1	1	0	1	puzzle
+BJ7P	1	1	0	1	puzzle
+BJ7X	1	1	0	1	puzzle
+BJ8P	1	4	0	2	puzzle,simulation
+BJ9J	4	1	0	2	
+BJAD	1	1	0	3	
+BJAE	1	1	0	2	
+BJBD	4	1	1	1	action,shooter
+BJBE	4	1	1	1	action,shooter
+BJBF	4	1	1	1	action,shooter
+BJBP	4	1	1	1	action,shooter
+BJBX	4	1	1	-	action,shooter
+BJCD	6	1	1	2	action,shooter
+BJCE	6	1	1	2	action,shooter
+BJCF	6	1	1	2	action,shooter
+BJCI	6	1	1	2	action,shooter
+BJCP	6	1	1	2	action,shooter
+BJCS	6	1	1	2	action,shooter
+BJCZ	6	1	1	-	action,shooter
+BJDE	1	1	0	2	
+BJEJ	4	1	0	3	
+BJFX	1	1	0	3	action,educational
+BJHF	1	1	0	1	adventure,puzzle
+BJHP	1	1	0	1	adventure,puzzle
+BJHX	1	1	0	1	adventure,puzzle
+BJHY	1	1	0	1	adventure,puzzle
+BJJE	1	1	0	1	
+BJKJ	1	1	0	2	
+BJLE	1	1	0	2	
+BJME	2	1	0	2	
+BJMJ	2	1	0	1	
+BJNP	1	1	0	1	
+BJOE	1	1	0	1	
+BJOP	1	1	0	1	
+BJPJ	4	1	0	2	
+BJRE	1	1	0	1	
+BJRP	1	1	0	1	
+BJRX	1	1	0	1	
+BJSE	1	1	0	3	
+BJSP	1	1	0	3	
+BJUJ	1	1	0	3	
+BJYD	1	1	0	1	puzzle
+BJYP	1	1	0	1	puzzle
+BJYX	1	1	0	1	puzzle
+BK3J	2	1	0	3	
+BK4J	1	1	0	2	
+BK5J	1	1	0	-	
+BK6J	1	1	0	2	
+BK9E	4	1	0	3	action,adventure
+BK9J	4	1	0	3	action,adventure
+BK9P	4	1	0	3	action,adventure
+BKAJ	1	1	0	3	adventure
+BKBD	1	1	0	1	
+BKCE	1	2	0	6	simulation
+BKDX	1	1	0	1	
+BKEE	1	1	0	2	
+BKEP	1	1	0	2	
+BKFD	1	1	0	2	
+BKGD	1	1	0	2	
+BKHJ	1	1	0	3	
+BKIE	4	4	0	7	action,adventure
+BKIJ	4	1	0	7	action,adventure
+BKIP	4	4	0	7	action,adventure
+BKJJ	1	1	0	2	
+BKKJ	1	1	0	3	
+BKLJ	1	1	0	2	
+BKMJ	1	1	0	2	
+BKOE	1	1	0	3	
+BKPJ	1	1	0	2	
+BKQE	1	1	0	1	
+BKQK	1	1	0	1	
+BKRE	1	1	0	1	fighting
+BKSJ	4	1	0	2	
+BKTJ	1	1	0	2	
+BKUE	4	1	0	5	adventure,simulation
+BKUJ	4	1	0	5	adventure,simulation
+BKUP	4	1	0	5	adventure,simulation
+BKVX	1	1	0	1	
+BKWE	1	1	0	2	puzzle
+BKWP	1	1	0	2	puzzle
+BKXJ	3	1	0	3	
+BKYE	1	1	0	2	
+BKYP	1	1	0	2	
+BL2F	1	1	0	1	
+BL3J	1	1	0	2	
+BL4J	1	1	0	2	
+BL5D	1	1	0	2	educational
+BL6D	1	1	0	2	
+BL7M	1	1	0	1	educational
+BL7N	1	1	0	1	educational
+BL7Q	1	1	0	1	educational
+BL7X	1	1	0	1	educational
+BL9E	1	1	0	1	action,adventure
+BL9P	1	1	0	1	action,adventure
+BLAE	1	1	0	2	
+BLBE	1	1	0	2	
+BLBP	1	1	0	2	
+BLCE	1	1	0	2	
+BLCP	1	1	0	2	
+BLDE	1	1	0	2	
+BLDP	1	1	0	2	
+BLEJ	2	1	0	3	
+BLFD	2	1	1	3	adventure,puzzle
+BLFE	2	1	1	3	adventure,puzzle
+BLFF	2	1	1	3	adventure,puzzle
+BLFH	2	1	1	3	adventure,puzzle
+BLFI	2	1	1	3	adventure,puzzle
+BLFJ	2	1	1	3	adventure,puzzle
+BLFP	2	1	1	3	adventure,puzzle
+BLFS	2	1	1	3	adventure,puzzle
+BLHE	1	1	0	1	action,platformer
+BLHP	1	1	0	1	action,platformer
+BLIJ	2	1	0	3	
+BLJE	2	1	0	1	action
+BLJP	2	1	0	1	action
+BLKD	1	1	0	1	
+BLKX	1	1	0	1	
+BLLE	1	1	0	3	
+BLMP	1	1	0	1	educational
+BLMX	1	1	0	1	educational
+BLOP	1	1	0	1	
+BLPE	1	1	0	2	action,adventure
+BLPP	1	1	0	2	action,adventure
+BLQX	1	1	0	1	educational
+BLRE	1	1	0	1	
+BLRP	1	1	0	1	
+BLSE	1	1	0	1	
+BLSP	1	1	0	1	
+BLTE	1	1	0	1	
+BLUJ	2	1	0	3	
+BLVD	1	1	0	1	
+BLWD	1	1	0	1	
+BLXN	1	1	0	8	educational
+BLXQ	1	1	0	8	educational
+BLYN	1	1	0	8	action,puzzle
+BLYQ	1	1	0	8	action,puzzle
+BLZP	1	1	0	1	educational
+BM2J	4	1	0	3	
+BM3J	1	1	0	3	role-playing
+BM4P	1	1	0	2	
+BM7J	2	1	0	3	
+BM8E	1	1	0	1	
+BM8P	1	1	0	1	
+BM9J	2	1	0	3	role-playing
+BMCP	4	4	0	1	
+BMDE	1	1	0	1	
+BMDP	1	1	0	1	
+BMEJ	1	1	0	3	
+BMFP	1	1	0	2	
+BMGE	1	1	0	1	
+BMGP	1	1	0	1	
+BMHP	1	1	0	1	simulation
+BMJE	1	1	0	1	
+BMKE	1	1	0	1	
+BMLE	1	1	0	1	
+BMME	1	1	0	1	
+BMND	1	1	0	1	
+BMOJ	4	1	1	5	simulation
+BMQP	1	1	0	1	action,adventure,puzzle
+BMRX	1	1	0	1	
+BMTE	1	1	0	3	role-playing
+BMTJ	1	1	0	3	role-playing
+BMUE	2	2	0	1	action,adventure
+BMUK	2	2	0	1	action,adventure
+BMUP	2	2	0	1	action,adventure
+BMUX	2	2	0	-	action,adventure
+BMUY	2	2	0	1	action,adventure
+BMVE	1	1	0	1	puzzle
+BMVP	1	1	0	1	puzzle
+BMVX	1	1	0	1	puzzle
+BMWX	1	2	0	2	educational
+BMWY	1	2	0	2	educational
+BMXE	1	1	0	1	
+BMXP	1	1	0	1	
+BMYD	1	1	0	2	
+BMYE	1	1	0	2	
+BMZP	1	1	0	2	puzzle
+BN2F	1	1	0	2	
+BN3F	1	1	0	2	
+BN4F	1	1	0	2	
+BN5F	1	1	0	2	
+BN6F	1	1	0	2	
+BN7N	1	1	0	1	action,platformer
+BN8E	1	1	0	1	
+BNAE	1	1	0	1	adventure,puzzle
+BNAP	1	1	0	1	adventure,puzzle
+BNBJ	1	1	0	3	
+BNCJ	1	1	0	2	
+BNDE	1	1	0	1	
+BNDP	1	1	0	1	
+BNED	1	1	0	1	adventure,puzzle
+BNEH	1	1	0	1	adventure,puzzle
+BNFH	1	1	0	1	
+BNGJ	1	1	0	5	
+BNHJ	1	1	0	2	
+BNIP	1	1	0	1	
+BNJP	1	1	0	1	
+BNKJ	2	1	0	3	simulation
+BNLE	1	1	0	1	
+BNME	1	1	0	1	
+BNMX	1	1	0	1	
+BNNE	4	4	0	2	action,racing
+BNNJ	4	4	0	2	action,racing
+BNNP	4	4	0	2	action,racing
+BNOP	1	1	0	1	
+BNPP	1	1	0	1	
+BNQE	1	1	0	1	
+BNQP	1	1	0	1	
+BNRE	1	1	0	3	
+BNRP	1	1	0	3	
+BNSE	1	1	0	1	
+BNUP	1	1	0	1	party,simulation
+BNUX	1	1	0	1	party,simulation
+BNVP	1	1	0	1	
+BNWP	1	1	0	1	puzzle
+BNXE	4	1	0	2	
+BNXJ	4	1	0	2	
+BNXK	4	1	0	-	
+BNYE	1	1	0	1	action
+BNYP	1	1	0	1	action
+BNYX	1	1	0	1	action
+BNYY	1	1	0	1	action
+BNZP	1	1	0	1	
+BO2J	1	1	0	2	
+BO4J	4	1	0	3	
+BO5E	1	1	0	5	adventure,role-playing
+BO5J	1	1	0	5	adventure,role-playing
+BO5P	1	1	0	5	adventure,role-playing
+BO6J	1	1	0	2	
+BO7J	1	1	0	5	
+BO8D	1	1	0	1	
+BO9J	2	1	0	3	
+BOAP	1	1	0	1	action,adventure
+BOBJ	1	1	0	1	
+BOCJ	1	1	0	3	
+BOEJ	4	1	0	3	
+BOHJ	1	1	0	3	
+BOIP	1	1	0	2	
+BOJD	4	1	0	2	fighting
+BOJF	4	1	0	2	fighting
+BOJJ	4	1	0	2	fighting
+BOJP	4	1	0	2	fighting
+BOKJ	1	1	0	2	
+BOLJ	1	1	0	3	
+BONJ	4	1	0	3	
+BOOE	1	1	0	2	action,adventure
+BOOJ	1	1	0	2	action,adventure
+BOOP	1	1	0	2	action,adventure
+BOPF	1	1	0	1	
+BOQJ	1	1	0	5	
+BORJ	1	1	0	3	
+BOSJ	1	1	0	3	
+BOTJ	1	1	0	5	
+BOUP	1	1	0	1	
+BOWK	4	1	0	2	
+BOXJ	3	1	0	5	
+BOYJ	2	1	0	2	
+BOZE	1	1	0	1	
+BOZP	1	1	0	1	
+BP2E	1	1	0	1	party,simulation
+BP2P	1	1	0	1	party,simulation
+BP6E	1	1	0	1	
+BP7M	1	1	0	1	educational
+BP7N	1	1	0	1	educational
+BP7Q	1	1	0	1	educational
+BP7X	1	1	0	1	educational
+BP8M	1	1	0	1	educational
+BP8N	1	1	0	1	educational
+BP8Q	1	1	0	1	educational
+BP9E	1	1	0	2	
+BP9P	1	1	0	2	
+BPAE	1	1	0	2	
+BPAP	1	1	0	2	
+BPBF	1	1	0	1	
+BPDE	1	1	0	2	simulation
+BPDP	1	1	0	2	simulation
+BPFE	4	1	0	2	action,platformer
+BPFP	4	1	0	2	action,platformer
+BPFX	4	1	0	-	action,platformer
+BPFY	4	1	0	2	action,platformer
+BPHJ	1	1	0	5	
+BPIP	1	1	0	1	
+BPJP	1	1	0	1	
+BPLP	1	1	0	1	simulation
+BPME	4	1	0	1	simulation
+BPMP	4	1	0	1	simulation
+BPNE	1	1	0	2	
+BPNP	1	1	0	2	
+BPOJ	4	1	0	3	
+BPPJ	2	1	0	5	
+BPQE	1	1	0	1	
+BPRE	1	1	0	1	strategy
+BPRP	1	1	0	1	strategy
+BPRX	1	1	0	1	strategy
+BPSP	4	1	0	2	racing
+BPUJ	2	1	0	5	
+BPVD	1	1	0	2	educational,puzzle
+BPVE	1	1	0	2	educational,puzzle
+BPVP	1	1	0	2	educational,puzzle
+BPWE	1	1	0	1	
+BPWP	1	1	0	1	
+BPXQ	1	1	0	3	educational
+BPYE	2	2	0	1	simulation
+BPYP	2	2	0	1	simulation
+BPZE	1	1	0	1	puzzle
+BPZP	1	1	0	1	puzzle
+BQ2J	8	1	0	3	
+BQ3J	1	1	0	2	
+BQ4J	1	1	0	2	
+BQ5X	1	1	0	1	educational
+BQ5Y	1	1	0	1	educational
+BQ6J	2	1	0	3	
+BQ7Q	1	1	0	1	
+BQ8E	1	4	0	2	puzzle,simulation
+BQ8J	1	4	0	2	puzzle,simulation
+BQ9J	1	1	0	2	
+BQAJ	1	1	0	5	
+BQBJ	5	1	0	2	
+BQBK	5	1	0	-	
+BQDJ	1	1	0	2	
+BQEH	1	1	0	2	
+BQFJ	1	1	0	2	
+BQGE	1	1	0	1	
+BQHD	1	1	0	2	
+BQIJ	1	1	0	2	
+BQJJ	2	1	0	3	
+BQKE	1	1	0	1	racing
+BQKP	1	1	0	1	racing
+BQLE	1	1	0	3	
+BQMJ	4	1	0	1	
+BQNE	1	1	0	1	
+BQNP	1	1	0	1	
+BQPJ	2	1	0	2	
+BQPK	2	1	0	2	
+BQQD	1	1	0	2	
+BQRJ	1	1	0	2	
+BQSJ	1	1	0	3	
+BQUJ	2	1	0	2	
+BQVJ	4	1	0	3	
+BQWJ	1	1	0	3	
+BQYE	1	1	0	1	
+BQZD	1	1	0	2	
+BR2E	1	1	0	1	
+BR3J	1	1	0	2	
+BR4P	1	1	0	3	
+BR5P	2	2	1	2	puzzle
+BR6E	2	2	0	2	
+BR6P	2	2	0	2	
+BR7E	1	1	0	2	
+BR8J	1	1	0	1	
+BR9P	1	1	0	1	action,platformer
+BRAJ	1	1	0	2	
+BRCP	1	1	0	3	
+BRFE	3	1	1	3	action,role-playing,simulation
+BRFJ	3	1	1	3	action,role-playing,simulation
+BRFP	3	1	1	3	action,role-playing,simulation
+BRGJ	1	1	0	2	
+BRHJ	1	1	0	2	
+BRIJ	1	1	0	1	
+BRJE	1	1	0	3	
+BRJJ	1	1	0	3	
+BRKH	1	1	0	2	educational
+BRLE	1	1	0	1	
+BRLX	1	1	0	1	
+BRME	2	1	0	2	puzzle
+BRMJ	2	1	0	2	puzzle
+BRMP	2	1	0	2	puzzle
+BROJ	1	1	0	3	
+BRPE	1	1	0	2	role-playing
+BRPJ	1	1	0	3	role-playing
+BRPP	1	1	0	2	role-playing
+BRQE	1	1	0	1	
+BRQJ	1	1	0	5	
+BRRJ	1	1	0	3	
+BRUE	1	1	0	1	
+BRVE	1	1	0	2	
+BRWJ	1	1	0	5	
+BRYJ	2	1	0	2	
+BRZE	2	2	1	3	action,adventure,role-playing
+BRZJ	2	1	1	3	action,adventure,role-playing
+BRZK	2	1	1	3	action,adventure,role-playing
+BRZP	2	2	1	3	action,adventure,role-playing
+BRZW	2	1	1	3	action,adventure,role-playing
+BRZX	2	1	1	3	action,adventure,role-playing
+BRZY	2	1	1	3	action,adventure,role-playing
+BRZZ	2	1	1	3	action,adventure,role-playing
+BS2E	1	1	0	5	
+BS3E	1	1	0	1	
+BS4E	1	1	0	1	
+BS5D	1	1	0	1	
+BS5E	1	1	0	1	
+BS6E	1	1	0	1	educational
+BS6P	1	1	0	1	educational
+BS7J	2	1	0	1	
+BS8E	1	1	0	2	
+BS8P	1	1	0	2	
+BS9F	1	1	0	1	
+BSAJ	1	1	0	3	
+BSBX	1	1	0	3	
+BSCD	1	1	0	2	
+BSDE	1	1	0	2	
+BSDJ	1	1	0	2	
+BSED	1	1	0	1	
+BSFP	1	1	0	1	sports
+BSHE	1	1	0	1	
+BSIE	1	1	0	1	
+BSIP	1	1	0	1	
+BSJE	1	1	0	1	
+BSJP	1	1	0	1	
+BSKE	1	1	0	3	action,adventure
+BSKJ	1	1	0	3	action,adventure
+BSLE	2	1	1	3	action,platformer,puzzle
+BSLJ	2	1	1	3	action,platformer,puzzle
+BSLP	2	1	1	3	action,platformer,puzzle
+BSLX	2	1	1	3	action,platformer,puzzle
+BSME	1	1	0	2	
+BSMP	1	1	0	2	
+BSNE	1	1	0	1	
+BSNP	1	1	0	1	
+BSOE	2	1	0	1	action,adventure,platformer
+BSOP	2	1	0	1	action,adventure,platformer
+BSOS	2	1	0	1	action,adventure,platformer
+BSPD	1	1	0	2	
+BSPE	1	1	0	2	
+BSRE	1	1	0	1	educational,party
+BSRU	1	1	0	1	educational,party
+BSSD	1	1	0	2	
+BSSE	1	1	0	2	
+BSUP	1	1	0	1	action,adventure,party
+BSVE	1	1	0	1	party
+BSVP	1	1	0	1	party
+BSWJ	1	1	0	6	
+BSXP	1	1	0	1	
+BSYE	1	1	0	2	
+BSYP	1	1	0	2	
+BT2E	4	4	1	3	racing
+BT2P	4	4	1	3	racing
+BT3J	1	1	0	3	
+BT4P	1	1	0	8	adventure,simulation
+BT4X	1	1	0	8	adventure,simulation
+BT5J	1	1	0	2	
+BT8E	1	1	0	1	puzzle
+BT8P	1	1	0	1	puzzle
+BT9P	1	1	0	1	
+BTAJ	1	1	0	3	
+BTBE	1	1	0	2	action
+BTBJ	1	1	0	2	action
+BTBP	1	1	0	2	action
+BTBX	1	1	0	2	action
+BTBY	1	1	0	2	action
+BTCE	1	1	0	1	
+BTCP	1	1	0	1	
+BTDE	1	1	0	1	simulation
+BTDP	1	1	0	1	simulation
+BTFD	1	1	0	2	
+BTGJ	1	1	0	3	
+BTHD	1	1	0	2	
+BTHE	1	1	0	2	
+BTIE	1	1	0	1	
+BTIP	1	1	0	1	
+BTIX	1	1	0	1	
+BTJE	1	1	0	2	
+BTLH	1	1	0	2	
+BTMP	1	1	0	2	
+BTNE	2	1	0	2	action,fighting
+BTNP	2	1	0	2	action,fighting
+BTOJ	1	1	0	2	
+BTPE	1	1	0	2	
+BTQE	1	1	0	1	puzzle
+BTQP	1	1	0	1	puzzle
+BTRP	1	1	0	2	
+BTTJ	1	1	0	2	
+BTUE	2	1	0	2	action
+BTUJ	2	1	0	2	action
+BTUP	1	2	0	2	action
+BTUX	1	2	0	2	action
+BTUY	1	2	0	2	action
+BTVE	1	1	0	2	
+BTVP	1	1	0	2	
+BTWE	1	1	0	1	action,platformer
+BTWP	1	1	0	1	action,platformer
+BTXE	1	1	0	1	
+BTYP	1	1	0	2	
+BTZD	1	1	0	1	
+BTZE	1	1	0	1	
+BTZP	1	1	0	1	
+BTZX	1	1	0	1	
+BTZY	1	1	0	1	
+BU2D	1	1	0	2	
+BU4D	1	1	0	2	
+BU5D	1	1	0	2	
+BU6D	1	1	0	2	
+BU7P	1	1	0	1	
+BU8E	1	1	0	1	action,adventure
+BU8P	1	1	0	1	action,adventure
+BU9P	1	1	0	1	action,platformer
+BUCJ	5	1	0	2	
+BUCK	5	1	0	-	
+BUDE	1	1	0	1	
+BUDJ	1	1	0	1	
+BUEF	1	1	0	1	puzzle
+BUEP	1	1	0	1	puzzle
+BUEX	1	1	0	1	puzzle
+BUEY	1	1	0	1	puzzle
+BUFE	1	1	0	2	
+BUGE	1	1	0	1	
+BUIE	1	1	0	1	
+BUJE	1	1	0	1	
+BUJP	1	1	0	1	
+BUKJ	4	1	0	2	
+BULQ	1	1	0	1	action,platformer,puzzle
+BULX	1	1	0	-	action,platformer,puzzle
+BUOQ	1	1	0	1	educational,puzzle
+BUOX	1	1	0	1	educational,puzzle
+BUPD	1	1	0	1	
+BUQJ	1	1	0	1	
+BURE	1	1	0	1	
+BUSP	1	1	0	2	puzzle
+BUTP	1	1	0	1	
+BUUP	1	1	0	1	
+BUVP	1	1	0	2	
+BUWP	1	1	0	1	
+BUYJ	1	1	0	2	adventure
+BUZP	1	1	0	2	
+BV2E	1	1	0	1	
+BV2P	1	1	0	1	
+BV3J	1	1	0	2	
+BV4E	1	1	0	1	
+BV6E	1	1	0	1	puzzle
+BV6P	1	1	0	1	puzzle
+BV7K	1	1	0	-	
+BV8P	1	1	0	2	puzzle
+BV9P	1	1	0	1	
+BVAP	1	1	0	1	
+BVBD	1	1	0	2	
+BVCP	1	1	0	1	
+BVDE	1	1	0	1	
+BVED	1	1	0	2	educational,puzzle
+BVEE	1	1	0	2	educational,puzzle
+BVEP	1	1	0	2	educational,puzzle
+BVGE	1	1	0	2	
+BVHE	1	1	0	1	
+BVIJ	1	1	0	2	
+BVJE	1	1	0	1	
+BVKP	1	1	0	2	
+BVLJ	1	1	0	2	
+BVMD	1	1	0	1	
+BVME	1	1	0	1	
+BVMP	1	1	0	1	
+BVMX	1	1	0	1	
+BVNE	1	1	0	1	music
+BVNP	1	1	0	1	music
+BVPE	2	1	1	6	action,platformer
+BVPP	2	1	1	6	action,platformer
+BVQD	1	1	0	2	educational
+BVRD	1	1	0	1	educational
+BVRX	1	1	0	1	educational
+BVSD	1	1	0	2	
+BVTP	1	1	0	1	
+BVVE	1	1	0	2	
+BVVP	1	1	0	2	
+BVYE	2	1	0	1	adventure,strategy
+BVYP	2	1	0	1	adventure,strategy
+BW2E	1	1	0	2	
+BW3D	1	1	0	2	adventure,music
+BW3F	1	1	0	2	adventure,music
+BW3I	1	1	0	2	adventure,music
+BW3P	1	1	0	2	adventure,music
+BW4E	1	1	0	2	
+BW4P	1	1	0	2	
+BW6E	1	1	0	1	
+BW7E	1	1	0	2	
+BW8P	2	1	0	1	puzzle
+BW8X	2	1	0	1	puzzle
+BW9E	2	1	0	2	action,adventure
+BW9P	2	1	0	2	action,adventure
+BWAP	1	1	0	2	action,adventure,educational
+BWBE	2	2	0	2	action,strategy
+BWBP	2	2	0	2	action,strategy
+BWBU	2	2	0	2	action,strategy
+BWBX	2	2	0	2	action,strategy
+BWBY	2	2	0	2	action,strategy
+BWCJ	1	1	0	2	
+BWDE	1	1	0	1	puzzle
+BWEE	1	1	0	1	party
+BWFE	1	1	0	1	
+BWGX	1	1	0	1	
+BWID	1	1	0	2	adventure,puzzle
+BWIE	1	1	0	2	adventure,puzzle
+BWIP	1	1	0	2	adventure,puzzle
+BWLP	1	1	0	3	
+BWMH	1	1	0	1	
+BWMP	1	1	0	1	
+BWNJ	1	1	0	2	
+BWOE	1	1	0	1	
+BWPE	1	1	0	1	puzzle
+BWPP	1	1	0	1	puzzle
+BWQE	1	1	0	1	
+BWRJ	4	1	0	3	
+BWUE	1	1	0	2	
+BWVE	1	1	0	1	
+BWVH	1	1	0	1	
+BWVP	1	1	0	1	
+BWWJ	1	1	0	3	
+BWXP	1	1	0	1	simulation
+BWYJ	1	1	0	3	
+BWZJ	1	1	0	3	
+BX2P	1	1	0	1	
+BX3P	1	1	0	1	
+BX4P	1	1	0	1	
+BX5P	1	1	0	1	
+BX6P	1	1	0	1	puzzle,simulation
+BX7E	1	1	0	1	
+BXCE	1	1	0	1	
+BXCP	1	1	0	1	
+BXCX	1	1	0	1	
+BXDE	1	1	0	1	
+BXEE	1	1	0	1	action,adventure
+BXEP	1	1	0	1	action,adventure
+BXFE	1	1	0	1	action,adventure
+BXFP	1	1	0	1	action,adventure
+BXGE	1	1	0	2	action,adventure
+BXGP	1	1	0	2	action,adventure
+BXJP	1	1	0	1	
+BXKP	1	1	0	1	action
+BXLI	1	1	0	2	
+BXME	1	1	0	2	adventure
+BXMP	1	1	0	2	adventure
+BXMX	1	1	0	2	adventure
+BXNE	1	1	0	1	
+BXOJ	1	1	0	3	adventure,simulation
+BXPJ	1	1	0	2	
+BXQE	1	1	0	1	
+BXQP	1	1	0	1	
+BXSE	2	2	1	3	action,platformer
+BXSJ	2	1	1	3	action,platformer
+BXSP	2	1	1	3	action,platformer
+BXUP	1	1	0	1	action,adventure
+BXVE	1	1	0	1	role-playing,strategy
+BXVP	1	1	0	1	role-playing,strategy
+BXWE	1	1	0	1	
+BXXE	1	1	0	1	
+BXYE	1	1	0	2	
+BXYP	1	1	0	2	
+BY2D	1	1	0	1	educational
+BY3D	1	1	0	1	educational
+BY4D	1	1	0	1	educational
+BY5D	1	1	0	1	educational
+BY6P	1	1	0	1	puzzle
+BY7P	1	1	0	1	
+BY8E	1	1	0	1	strategy
+BY8P	1	1	0	1	strategy
+BY9F	1	1	0	1	
+BYAE	1	1	0	1	
+BYBE	1	1	0	1	
+BYBP	1	1	0	1	
+BYCQ	4	1	0	-	party
+BYEP	1	1	0	1	
+BYGJ	1	1	0	2	
+BYHE	1	1	0	2	
+BYJJ	1	1	0	-	
+BYKJ	1	1	0	-	
+BYLE	1	1	0	1	
+BYMJ	1	1	0	2	
+BYNJ	4	1	0	3	
+BYOJ	8	8	1	3	puzzle
+BYPF	1	1	0	1	
+BYQJ	1	1	0	2	
+BYRE	1	1	0	1	
+BYSJ	4	1	0	3	
+BYTE	1	1	0	2	educational,party
+BYTP	1	1	0	2	educational,party
+BYTU	1	1	0	2	educational,party
+BYUP	1	1	0	1	
+BYVJ	1	1	0	3	
+BYWP	1	1	0	1	
+BYWX	1	1	0	1	
+BYXE	4	1	1	3	strategy
+BYXJ	4	1	1	3	strategy
+BYXK	4	1	1	3	strategy
+BYXP	4	1	1	3	strategy
+BYYE	4	1	0	3	
+BYYJ	4	1	0	3	
+BYYK	4	1	0	3	
+BYYP	4	1	0	3	
+BYZD	1	1	0	2	
+BZ2J	1	1	0	2	
+BZ3J	1	1	0	3	
+BZ6E	1	1	0	2	
+BZ6P	1	1	0	2	
+BZ7E	1	1	0	1	
+BZ8E	1	1	0	1	
+BZ8P	1	1	0	1	
+BZ9J	1	1	0	2	
+BZAE	4	1	0	1	racing
+BZAP	4	1	0	1	racing
+BZBJ	1	1	0	3	
+BZCJ	1	1	0	3	
+BZDE	1	1	0	1	action,adventure
+BZDP	1	1	0	1	action,adventure
+BZEE	1	1	0	1	
+BZFP	1	4	1	1	action,platformer
+BZFX	1	4	1	1	action,platformer
+BZGE	1	1	0	1	
+BZHE	1	1	0	1	
+BZHP	1	1	0	1	
+BZIE	1	1	0	1	
+BZJE	1	1	0	1	
+BZKJ	1	1	0	3	
+BZLP	1	1	0	2	puzzle
+BZMJ	8	1	0	6	
+BZOE	2	2	0	3	simulation
+BZOP	2	2	0	3	simulation
+BZPP	1	1	0	1	
+BZQJ	1	1	0	3	
+BZRE	1	1	0	1	
+BZSE	1	1	0	1	
+BZUE	1	1	0	2	party
+BZUP	1	1	0	2	party
+BZVE	1	1	0	2	
+BZXE	1	1	0	1	
+BZXP	1	1	0	1	
+BZYE	1	1	0	1	
+BZZE	1	1	0	1	
+BZZP	1	1	0	1	
+C22J	2	1	0	2	
+C23J	1	1	0	2	educational
+C24E	4	1	1	3	action,role-playing
+C24J	4	1	1	3	action,role-playing
+C24P	4	1	1	3	action,role-playing
+C25D	1	1	0	2	simulation
+C26D	2	1	0	2	
+C26J	2	1	0	2	
+C27E	2	1	0	3	simulation
+C27J	2	1	0	3	simulation
+C27P	2	1	0	3	simulation
+C29J	2	1	0	5	
+C2AJ	1	1	0	2	
+C2BE	1	1	0	1	
+C2BP	1	1	0	-	
+C2CF	1	1	0	1	
+C2DJ	2	1	0	2	
+C2EJ	2	1	0	3	
+C2FJ	4	1	0	2	
+C2GJ	1	1	0	2	
+C2HP	1	1	0	2	
+C2KE	1	1	0	3	
+C2LJ	1	1	0	2	
+C2ME	1	1	0	2	simulation
+C2MP	1	1	0	2	simulation
+C2MX	1	1	0	2	simulation
+C2NE	1	1	0	2	
+C2PJ	1	1	0	3	
+C2QP	1	1	0	1	action,puzzle
+C2SE	2	1	1	4	action,role-playing
+C2SJ	2	1	1	4	action,role-playing
+C2SP	2	1	1	4	action,role-playing
+C2TJ	1	1	0	3	
+C2UD	1	1	0	2	
+C2VJ	1	1	0	3	
+C2WJ	1	1	0	2	
+C2XJ	4	1	0	3	
+C2YJ	2	1	0	3	
+C2ZH	4	4	0	2	
+C2ZP	4	4	0	2	
+C32E	1	1	0	3	adventure,strategy
+C32J	1	1	0	3	adventure,strategy
+C32P	1	1	0	3	adventure,strategy
+C33J	2	1	0	1	
+C34J	1	1	0	3	
+C36J	1	1	0	1	
+C37F	1	1	0	1	
+C38E	4	2	0	5	action,adventure,puzzle,role-playing
+C38J	4	1	0	5	action,adventure,puzzle,role-playing
+C38P	4	2	0	5	action,adventure,puzzle,role-playing
+C39E	1	1	0	2	simulation
+C39P	1	1	0	2	simulation
+C3AF	1	1	0	1	
+C3BE	1	1	0	1	
+C3BP	1	1	0	1	
+C3CJ	2	1	0	1	
+C3DE	1	1	0	1	
+C3DP	1	1	0	1	
+C3EJ	1	1	0	2	
+C3FP	1	1	0	2	educational
+C3FU	1	1	0	2	educational
+C3HE	1	1	0	1	puzzle
+C3HP	1	1	0	1	puzzle
+C3HX	1	1	0	1	puzzle
+C3JD	1	1	1	3	adventure,puzzle
+C3JE	1	1	1	3	adventure,puzzle
+C3JF	1	1	1	3	adventure,puzzle
+C3JH	1	1	1	3	adventure,puzzle
+C3JI	1	1	1	3	adventure,puzzle
+C3JJ	1	1	1	3	adventure,puzzle
+C3JP	1	1	1	3	adventure,puzzle
+C3JS	1	1	1	3	adventure,puzzle
+C3KJ	1	1	0	3	
+C3NJ	1	1	0	3	
+C3OJ	1	1	0	2	
+C3PE	1	1	0	2	
+C3PP	1	1	0	2	
+C3QD	1	1	0	2	
+C3RJ	1	1	0	2	
+C3SP	1	1	0	2	sports
+C3TE	1	1	0	3	adventure
+C3TP	1	1	0	3	adventure
+C3UJ	1	1	0	2	
+C3VP	1	1	0	1	
+C3WJ	2	1	0	3	
+C3XJ	2	1	0	2	
+C3YJ	1	1	0	2	
+C42J	1	1	0	2	
+C44J	1	1	0	2	adventure
+C45J	1	1	0	2	
+C46F	1	1	0	1	
+C47F	1	1	0	1	
+C48K	4	1	0	6	
+C49E	4	1	1	5	action,adventure,fighting
+C49J	4	1	1	5	action,adventure,fighting
+C49P	4	1	1	5	action,adventure,fighting
+C4AJ	1	1	0	1	
+C4BE	1	1	0	3	
+C4BJ	1	1	0	3	
+C4BP	1	1	0	3	
+C4CJ	1	1	0	2	
+C4DJ	1	1	0	2	
+C4ES	1	1	0	1	adventure,educational
+C4FJ	1	1	0	3	
+C4GJ	1	1	0	3	role-playing,simulation
+C4HJ	1	1	0	2	
+C4IJ	1	1	0	2	
+C4JD	1	1	0	1	
+C4KP	4	4	0	1	
+C4KX	4	4	0	1	
+C4ME	1	1	0	1	
+C4MP	1	1	0	1	
+C4NJ	1	1	0	3	
+C4PJ	1	1	0	2	
+C4QD	1	1	0	2	educational,sports
+C4RE	1	1	0	1	
+C4RP	1	1	0	1	
+C4TJ	1	1	0	2	
+C4UJ	2	1	0	1	party
+C4VP	1	1	0	1	
+C4WJ	1	1	0	2	
+C4WK	1	1	0	2	
+C4YD	1	1	0	1	
+C4YP	1	1	0	1	
+C4ZE	1	1	0	2	
+C4ZP	1	1	0	2	
+C52J	1	1	0	2	
+C53P	1	1	0	1	
+C54E	1	1	0	3	
+C54P	1	1	0	3	
+C55J	1	1	0	3	
+C56E	1	1	0	2	
+C57F	1	1	0	1	
+C58P	1	1	0	1	
+C59J	1	1	0	2	
+C5AE	1	1	0	2	
+C5AP	1	1	0	2	
+C5BE	1	1	0	2	
+C5BP	1	1	0	3	
+C5CP	1	1	0	3	strategy
+C5DJ	1	1	0	1	
+C5EJ	2	1	0	5	
+C5FJ	1	1	0	2	
+C5GJ	1	1	0	2	educational
+C5IJ	1	1	0	2	
+C5JJ	1	1	0	2	
+C5KJ	1	1	0	2	
+C5LP	1	1	0	1	
+C5ME	1	1	0	1	
+C5NE	1	1	0	1	simulation
+C5NP	1	1	0	1	simulation
+C5OP	1	1	0	1	action,platformer
+C5OX	1	1	0	1	action,platformer
+C5PJ	1	1	0	2	
+C5QE	4	1	0	2	puzzle
+C5QP	4	1	0	2	puzzle
+C5QX	4	1	0	2	puzzle
+C5RJ	1	1	0	3	
+C5SE	1	1	0	1	
+C5SP	1	1	0	1	
+C5TE	1	1	0	5	
+C5UE	1	1	0	2	
+C5VS	1	1	0	1	
+C5WE	1	1	0	2	
+C5XF	1	1	0	1	
+C5YJ	4	1	0	2	
+C5ZE	1	1	0	1	
+C62D	6	1	1	1	action,shooter
+C62E	6	1	1	1	action,shooter
+C62F	6	1	1	1	action,shooter
+C62I	6	1	1	1	action,shooter
+C62L	6	1	1	-	action,shooter
+C62P	6	1	1	1	action,shooter
+C62S	6	1	1	1	action,shooter
+C63J	1	1	0	2	
+C64J	1	1	0	3	
+C65P	1	1	0	1	
+C66J	1	1	0	2	
+C66K	1	1	0	2	
+C67E	1	1	0	1	
+C68F	1	1	0	1	
+C69E	4	4	0	2	racing
+C69P	4	4	0	2	racing
+C6AI	1	1	0	1	party
+C6BP	1	1	0	2	
+C6CE	2	1	0	5	role-playing,simulation,strategy
+C6CJ	2	1	0	5	role-playing,simulation,strategy
+C6CP	2	1	0	5	role-playing,simulation,strategy
+C6DE	1	1	0	1	
+C6EP	1	1	0	2	puzzle,simulation
+C6FJ	1	1	0	2	role-playing
+C6GJ	1	1	0	3	
+C6HJ	1	1	0	1	
+C6HK	1	1	0	1	
+C6ID	1	1	0	1	educational
+C6KJ	1	1	0	2	
+C6LD	1	1	0	1	
+C6ME	1	1	0	2	
+C6MP	1	1	0	2	
+C6OJ	1	1	0	3	role-playing
+C6PE	5	5	1	7	puzzle
+C6PJ	5	5	1	7	puzzle
+C6PP	5	5	1	7	puzzle
+C6QE	2	1	0	1	music
+C6QP	2	1	0	1	music
+C6QX	2	1	0	1	music
+C6RJ	1	1	0	3	adventure
+C6TE	1	1	0	2	
+C6TP	1	1	0	2	
+C6VE	1	1	0	1	
+C6VP	1	1	0	1	
+C6WE	4	1	0	2	
+C6WJ	4	1	0	2	
+C6WP	4	1	0	2	
+C6XJ	2	1	0	2	
+C6YJ	1	1	0	2	
+C6ZD	1	1	0	1	educational
+C72P	1	1	0	2	
+C73P	1	1	0	2	
+C74P	1	1	0	2	
+C75P	1	1	0	2	
+C76P	1	1	0	2	
+C77P	1	1	0	3	action,adventure
+C7BE	1	1	0	2	
+C7DX	1	1	0	1	
+C7FE	1	1	0	3	
+C7FP	1	1	0	3	
+C7GE	1	1	0	1	
+C7GP	1	1	0	1	
+C7JF	1	1	0	1	
+C7KJ	1	1	0	2	
+C7LP	1	1	0	2	
+C7ME	1	1	0	3	
+C7MP	1	1	0	3	
+C7NX	1	1	0	1	
+C7OE	1	1	0	2	adventure
+C7OP	1	1	0	2	adventure
+C7OX	1	1	0	2	adventure
+C7PE	1	1	0	2	
+C7QD	1	1	0	2	
+C7RP	1	1	0	1	educational,puzzle,racing
+C7RX	1	1	0	1	educational,puzzle,racing
+C7TF	1	1	0	2	
+C7TP	1	1	0	2	
+C7TX	1	1	0	2	
+C7UE	4	4	0	1	action,adventure,fighting
+C7UP	4	4	0	1	action,adventure,fighting
+C7VP	1	1	0	1	
+C7WF	1	1	0	1	
+C7XF	1	1	0	1	educational
+C7YF	1	1	0	1	
+C7ZF	1	1	0	1	
+CA2E	1	1	0	3	
+CA2J	1	1	0	3	
+CA5E	1	1	0	3	
+CA5J	1	1	0	3	
+CA6J	1	1	0	2	
+CA7E	1	1	0	2	
+CA7P	1	1	0	2	
+CAAE	1	1	0	2	
+CABE	1	1	0	1	
+CACF	1	1	0	2	
+CADF	1	1	0	2	educational
+CAEF	1	1	0	2	
+CAFF	1	1	0	1	
+CAFX	1	1	0	1	
+CAGP	1	1	0	1	adventure
+CAGX	1	1	0	1	adventure
+CAHF	1	1	0	1	
+CAIJ	1	1	0	2	
+CAJE	1	1	0	1	
+CAKE	1	1	0	2	puzzle
+CAKX	1	1	0	2	puzzle
+CALE	4	1	1	1	action,shooter
+CALK	4	1	1	1	action,shooter
+CALP	4	1	1	1	action,shooter
+CAME	1	1	0	2	
+CANE	1	1	0	5	
+CANP	1	1	0	5	
+CAOE	1	1	0	1	
+CAOP	1	1	0	1	
+CAPE	1	1	0	3	simulation
+CAPP	1	1	0	3	simulation
+CAQP	1	1	0	2	
+CARE	1	1	0	2	
+CASE	1	1	0	1	adventure
+CASP	1	1	0	1	adventure
+CATE	2	1	0	2	simulation
+CATJ	2	1	0	2	simulation
+CATP	2	1	0	2	simulation
+CAVE	2	1	0	2	action,adventure
+CAVK	2	1	0	2	action,adventure
+CAVP	2	2	0	2	action,adventure
+CAWS	1	1	0	1	educational
+CAXP	1	1	0	3	
+CAYE	1	1	0	1	
+CAYP	1	1	0	1	
+CAZJ	1	1	0	2	
+CB2J	1	1	0	2	
+CB3P	1	1	0	2	
+CB5F	1	1	0	1	
+CB6E	4	1	0	2	puzzle
+CB6J	4	1	0	2	puzzle
+CB6P	4	1	0	2	puzzle
+CB7E	1	1	0	2	
+CB7P	1	1	0	2	
+CB8D	1	1	0	1	
+CB8E	1	1	0	1	
+CB8P	1	1	0	1	
+CB9E	4	1	1	5	simulation,strategy
+CB9J	4	1	1	5	simulation,strategy
+CB9P	4	1	1	5	simulation,strategy
+CBAE	1	1	0	1	simulation
+CBAX	1	1	0	1	simulation
+CBBE	1	1	0	2	
+CBBP	1	1	0	2	
+CBDE	1	1	0	2	
+CBEJ	1	1	0	1	
+CBFE	1	1	0	3	simulation,strategy
+CBFP	1	1	0	3	simulation,strategy
+CBFX	1	1	0	3	simulation,strategy
+CBGE	2	1	0	5	action,music
+CBGP	2	1	0	5	action,music
+CBID	1	1	0	1	
+CBJP	1	1	0	3	
+CBKE	2	1	0	2	adventure
+CBKJ	2	1	0	2	adventure
+CBKP	2	1	0	2	adventure
+CBKX	2	1	0	2	adventure
+CBLE	1	1	0	2	
+CBME	1	1	0	2	
+CBMP	1	1	0	2	
+CBNF	1	1	0	1	simulation
+CBNP	1	1	0	1	simulation
+CBOJ	1	1	0	5	
+CBPE	4	1	0	2	role-playing,simulation
+CBPP	4	1	0	2	role-playing,simulation
+CBQE	1	1	0	2	action,adventure,fighting
+CBQP	1	1	0	2	action,adventure,fighting
+CBRP	1	1	0	2	
+CBSE	1	1	0	2	
+CBTP	1	1	0	1	
+CBUF	1	1	0	1	
+CBVP	1	1	0	2	
+CBWF	1	1	0	1	
+CBXE	1	1	0	3	
+CBYE	1	1	0	1	
+CBYP	1	1	0	1	
+CBZP	2	1	0	3	sports
+CC2E	1	1	0	1	
+CC2P	1	1	0	1	
+CC3F	1	1	0	1	
+CC4J	1	1	0	3	
+CC8F	1	1	0	1	
+CC9F	1	1	0	1	
+CCCD	1	1	0	2	
+CCCE	1	1	0	1	
+CCDE	1	1	0	3	
+CCDP	1	1	0	3	
+CCEE	1	1	0	5	educational
+CCEP	1	1	0	5	educational
+CCES	1	1	0	5	educational
+CCFE	1	1	0	1	
+CCFP	1	1	0	1	
+CCGJ	1	1	0	3	adventure,simulation
+CCJP	1	1	0	2	
+CCKE	1	1	0	1	simulation
+CCKK	1	1	0	1	simulation
+CCKP	1	1	0	1	simulation
+CCLF	1	1	0	2	
+CCME	1	1	0	2	
+CCMP	1	1	0	2	
+CCNP	1	1	0	1	
+CCQF	1	1	0	1	
+CCRE	1	1	0	2	
+CCRP	1	1	0	2	
+CCSF	1	1	0	1	
+CCTJ	1	1	0	3	
+CCUJ	1	1	0	6	simulation
+CCVX	1	1	0	1	
+CCWE	1	1	0	2	
+CCWP	1	1	0	1	
+CCXE	2	1	0	3	puzzle
+CCXP	2	1	0	3	puzzle
+CCYE	1	1	0	1	
+CCYP	1	1	0	1	
+CCZE	1	1	0	1	
+CCZP	1	1	0	1	
+CD2J	2	1	0	2	
+CD3E	1	1	0	1	
+CD4D	2	1	0	1	party
+CD4P	2	1	0	1	party
+CD5E	6	1	0	1	action,fighting
+CD5P	6	6	0	1	action,fighting
+CD6J	1	1	0	3	role-playing
+CD7P	1	1	0	1	party
+CD8E	2	1	0	2	simulation
+CD8J	2	1	0	2	simulation
+CD8P	2	1	0	2	simulation
+CD9J	2	1	0	3	
+CDAE	1	1	0	2	action,adventure
+CDAP	1	1	0	2	action,adventure
+CDBE	1	1	0	1	
+CDBP	1	1	0	1	
+CDCE	1	1	0	3	simulation
+CDCP	1	1	0	3	simulation
+CDDJ	2	1	0	2	
+CDEP	1	1	0	1	
+CDFE	1	1	0	2	adventure
+CDFJ	1	1	0	2	adventure
+CDFP	1	1	0	2	adventure
+CDFR	1	1	0	2	adventure
+CDGE	2	1	0	6	role-playing,strategy
+CDGJ	2	1	0	6	role-playing,strategy
+CDGP	2	1	0	6	role-playing,strategy
+CDHJ	1	1	0	2	
+CDIP	1	1	0	1	action,adventure
+CDKJ	1	1	0	2	
+CDLE	4	1	0	5	action,platformer
+CDLG	4	1	0	4	action,platformer
+CDLK	4	1	0	5	action,platformer
+CDLP	4	1	0	5	action,platformer
+CDLS	4	1	0	4	action,platformer
+CDLX	4	1	0	-	action,platformer
+CDMF	1	1	0	1	
+CDNE	2	1	0	1	action,shooter
+CDNP	2	1	0	1	action,shooter
+CDOK	1	1	0	5	
+CDPE	4	4	0	2	puzzle
+CDPP	4	4	0	2	puzzle
+CDQJ	1	1	0	1	
+CDRE	1	1	0	1	
+CDSE	2	1	0	1	music,simulation
+CDSP	2	1	0	1	music,simulation
+CDTF	1	1	0	1	
+CDUE	4	1	0	3	simulation
+CDUP	4	1	0	3	simulation
+CDVE	7	1	0	1	
+CDVP	7	1	0	1	
+CDWP	1	1	0	1	
+CDWX	1	1	0	1	
+CDWY	1	1	0	1	
+CDXP	1	1	0	1	educational,simulation
+CDYF	1	1	0	2	simulation,sports
+CDYP	1	1	0	2	simulation,sports
+CDYX	1	1	0	2	simulation,sports
+CDZE	2	1	0	2	action,fighting
+CDZP	2	1	0	2	action,fighting
+CE2F	1	1	0	1	
+CE3J	1	1	0	3	
+CE4J	2	1	0	3	
+CE6J	1	1	0	2	
+CE7D	1	1	0	2	
+CE8F	1	1	0	1	party
+CE9D	1	1	0	3	simulation
+CE9E	1	1	0	3	simulation
+CE9P	1	1	0	3	simulation
+CEAJ	2	1	0	3	
+CEBJ	1	1	0	3	
+CECP	1	1	0	2	
+CEDJ	1	1	0	2	
+CEEF	1	1	0	1	puzzle,simulation
+CEEX	1	1	0	1	puzzle,simulation
+CEEY	1	1	0	1	puzzle,simulation
+CEFE	1	1	0	1	action,shooter,strategy
+CEFP	1	1	0	1	action,shooter,strategy
+CEGJ	1	1	0	3	
+CEHJ	1	1	0	2	
+CEJE	1	1	0	1	
+CEKJ	1	1	0	2	
+CENE	2	1	0	3	simulation,sports
+CEOD	1	1	0	2	simulation
+CEPE	4	1	1	2	strategy
+CEPP	4	2	1	2	strategy
+CEQD	1	1	0	2	educational
+CERE	1	1	0	3	simulation,sports
+CERP	1	1	0	3	simulation,sports
+CETJ	1	1	0	2	
+CEUE	1	1	0	2	educational
+CEWJ	1	1	0	2	
+CEYE	1	1	0	1	
+CEZJ	1	1	0	2	
+CF2E	1	1	0	1	
+CF2P	1	1	0	1	
+CF3E	1	1	0	1	
+CF3P	1	1	0	1	
+CF4E	1	1	0	1	simulation,strategy
+CF4P	1	1	0	1	simulation,strategy
+CF5E	1	1	0	2	
+CF5P	1	1	0	2	
+CF6E	1	1	0	2	
+CF8E	1	1	0	2	
+CF8P	1	1	0	2	
+CF9E	4	4	1	3	sports
+CF9K	4	1	1	3	sports
+CF9P	4	4	1	3	sports
+CFAE	4	1	0	2	action,platformer
+CFAP	4	1	0	2	action,platformer
+CFAX	4	1	0	2	action,platformer
+CFAY	4	1	0	2	action,platformer
+CFCD	1	1	0	2	
+CFDE	2	1	0	2	simulation
+CFDP	2	1	0	2	simulation
+CFEJ	1	1	0	1	
+CFFP	1	1	0	5	
+CFGJ	1	1	0	2	
+CFHP	2	1	0	3	sports
+CFIE	4	1	1	3	action,adventure,role-playing
+CFIJ	4	1	1	3	action,adventure,role-playing
+CFIP	4	1	1	3	action,adventure,role-playing
+CFJE	1	1	0	2	
+CFJP	1	1	0	2	
+CFLX	1	1	0	2	educational
+CFME	2	1	1	3	role-playing,simulation,strategy
+CFMJ	2	1	1	3	role-playing,simulation,strategy
+CFNJ	1	1	0	2	
+CFPE	1	1	0	2	
+CFQE	1	1	0	1	
+CFRE	1	1	0	2	
+CFRJ	1	1	0	2	
+CFSP	1	1	0	1	simulation
+CFSX	1	1	0	1	simulation
+CFUP	1	1	0	2	
+CFUX	1	1	0	2	
+CFVD	1	1	0	2	simulation
+CFVE	1	1	0	2	simulation
+CFVF	1	1	0	2	simulation
+CFWE	1	1	0	1	
+CFXE	1	1	0	1	
+CG2P	1	1	0	2	simulation
+CG3E	2	4	0	2	simulation
+CG3J	2	4	0	2	simulation
+CG3P	2	4	0	2	simulation
+CG4J	2	1	0	3	
+CG5E	1	1	0	1	adventure,simulation
+CG5P	1	1	0	1	adventure,simulation
+CG6E	2	1	0	2	music
+CG6P	2	1	0	2	music
+CG7J	2	1	0	2	
+CG7K	2	1	0	2	
+CG8J	1	1	0	2	
+CG9J	1	1	0	2	
+CGBE	1	1	0	1	simulation
+CGBX	1	1	0	1	simulation
+CGCJ	1	1	0	2	
+CGDE	1	1	0	1	
+CGDP	1	1	0	1	
+CGEE	1	1	0	2	
+CGFE	1	1	0	1	
+CGFP	1	1	0	1	
+CGGJ	1	1	0	2	
+CGHE	1	1	0	2	
+CGHP	1	1	0	2	
+CGJP	1	1	0	2	simulation,strategy
+CGKJ	1	1	0	1	
+CGMJ	1	1	0	3	
+CGNE	1	1	0	2	
+CGNP	1	1	0	2	
+CGOP	1	1	0	1	
+CGPE	1	1	0	1	adventure
+CGPP	1	1	0	1	adventure
+CGQE	1	1	0	3	
+CGQP	1	1	0	3	
+CGRJ	2	1	0	1	
+CGSE	2	1	0	1	music
+CGSK	2	1	0	1	music
+CGSP	2	1	0	1	music
+CGSX	2	1	0	1	music
+CGUF	1	1	0	2	
+CGWE	1	1	0	1	
+CGWJ	1	1	0	1	
+CGXJ	1	1	0	1	
+CGYJ	1	1	0	2	
+CGZP	1	1	0	1	
+CH2J	4	1	0	2	
+CH3J	4	1	0	2	
+CH4E	1	1	0	2	simulation,sports
+CH4P	1	1	0	2	simulation,sports
+CH5J	1	1	0	2	
+CH6D	2	1	0	1	adventure
+CH6E	2	1	0	1	adventure
+CH6J	2	1	0	1	adventure
+CH6K	2	1	0	1	adventure
+CH6P	2	1	0	1	adventure
+CH7J	1	1	0	3	
+CH8P	1	1	0	1	simulation
+CH8X	1	1	0	1	simulation
+CH9J	2	1	0	3	
+CHAJ	2	1	0	3	
+CHBJ	1	1	0	1	
+CHCE	1	1	0	1	
+CHDJ	1	1	0	2	
+CHEP	2	1	0	2	educational
+CHFE	2	1	0	2	simulation
+CHFP	2	1	0	2	simulation
+CHGJ	1	1	0	3	
+CHHJ	1	1	0	3	
+CHIJ	1	1	0	3	
+CHJJ	2	1	0	2	sports
+CHKE	1	1	0	1	party,simulation
+CHKP	1	1	0	1	party,simulation
+CHLJ	1	1	0	2	
+CHME	1	1	0	2	
+CHMP	1	1	0	2	
+CHNE	1	1	0	2	puzzle,role-playing
+CHNP	1	1	0	2	puzzle,role-playing
+CHOE	1	1	0	1	
+CHOP	1	1	0	1	
+CHPJ	1	1	0	1	
+CHSP	1	1	0	1	educational
+CHTJ	1	1	0	2	
+CHUJ	1	1	0	3	
+CHVE	1	1	0	3	
+CHVJ	1	1	0	3	
+CHVP	1	1	0	3	
+CHWP	1	1	0	2	
+CHXE	1	1	0	3	
+CHXP	1	1	0	3	
+CHYE	1	1	0	1	puzzle
+CHYP	1	1	0	1	puzzle
+CHZJ	4	1	0	2	
+CI2P	1	1	0	1	party
+CI3E	1	1	0	1	action,adventure,platformer
+CI3I	1	1	0	1	action,adventure,platformer
+CI3P	1	1	0	1	action,adventure,platformer
+CI3X	1	1	0	1	action,adventure,platformer
+CI3Y	1	1	0	1	action,adventure,platformer
+CI4E	1	1	0	2	
+CI4P	1	1	0	2	
+CI5E	1	1	0	1	action,fighting
+CI5P	1	1	0	1	action,fighting
+CI6J	1	1	0	3	
+CI7E	1	1	0	2	adventure,simulation
+CI7P	1	1	0	2	adventure,simulation
+CI7X	1	1	0	2	adventure,simulation
+CI7Y	1	1	0	2	adventure,simulation
+CI7Z	1	1	0	2	adventure,simulation
+CI8J	1	1	0	2	
+CI9E	1	1	0	2	
+CI9F	1	1	0	2	
+CI9P	1	1	0	2	
+CI9X	1	1	0	2	
+CIAJ	1	1	0	3	
+CIBJ	1	1	0	2	
+CICE	1	1	0	3	
+CICP	1	1	0	3	
+CIDE	1	1	0	3	simulation
+CIDP	1	1	0	3	simulation
+CIEE	1	1	0	2	
+CIFP	1	1	0	1	simulation
+CIGJ	1	1	0	2	
+CIHE	1	1	0	2	
+CIHP	1	1	0	2	
+CIJE	1	1	0	1	
+CIJP	1	1	0	1	
+CIKJ	1	1	0	1	
+CILJ	1	1	0	1	
+CIME	1	1	0	2	simulation
+CIMP	1	1	0	2	simulation
+CINJ	1	1	0	2	
+CIOE	1	1	0	8	
+CIPJ	1	1	0	2	
+CIQE	1	1	0	2	
+CIQP	1	1	0	2	
+CIRE	4	4	0	2	music,simulation
+CIRP	4	4	0	2	music,simulation
+CIRX	4	4	0	2	music,simulation
+CISP	1	1	0	1	
+CITE	4	1	0	1	simulation
+CITP	4	1	0	1	simulation
+CIUE	1	1	0	2	puzzle
+CIUP	1	1	0	2	puzzle
+CIVJ	1	1	0	3	
+CIWD	1	1	0	2	
+CIXP	1	1	0	1	
+CIYE	2	2	0	2	action,adventure
+CIYP	2	2	0	2	action,adventure
+CIYX	2	2	0	2	action,adventure
+CIZE	2	2	0	1	simulation
+CIZP	2	2	0	1	simulation
+CJ2J	1	1	0	2	
+CJ2P	1	1	0	2	
+CJ3E	1	1	0	1	
+CJ3P	1	1	0	1	
+CJ4E	1	1	0	1	
+CJ4P	1	1	0	1	
+CJ4X	1	1	0	1	
+CJ5J	1	1	0	2	
+CJ6J	1	1	0	2	
+CJ7E	1	1	0	1	
+CJ7J	1	1	0	1	
+CJ8J	2	1	0	2	
+CJAE	1	1	0	3	
+CJBE	1	1	0	1	
+CJBX	1	1	0	1	
+CJCE	2	2	0	2	educational
+CJCP	2	2	0	2	educational
+CJDJ	1	1	0	1	
+CJEJ	1	1	0	3	
+CJFF	1	1	0	1	educational
+CJHJ	1	1	0	3	
+CJIP	2	1	0	2	sports
+CJJE	1	1	0	2	puzzle
+CJJP	1	1	0	2	puzzle
+CJKE	1	1	0	3	role-playing
+CJKJ	1	1	0	3	role-playing
+CJLP	1	1	0	2	
+CJNE	1	1	0	1	
+CJOE	1	1	0	2	
+CJOP	1	1	0	2	
+CJPE	4	1	0	2	action,shooter
+CJPP	4	1	0	2	action,shooter
+CJQE	1	1	0	2	
+CJQP	1	1	0	2	
+CJRE	8	1	1	3	action,role-playing
+CJRJ	8	1	1	3	action,role-playing
+CJRP	8	1	1	3	action,role-playing
+CJSP	1	1	0	2	
+CJUJ	1	1	0	3	
+CJWE	1	1	0	1	
+CJWP	1	1	0	1	
+CJXE	1	1	0	1	simulation,sports
+CJXP	1	1	0	1	simulation,sports
+CJYD	1	1	0	1	
+CK2P	1	1	0	1	
+CK4J	4	1	0	3	
+CK5E	3	2	0	5	adventure,party,puzzle,simulation
+CK5J	3	2	0	5	adventure,party,puzzle,simulation
+CK5K	2	1	0	5	adventure,party,puzzle,simulation
+CK5P	3	2	0	5	adventure,party,puzzle,simulation
+CK6D	1	1	0	2	
+CK8J	1	1	0	3	
+CK9J	2	1	0	5	
+CKAP	1	1	0	2	adventure
+CKBE	1	2	0	2	educational
+CKBX	1	2	0	2	educational
+CKCE	1	1	0	1	
+CKDJ	1	1	0	2	
+CKEJ	1	1	0	2	adventure
+CKFE	1	1	0	1	
+CKFP	1	1	0	1	
+CKHE	1	1	0	2	
+CKHP	1	1	0	2	
+CKJP	1	1	0	1	
+CKKJ	1	1	0	2	
+CKLP	1	1	1	1	adventure,simulation
+CKMJ	1	1	0	3	
+CKNE	1	1	0	2	strategy
+CKNJ	1	1	0	2	strategy
+CKPF	1	1	0	1	
+CKQE	1	1	0	1	
+CKQP	1	1	0	1	
+CKRJ	3	1	0	3	
+CKTE	1	1	0	2	
+CKTP	1	1	0	2	
+CKUJ	1	1	0	3	
+CKVD	1	1	0	2	
+CKWJ	1	1	0	1	
+CKXE	1	1	0	1	
+CKYJ	1	1	0	3	
+CKZE	1	1	0	5	
+CL2D	1	1	0	1	
+CL3P	1	1	0	1	simulation
+CL4J	5	1	0	2	action,platformer
+CL4K	5	1	0	2	action,platformer
+CL4S	1	5	0	2	action,platformer
+CL5D	1	1	0	1	educational
+CL6E	1	1	0	1	
+CL7E	1	1	0	2	
+CL7P	1	1	0	2	
+CL8E	1	1	0	2	
+CL8P	1	1	0	2	
+CLBE	2	2	0	3	action,adventure,role-playing,simulation,sports
+CLBJ	2	2	0	3	action,adventure,role-playing,simulation,sports
+CLBP	2	2	0	3	action,adventure,role-playing,simulation,sports
+CLCP	1	1	0	1	
+CLEP	1	1	0	1	educational
+CLES	1	1	0	1	educational
+CLEX	1	1	0	1	educational
+CLEY	1	1	0	1	educational
+CLFE	2	1	0	1	action,role-playing
+CLFP	2	1	0	1	action,role-playing
+CLGD	1	1	0	1	educational
+CLGE	1	1	0	1	educational
+CLGW	1	1	0	1	educational
+CLGY	1	1	0	1	educational
+CLHE	1	1	0	2	
+CLID	1	1	0	1	action,adventure
+CLIE	1	1	0	1	action,adventure
+CLIP	1	1	0	1	action,adventure
+CLIX	1	1	0	1	action,adventure
+CLJE	1	1	0	2	action,adventure,role-playing
+CLJJ	1	1	0	2	action,adventure,role-playing
+CLJK	1	1	0	2	action,adventure,role-playing
+CLJP	1	1	0	2	action,adventure,role-playing
+CLKP	1	1	0	1	educational,puzzle
+CLLI	1	1	0	2	educational
+CLLS	1	1	0	2	educational
+CLMJ	1	1	0	3	
+CLNP	1	1	0	2	
+CLOJ	2	1	0	1	
+CLPD	4	2	1	3	adventure
+CLPE	4	2	1	3	adventure
+CLPF	4	2	1	3	adventure
+CLPP	4	2	1	3	adventure
+CLPS	4	2	1	-	adventure
+CLQE	1	1	0	1	
+CLQP	1	1	0	1	
+CLRE	1	1	0	3	
+CLRP	1	1	0	3	
+CLTF	1	1	0	1	
+CLVP	1	1	0	1	
+CLWE	1	1	0	2	action,adventure
+CLWP	1	1	0	2	action,adventure
+CLXP	1	1	0	2	
+CLYP	1	1	0	2	educational
+CLZE	1	1	0	1	
+CLZP	1	1	0	1	
+CM3E	1	1	0	3	simulation
+CM3J	1	1	0	3	simulation
+CM3K	1	1	0	3	simulation
+CM3P	1	1	0	3	simulation
+CM4E	1	1	0	3	
+CM4P	1	1	0	3	
+CM5E	1	1	0	1	
+CM5P	1	1	0	1	
+CM6E	1	1	0	2	role-playing
+CM6J	1	1	0	2	role-playing
+CM6P	1	1	0	2	role-playing
+CM7E	1	1	0	8	puzzle
+CM8E	2	1	0	2	simulation
+CM8J	2	1	0	2	simulation
+CM8P	2	1	0	2	simulation
+CM9E	1	1	0	1	
+CM9P	1	1	0	1	
+CMAJ	1	1	0	2	
+CMBF	1	6	0	1	
+CMCI	2	2	0	2	educational
+CMCS	2	2	0	2	educational
+CMDE	1	1	0	5	
+CMDP	1	1	0	5	
+CMEJ	1	1	0	2	
+CMFF	1	1	0	1	
+CMGD	1	1	0	1	action,adventure
+CMGE	1	1	0	1	action,adventure
+CMGF	1	1	0	1	action,adventure
+CMGH	1	1	0	1	action,adventure
+CMGI	1	1	0	1	action,adventure
+CMGL	1	1	0	1	action,adventure
+CMGM	1	1	0	1	action,adventure
+CMGP	1	1	0	1	action,adventure
+CMGS	1	1	0	1	action,adventure
+CMIE	1	1	0	1	
+CMIP	1	1	0	1	
+CMJH	1	1	0	2	
+CMJP	1	1	0	2	
+CMLE	1	1	0	2	
+CMMJ	1	1	0	3	
+CMOJ	4	1	0	3	
+CMPE	1	1	0	1	action,adventure
+CMPP	1	1	0	1	action,adventure
+CMQF	1	1	0	1	simulation
+CMQX	1	1	0	1	simulation
+CMRE	2	1	0	2	action,adventure
+CMRP	2	1	0	2	action,adventure
+CMSE	4	4	1	3	party
+CMSJ	4	4	1	3	party
+CMSP	4	4	1	3	party
+CMTE	1	1	0	1	
+CMTP	1	1	0	1	
+CMUE	1	1	0	3	
+CMUP	1	1	0	3	
+CMVE	1	1	0	1	action
+CMVP	1	1	0	1	action
+CMWP	1	1	0	2	
+CMXE	1	1	0	1	
+CMYJ	1	1	0	3	
+CMZJ	1	1	0	3	
+CN2J	1	1	1	5	strategy
+CN3J	1	1	0	2	
+CN5J	1	1	0	3	
+CN6J	1	1	0	2	
+CN7H	4	1	0	2	strategy
+CN7P	4	1	0	2	strategy
+CN8J	1	1	0	3	
+CNAD	1	1	0	1	puzzle
+CNAE	1	1	0	1	puzzle
+CNAF	1	1	0	1	puzzle
+CNAP	1	1	0	1	puzzle
+CNAW	1	1	0	1	puzzle
+CNAX	1	1	0	1	puzzle
+CNAY	1	1	0	1	puzzle
+CNBE	1	1	0	3	
+CNBP	1	1	0	3	
+CNCJ	1	1	0	2	
+CNDE	1	1	0	2	racing
+CNDK	1	1	0	2	racing
+CNDP	1	1	0	2	racing
+CNEJ	1	1	0	2	
+CNGE	1	1	0	2	simulation
+CNHP	1	1	0	2	action
+CNIP	1	1	0	1	
+CNJE	2	2	0	1	action,strategy
+CNJP	2	2	0	1	action,strategy
+CNKJ	2	1	0	2	
+CNLJ	1	1	0	1	
+CNME	1	1	0	1	
+CNMP	1	1	0	1	
+CNOJ	1	1	0	2	
+CNPP	1	1	0	2	
+CNQJ	4	1	0	3	
+CNRE	2	1	0	2	fighting
+CNRJ	2	1	0	2	fighting
+CNRP	2	1	0	2	fighting
+CNSE	4	1	0	2	
+CNSJ	4	1	0	2	
+CNSK	4	1	0	2	
+CNSX	4	1	0	2	
+CNTJ	2	1	0	3	
+CNUJ	1	1	0	2	
+CNVD	1	1	1	5	simulation
+CNVE	1	1	1	5	simulation
+CNVF	1	1	1	5	simulation
+CNVI	1	1	1	5	simulation
+CNVJ	1	1	1	5	simulation
+CNVP	1	1	1	5	simulation
+CNVS	1	1	1	5	simulation
+CNYE	1	1	0	2	
+CNYP	1	1	0	2	
+CNZJ	1	1	0	2	educational
+CO2J	1	1	0	1	
+CO3J	1	1	0	1	
+CO4J	1	1	0	6	
+CO5P	1	1	0	1	
+CO6J	1	1	0	2	
+COAF	1	1	0	1	
+COBF	1	1	0	1	
+COCE	1	1	0	1	
+COEJ	1	1	0	2	
+COHJ	1	1	0	2	
+COIJ	1	1	0	2	
+COJF	1	1	0	1	
+COKJ	1	1	0	2	
+COLE	4	4	1	3	adventure,party,sports
+COLJ	4	4	1	3	adventure,party,sports
+COLK	4	1	1	3	adventure,party,sports
+COLP	4	4	1	3	adventure,party,sports
+CONJ	1	1	0	5	
+CONP	1	1	0	1	
+COOE	1	1	0	2	action,shooter
+COOP	1	1	0	2	action,shooter
+COPE	1	1	0	3	
+COPP	1	1	0	3	
+COPX	1	1	0	3	
+COQE	1	1	0	2	
+COQP	1	1	0	2	
+COSE	1	1	0	1	simulation
+COSP	1	1	0	1	simulation
+COTJ	1	1	0	5	
+COTP	1	1	0	1	
+COUE	1	1	0	3	
+COVJ	1	1	0	5	
+COWJ	1	1	0	2	
+COYE	2	2	0	2	simulation
+COYP	2	2	0	2	simulation
+COZE	1	1	0	2	
+COZJ	1	1	0	2	
+CP2E	1	1	0	3	
+CP2J	1	1	0	3	
+CP2K	1	1	0	3	
+CP3E	1	1	0	5	simulation
+CP3P	1	1	0	5	simulation
+CP4J	1	1	0	2	
+CP4K	1	1	0	2	
+CP5E	1	1	0	1	action,adventure,platformer
+CP5P	1	1	0	1	action,adventure,platformer
+CP6P	1	1	0	2	action,platformer
+CP7E	1	1	0	2	
+CP8E	2	1	0	2	simulation
+CP8J	2	1	0	2	simulation
+CP8P	2	1	0	2	simulation
+CPAE	1	1	0	1	
+CPAP	1	1	0	1	
+CPBF	1	1	0	1	
+CPCE	1	1	0	2	puzzle
+CPCP	1	1	0	2	puzzle
+CPCX	1	1	0	2	puzzle
+CPDE	1	1	0	1	educational,simulation
+CPDP	1	1	0	1	educational,simulation
+CPEJ	1	1	0	2	
+CPFE	1	1	0	2	
+CPGJ	4	1	0	3	
+CPHE	1	1	0	1	
+CPHP	1	1	0	1	
+CPIP	1	1	0	2	puzzle
+CPJE	4	1	0	2	simulation
+CPJP	4	1	0	2	simulation
+CPKP	1	1	0	8	
+CPLE	1	1	0	1	puzzle
+CPLP	1	1	0	1	puzzle
+CPME	1	1	0	2	
+CPMJ	1	1	0	2	
+CPMP	1	1	0	2	
+CPNP	1	1	0	8	puzzle
+CPOE	1	1	0	2	
+CPOP	1	1	0	2	
+CPPE	1	1	0	5	
+CPQE	2	1	0	1	puzzle,role-playing
+CPQP	2	1	0	1	puzzle,role-playing
+CPRE	1	1	0	2	
+CPSE	4	1	0	2	simulation
+CPSK	4	1	0	2	simulation
+CPSP	4	1	0	2	simulation
+CPTJ	1	1	0	5	
+CPUD	8	1	1	6	adventure,role-playing
+CPUE	8	1	1	6	adventure,role-playing
+CPUF	8	1	1	6	adventure,role-playing
+CPUI	8	1	1	6	adventure,role-playing
+CPUJ	8	1	1	6	adventure,role-playing
+CPUK	8	1	1	6	adventure,role-playing
+CPUP	8	1	1	-	adventure,role-playing
+CPUS	8	1	1	6	adventure,role-playing
+CPVE	1	1	0	2	
+CPVP	1	1	0	2	
+CPWE	4	1	0	2	simulation
+CPWP	4	1	0	2	simulation
+CPXP	1	1	0	5	
+CPXX	1	1	0	5	
+CPZE	1	1	0	2	
+CQ2J	1	1	0	3	
+CQ3J	1	1	0	3	
+CQ7E	1	1	0	1	action,platformer,puzzle
+CQ7P	1	1	0	1	action,platformer,puzzle
+CQ8E	1	1	0	1	
+CQ8P	1	1	0	1	
+CQ9J	1	1	0	2	
+CQAE	1	1	0	2	
+CQBE	1	1	0	2	
+CQCM	1	1	0	1	educational,puzzle
+CQCN	1	1	0	1	educational,puzzle
+CQCQ	1	1	0	1	educational,puzzle
+CQCX	1	1	0	1	educational,puzzle
+CQDJ	1	1	0	2	
+CQED	1	8	0	2	puzzle
+CQEE	8	1	0	2	puzzle
+CQEP	1	8	0	2	puzzle
+CQEX	1	8	0	2	puzzle
+CQEY	1	8	0	2	puzzle
+CQFJ	1	1	0	8	
+CQGJ	1	1	0	2	
+CQHJ	4	1	0	1	
+CQIJ	1	1	0	2	
+CQJE	1	1	0	1	
+CQJP	1	1	0	1	
+CQJX	1	1	0	1	
+CQKP	1	1	0	1	sports
+CQLH	1	1	0	2	educational,puzzle,strategy
+CQMP	1	1	0	1	
+CQNJ	1	1	0	2	
+CQOD	1	1	0	1	party
+CQOP	1	1	0	1	party
+CQPE	1	1	0	1	
+CQPP	1	1	0	1	
+CQQP	1	1	0	1	sports
+CQRE	4	2	1	2	racing
+CQRJ	4	2	1	2	racing
+CQRP	4	2	1	2	racing
+CQSD	1	1	0	1	action,adventure
+CQSE	1	1	0	1	action,adventure
+CQSK	1	1	0	1	action,adventure
+CQSP	1	1	0	1	action,adventure
+CQSX	1	1	0	1	action,adventure
+CQTE	2	1	0	3	
+CQTJ	2	1	0	3	
+CQUJ	1	1	0	2	
+CQVE	1	1	0	1	
+CQVP	1	1	0	1	
+CQWH	1	1	0	8	
+CQXP	1	1	0	1	music
+CQYD	3	1	0	1	
+CQZE	2	1	0	1	action,party,puzzle,sports
+CQZP	2	1	0	1	action,party,puzzle,sports
+CR2J	1	1	0	2	
+CR3J	1	1	0	2	
+CR4P	1	1	0	2	
+CR5E	1	1	0	1	
+CR5X	1	1	0	1	
+CR6J	4	1	0	2	
+CR8E	4	1	0	2	action,platformer
+CR8P	4	1	0	2	action,platformer
+CR9J	1	1	0	2	
+CRAE	1	1	0	1	puzzle
+CRAP	1	1	0	1	puzzle
+CRAX	1	1	0	1	puzzle
+CRBE	7	1	0	5	
+CRBJ	7	1	0	5	
+CRCE	1	1	0	1	
+CRCP	1	1	0	1	
+CRCU	1	1	0	1	
+CRDE	1	1	0	1	action,music,puzzle
+CRDP	1	1	0	1	action,music,puzzle
+CREE	1	1	0	1	
+CRFE	4	1	0	2	sports
+CRFP	4	1	0	2	sports
+CRGP	2	1	0	1	puzzle
+CRHP	1	1	0	2	
+CRHX	1	1	0	2	
+CRIE	2	1	0	2	party
+CRIJ	2	1	0	2	party
+CRIK	2	1	0	2	party
+CRIP	2	2	0	2	party
+CRJE	1	1	0	1	
+CRJP	1	1	0	1	
+CRJU	1	1	0	1	
+CRKE	1	1	0	1	
+CRKP	1	1	0	1	
+CRLE	1	1	0	1	action,adventure
+CRLP	1	1	0	1	action,adventure
+CRMJ	1	1	0	3	simulation
+CRNF	1	1	0	1	
+CRNI	1	1	0	1	
+CRNP	1	1	0	1	
+CROP	1	1	0	-	
+CRPE	1	1	0	1	
+CRQE	1	1	0	1	
+CRQP	1	1	0	1	
+CRQU	1	1	0	1	
+CRRE	7	1	0	5	
+CRRJ	7	1	0	5	
+CRSE	1	1	0	1	
+CRSP	1	1	0	1	
+CRUJ	1	1	1	6	educational,simulation
+CRVP	8	1	0	1	strategy
+CRWE	1	2	0	2	puzzle
+CRWP	1	2	0	2	puzzle
+CRYE	1	1	0	1	racing
+CRYP	1	1	0	1	racing
+CRZE	1	1	0	2	
+CRZP	1	1	0	2	
+CRZX	1	1	0	2	
+CS2E	1	1	0	1	
+CS3E	4	2	1	3	racing
+CS3P	4	2	1	3	racing
+CS4J	1	1	0	3	
+CS5E	1	1	0	1	action,adventure
+CS5P	1	1	0	1	action,adventure
+CS5X	1	1	0	1	action,adventure
+CS6E	1	1	0	2	adventure
+CS6P	1	1	0	2	adventure
+CS7J	1	1	0	3	
+CS8P	1	1	0	3	
+CS9E	2	1	0	1	action
+CS9K	2	1	0	1	action
+CS9P	2	1	0	1	action
+CSAE	1	1	0	1	
+CSAP	1	1	0	1	
+CSBP	1	1	0	2	
+CSCE	1	1	0	1	
+CSCP	1	1	0	1	
+CSDE	1	1	0	1	
+CSDP	1	1	0	1	
+CSEJ	1	1	0	2	
+CSFD	1	1	0	1	
+CSGJ	4	1	0	3	
+CSHJ	1	1	0	2	
+CSIE	1	1	0	2	
+CSJJ	1	1	0	2	
+CSKJ	2	1	0	3	
+CSLE	1	1	0	2	
+CSMP	1	1	0	3	
+CSNP	2	1	0	3	role-playing
+CSOP	1	1	0	2	
+CSPE	2	1	0	3	strategy
+CSPJ	2	1	0	3	strategy
+CSPP	2	1	0	3	strategy
+CSPX	2	1	0	3	strategy
+CSQE	6	1	0	1	adventure
+CSQP	6	1	0	1	adventure
+CSRJ	1	1	0	2	
+CSSP	1	1	0	1	
+CSTE	1	1	0	1	
+CSUE	1	1	0	1	adventure
+CSUP	1	1	0	1	adventure
+CSVE	2	2	1	5	sports
+CSVP	2	2	1	5	sports
+CSWD	4	1	0	1	action,shooter
+CSWE	4	1	0	1	action,shooter
+CSWP	4	1	0	1	action,shooter
+CSWX	4	1	0	1	action,shooter
+CSXE	1	1	0	1	
+CSYE	1	1	0	1	
+CSZE	1	1	0	5	
+CT2J	1	1	0	2	
+CT3J	4	1	0	3	
+CT4P	1	1	0	1	
+CT5K	1	1	0	2	
+CT6J	1	1	0	2	
+CT7F	1	1	0	2	
+CT7P	1	1	0	2	
+CT8J	1	1	0	3	
+CTAE	1	1	0	1	
+CTAP	1	1	0	1	
+CTBE	2	1	1	5	sports
+CTDD	1	1	0	2	simulation
+CTDE	1	1	0	2	simulation
+CTDF	1	1	0	2	simulation
+CTDP	1	1	0	2	simulation
+CTEP	1	1	0	1	
+CTFE	1	1	0	1	
+CTFP	1	1	0	1	
+CTGJ	1	1	0	3	
+CTHJ	1	1	0	2	
+CTID	4	1	0	2	educational,party,puzzle
+CTIF	4	1	0	2	educational,party,puzzle
+CTIY	4	1	0	2	educational,party,puzzle
+CTJJ	1	1	0	2	
+CTKJ	1	1	0	2	
+CTLP	1	1	0	3	
+CTMJ	1	1	0	2	
+CTNP	1	1	0	2	
+CTOJ	1	1	0	1	
+CTPH	1	1	0	2	
+CTQH	1	1	0	1	
+CTRE	4	4	1	3	racing
+CTRP	4	4	1	3	racing
+CTSJ	1	1	0	1	
+CTTJ	1	1	0	3	
+CTUJ	1	1	0	3	
+CTVP	1	1	0	3	
+CTWE	1	1	0	1	
+CTWJ	1	1	0	3	
+CTWP	1	1	0	1	
+CTXE	1	1	0	1	
+CTYP	1	1	0	2	
+CTZD	1	1	0	3	action,adventure
+CTZE	1	1	0	3	action,adventure
+CTZY	1	1	0	3	action,adventure
+CU2J	1	1	0	2	
+CU3E	4	4	0	1	sports
+CU3P	4	4	0	1	sports
+CU4P	1	1	0	2	
+CU5J	1	1	0	2	
+CU8P	1	1	0	1	educational,puzzle
+CUAE	1	1	0	1	
+CUAP	1	1	0	1	
+CUBE	4	1	1	3	music
+CUBP	4	1	1	3	music
+CUEP	1	1	0	2	
+CUFP	1	1	0	1	
+CUGP	1	1	0	2	
+CUHJ	1	1	0	3	
+CUIE	1	1	0	2	adventure
+CUIP	1	1	0	2	adventure
+CUJD	1	1	0	2	
+CUKJ	1	1	0	2	
+CULX	1	1	0	1	adventure
+CUMJ	1	1	0	2	
+CUNJ	1	1	0	3	
+CUPP	1	1	0	1	
+CUQD	1	1	0	2	
+CURJ	1	1	0	1	
+CUSE	1	1	0	1	educational
+CUSP	1	1	0	1	educational
+CUTE	1	1	0	1	
+CUUJ	1	1	0	2	
+CUWJ	1	1	0	3	
+CUXE	1	1	0	1	
+CUXP	1	1	0	1	
+CUYE	2	1	0	1	action,adventure
+CUYG	2	1	0	1	action,adventure
+CUYI	2	1	0	1	action,adventure
+CUYJ	2	1	0	1	action,adventure
+CUYK	2	1	0	1	action,adventure
+CUYP	2	1	0	1	action,adventure
+CUYS	2	1	0	1	action,adventure
+CUYX	2	1	0	1	action,adventure
+CUYZ	2	1	0	1	action,adventure
+CUZE	1	1	0	1	
+CUZP	1	1	0	1	
+CV3J	1	1	0	1	
+CV4E	1	1	0	1	
+CV5E	1	1	0	1	music
+CV5J	1	1	0	1	music
+CV5K	1	1	0	-	music
+CV5P	1	1	0	1	music
+CV6P	1	1	0	1	
+CV7E	1	1	0	1	
+CV7P	1	1	0	1	
+CV8E	2	2	1	2	action
+CV8J	2	2	1	2	action
+CV8P	2	2	1	2	action
+CV9E	1	1	0	1	simulation
+CV9P	1	1	0	1	simulation
+CVAE	1	1	0	1	
+CVAJ	1	1	0	2	
+CVBJ	1	1	0	3	
+CVCJ	1	1	0	1	
+CVDP	1	1	0	1	
+CVEJ	1	1	0	2	
+CVFP	1	1	0	1	
+CVHP	1	1	0	2	
+CVIE	1	1	0	2	
+CVIJ	1	1	0	2	
+CVJJ	1	1	0	2	
+CVLP	1	1	0	1	
+CVME	1	1	0	2	
+CVMP	1	1	0	2	
+CVNE	2	1	0	1	role-playing
+CVPJ	1	1	0	2	
+CVQP	1	1	0	2	adventure,educational
+CVRI	1	1	0	1	
+CVSE	1	1	0	1	
+CVSP	1	1	0	1	
+CVTF	1	1	0	1	
+CVTP	1	1	0	1	
+CVUF	1	1	0	1	
+CVUJ	1	1	0	2	
+CVVJ	1	1	0	1	
+CVWP	1	1	0	2	
+CVXE	1	1	0	2	
+CVZJ	1	1	0	3	
+CW2J	1	1	0	1	
+CW3E	1	1	0	2	role-playing
+CW4J	1	1	0	3	
+CW5P	1	1	0	1	
+CW6E	2	1	0	2	simulation
+CW6P	2	1	0	2	simulation
+CW8E	1	1	0	2	
+CW9E	1	1	0	1	
+CWAE	1	1	0	1	
+CWAP	1	1	0	1	
+CWBP	1	1	0	1	
+CWCJ	1	1	0	1	
+CWDP	1	1	0	3	
+CWEE	1	1	0	2	
+CWEP	1	1	0	2	
+CWFE	1	1	0	2	
+CWFP	1	1	0	2	
+CWGJ	1	1	0	2	
+CWIE	1	1	0	1	
+CWJE	1	1	0	1	
+CWJP	1	1	0	1	
+CWKJ	1	1	0	3	
+CWMJ	1	1	0	3	
+CWNJ	1	1	0	2	
+CWOE	1	1	0	1	
+CWOP	1	1	0	1	
+CWPE	1	1	0	2	simulation
+CWPP	1	1	0	2	simulation
+CWQE	1	1	0	1	
+CWQP	1	1	0	1	
+CWRP	1	1	0	1	
+CWSP	1	1	0	2	
+CWTE	1	1	0	1	educational
+CWUE	1	1	0	1	
+CWUP	1	1	0	1	
+CWVJ	1	1	0	2	
+CWYP	2	1	1	3	simulation
+CX2J	1	1	0	3	
+CX3J	2	1	0	2	
+CX4J	1	1	0	5	
+CX5E	1	1	0	1	
+CX6J	1	1	0	2	
+CX8J	1	1	0	2	
+CX9J	1	1	0	3	
+CXAF	1	1	0	1	
+CXBF	1	1	0	1	
+CXCF	1	1	0	1	
+CXDF	1	1	0	1	
+CXEF	1	1	0	1	
+CXFF	1	1	0	1	
+CXGE	1	1	0	1	
+CXGP	1	1	0	1	
+CXHE	1	1	0	1	
+CXHP	1	1	0	1	
+CXIJ	1	1	0	5	
+CXKP	2	1	0	1	sports
+CXLP	1	1	0	2	
+CXME	1	1	0	3	
+CXMJ	1	1	0	3	
+CXOE	4	1	1	1	action,shooter
+CXOP	4	1	1	1	action,shooter
+CXOX	4	1	1	1	action,shooter
+CXPE	1	1	0	1	
+CXPP	1	1	0	1	
+CXRE	4	1	1	1	action,shooter
+CXRP	4	1	1	1	action,shooter
+CXRX	4	1	1	1	action,shooter
+CXSE	1	1	0	1	
+CXSP	1	1	0	1	
+CXTJ	1	1	0	3	
+CXUE	1	1	0	2	sports
+CXUP	1	1	0	2	sports
+CXVJ	1	1	0	3	
+CXWJ	1	1	0	3	
+CXXJ	1	1	0	3	
+CXYJ	1	1	0	3	
+CXZJ	1	1	0	3	
+CY2J	1	1	0	1	
+CY7E	1	2	0	2	action,adventure
+CY7P	1	2	0	2	action,adventure
+CY8E	4	1	1	3	strategy
+CY8J	4	1	1	3	strategy
+CY8K	4	1	1	3	strategy
+CY8P	4	1	1	3	strategy
+CY9E	2	1	1	2	adventure
+CY9P	2	1	1	1	adventure
+CYAJ	1	1	0	6	
+CYBE	1	1	0	1	
+CYBP	1	1	0	1	
+CYCD	1	1	0	2	educational,puzzle
+CYCE	1	1	0	2	educational,puzzle
+CYCF	1	1	0	2	educational,puzzle
+CYCH	1	1	0	2	educational,puzzle
+CYCI	1	1	0	2	educational,puzzle
+CYCP	1	1	0	2	educational,puzzle
+CYCS	1	1	0	2	educational,puzzle
+CYEE	1	1	0	3	
+CYFP	1	1	0	3	
+CYGJ	1	1	0	1	
+CYHE	1	1	0	2	
+CYIE	1	1	0	2	
+CYJJ	1	1	0	2	
+CYKE	1	1	0	2	simulation
+CYKP	1	1	0	2	simulation
+CYLP	2	1	0	2	
+CYMJ	1	1	0	2	
+CYNK	1	1	0	2	
+CYPP	1	1	0	2	action
+CYQE	1	1	0	1	
+CYQP	1	1	0	1	
+CYRP	1	1	0	1	
+CYSE	1	1	0	2	
+CYTJ	1	1	0	3	
+CYUE	1	1	0	2	
+CYUP	1	1	0	2	
+CYVJ	1	1	0	2	
+CYWE	1	1	0	1	
+CYWJ	1	1	0	1	
+CYXE	1	1	0	1	
+CYXP	1	1	0	-	
+CYYP	1	1	0	1	action,platformer
+CZ2E	1	1	0	3	
+CZ2P	1	1	0	3	
+CZ3J	1	1	0	3	
+CZ4E	1	1	0	1	
+CZ4P	1	1	0	1	
+CZ5J	1	1	0	3	
+CZ9E	1	1	0	2	
+CZAE	1	1	0	2	action,adventure
+CZAP	1	1	0	2	action,adventure
+CZAX	1	1	0	2	action,adventure
+CZCJ	1	1	0	2	
+CZDJ	1	1	0	2	
+CZJP	1	1	0	1	adventure
+CZKJ	1	1	0	2	
+CZLP	1	1	0	2	simulation
+CZME	1	1	0	1	simulation
+CZMP	1	1	0	1	simulation
+CZNE	1	1	0	2	
+CZNP	1	1	0	2	
+CZOE	1	1	0	1	puzzle
+CZOP	1	1	0	1	puzzle
+CZQE	1	1	0	1	
+CZRE	1	1	0	1	
+CZRP	1	1	0	1	
+CZSJ	1	1	0	1	
+CZTJ	4	4	0	2	action,adventure,simulation
+CZVE	1	1	0	1	simulation
+CZVP	1	1	0	1	simulation
+CZWJ	1	1	0	2	
+CZXK	1	1	0	2	
+CZYJ	1	1	0	2	
+CZZK	3	1	0	5	
+DD3D	2	1	0	1	adventure,puzzle
+DD3P	2	1	0	1	adventure,puzzle
+DHSE	1	1	0	2	simulation
+DHSV	1	1	0	2	simulation
+DMDE	1	1	0	0	
+DMEE	1	1	0	0	
+DMFE	2	1	0	1	strategy
+DMFJ	2	1	0	1	strategy
+DMPP	1	1	0	0	
+DSYE	1	1	0	1	action,shooter
+DSYP	1	1	0	1	action,shooter
+HNEA	16	1	0	-	
+HNFE	1	1	0	-	
+HNGE	1	1	1	-	educational
+HNGJ	1	1	1	-	educational
+HNGP	1	1	1	-	educational
+HNGU	1	1	1	-	educational
+HNIE	1	1	0	-	
+HNKE	1	1	0	-	
+IA8P	1	2	0	5	
+IMWE	1	4	1	7	simulation
+IMWJ	1	4	1	7	simulation
+IMWP	1	4	1	7	simulation
+IPGD	5	1	1	6	action,adventure,role-playing,strategy
+IPGE	5	1	1	6	action,adventure,role-playing,strategy
+IPGF	5	1	1	6	action,adventure,role-playing,strategy
+IPGI	5	1	1	6	action,adventure,role-playing,strategy
+IPGJ	5	1	1	6	action,adventure,role-playing,strategy
+IPGK	5	1	1	6	action,adventure,role-playing,strategy
+IPGP	5	1	1	-	action,adventure,role-playing,strategy
+IPGS	5	1	1	6	action,adventure,role-playing,strategy
+IPKC	5	1	1	-	action,adventure,role-playing,strategy
+IPKD	5	1	1	6	action,adventure,role-playing,strategy
+IPKE	5	1	1	6	action,adventure,role-playing,strategy
+IPKF	5	1	1	6	action,adventure,role-playing,strategy
+IPKI	5	1	1	6	action,adventure,role-playing,strategy
+IPKJ	5	1	1	6	action,adventure,role-playing,strategy
+IPKK	5	1	1	6	action,adventure,role-playing,strategy
+IPKP	5	1	1	-	action,adventure,role-playing,strategy
+IPKS	5	1	1	6	action,adventure,role-playing,strategy
+IRAD	5	1	1	6	adventure,role-playing,strategy
+IRAF	5	1	1	6	adventure,role-playing,strategy
+IRAI	5	1	1	6	adventure,role-playing,strategy
+IRAJ	5	1	1	6	adventure,role-playing,strategy
+IRAK	5	1	1	6	adventure,role-playing,strategy
+IRAO	5	1	1	6	adventure,role-playing,strategy
+IRAS	5	1	1	6	adventure,role-playing,strategy
+IRBD	5	1	1	6	adventure,role-playing,strategy
+IRBF	5	1	1	6	adventure,role-playing,strategy
+IRBI	5	1	1	6	adventure,role-playing,strategy
+IRBJ	5	1	1	6	adventure,role-playing,strategy
+IRBK	5	1	1	6	adventure,role-playing,strategy
+IRBO	5	1	1	6	adventure,role-playing,strategy
+IRBS	5	1	1	6	adventure,role-playing,strategy
+IRDD	5	1	1	6	action,adventure,role-playing,strategy
+IRDF	5	1	1	6	action,adventure,role-playing,strategy
+IRDI	5	1	1	6	action,adventure,role-playing,strategy
+IRDJ	5	1	1	6	action,adventure,role-playing,strategy
+IRDK	5	1	1	6	action,adventure,role-playing,strategy
+IRDO	5	1	1	6	action,adventure,role-playing,strategy
+IRDS	5	1	1	6	action,adventure,role-playing,strategy
+IRED	5	1	1	6	action,adventure,role-playing,strategy
+IREF	5	1	1	6	action,adventure,role-playing,strategy
+IREI	5	1	1	6	action,adventure,role-playing,strategy
+IREJ	5	1	1	6	action,adventure,role-playing,strategy
+IREK	5	1	1	6	action,adventure,role-playing,strategy
+IREO	5	1	1	6	action,adventure,role-playing,strategy
+IRES	5	1	1	6	action,adventure,role-playing,strategy
+K22E	1	1	0	-	sports
+K22P	1	1	0	-	sports
+K24J	1	1	0	-	
+K24K	1	1	0	-	
+K25E	1	1	0	-	sports
+K25J	1	1	0	-	sports
+K27E	1	1	0	-	action,adventure
+K27J	1	1	0	-	action,adventure
+K29E	1	1	0	-	puzzle,strategy
+K29P	1	1	0	-	puzzle,strategy
+K2AE	1	1	0	-	puzzle
+K2CE	1	1	0	-	racing
+K2CJ	1	1	0	-	racing
+K2DJ	1	1	0	-	
+K2DP	1	1	0	-	
+K2DU	1	1	0	-	
+K2EE	1	1	0	-	adventure,puzzle
+K2EP	1	1	0	-	adventure,puzzle
+K2FE	1	1	0	-	simulation
+K2GJ	1	1	0	-	
+K2GV	1	1	0	-	
+K2JE	2	1	0	-	action
+K2JP	2	1	0	-	action
+K2KJ	1	1	0	-	
+K2MJ	1	1	0	-	
+K2NE	2	1	0	-	action,party
+K2NP	2	1	0	-	action,party
+K2OE	1	1	0	-	puzzle
+K2OJ	1	1	0	-	puzzle
+K2OP	1	1	0	-	puzzle
+K2PP	1	1	0	-	
+K2RE	1	1	0	-	puzzle
+K2RP	1	1	0	-	puzzle
+K2SE	1	1	0	-	simulation
+K2SJ	1	1	0	-	simulation
+K2SP	1	1	0	-	simulation
+K2TE	1	1	0	-	action
+K2UE	1	1	0	-	puzzle,strategy
+K2WE	1	1	0	-	adventure,puzzle
+K2WP	1	1	0	-	adventure,puzzle
+K2XV	1	1	0	-	action,adventure,role-playing
+K2ZE	1	1	0	-	action,adventure
+K2ZJ	1	1	0	-	action,adventure
+K32E	1	1	0	-	action,adventure,racing
+K32P	1	1	0	-	action,adventure,racing
+K34E	2	1	0	-	action
+K34J	2	2	0	-	action
+K34P	2	2	0	-	action
+K35E	1	1	0	-	strategy
+K35J	1	1	0	-	strategy
+K36E	1	1	0	-	puzzle
+K36V	1	1	0	-	puzzle
+K3BJ	1	1	0	-	
+K3CE	1	1	0	-	puzzle
+K3DJ	1	1	0	-	
+K3FJ	1	1	0	-	
+K3GE	1	1	0	-	action,platformer,puzzle
+K3GJ	1	1	0	-	action,platformer,puzzle
+K3GP	1	1	0	-	action,platformer,puzzle
+K3HJ	1	1	0	-	
+K3HK	1	1	0	-	
+K3JE	2	1	0	-	educational,puzzle,strategy
+K3JP	2	1	0	-	educational,puzzle,strategy
+K3LJ	1	1	0	-	music
+K3ME	1	1	0	-	action,puzzle
+K3MJ	1	1	0	-	action,puzzle
+K3MP	1	1	0	-	action,puzzle
+K3NE	1	1	0	-	action,adventure
+K3NJ	1	1	0	-	action,adventure
+K3NP	1	1	0	-	action,adventure
+K3OE	1	1	0	-	racing,sports
+K3OJ	1	1	0	-	racing,sports
+K3PJ	1	1	0	-	
+K3SE	1	1	0	-	puzzle
+K3TJ	1	1	0	-	
+K3TK	1	1	0	-	
+K3UP	1	1	0	-	
+K3VE	1	1	0	-	adventure,strategy
+K3VV	1	1	0	-	adventure,strategy
+K3XE	4	1	1	-	simulation,sports
+K3XJ	4	1	1	-	simulation,sports
+K3XV	4	1	1	-	simulation,sports
+K3YE	1	1	0	-	puzzle,role-playing,strategy
+K3YJ	1	1	0	-	puzzle,role-playing,strategy
+K3YV	1	1	0	-	puzzle,role-playing,strategy
+K42E	4	1	0	-	action,shooter,strategy
+K42P	4	1	0	-	action,shooter,strategy
+K43E	1	1	0	-	puzzle
+K43P	1	1	0	-	puzzle
+K45E	1	1	0	-	action
+K45P	1	1	0	-	action
+K46J	1	1	0	-	
+K47J	1	1	0	-	
+K48J	1	1	0	-	educational,simulation
+K49J	1	1	0	-	
+K4BE	1	1	0	-	sports
+K4CE	1	1	0	-	music
+K4CP	1	1	0	-	music
+K4DE	1	1	0	-	puzzle,strategy
+K4DV	1	1	0	-	puzzle,strategy
+K4EE	1	1	0	-	action,adventure,puzzle
+K4EJ	1	1	0	-	action,adventure,puzzle
+K4EP	1	1	0	-	action,adventure,puzzle
+K4FE	1	1	0	-	puzzle
+K4FP	1	1	0	-	puzzle
+K4GJ	1	1	0	-	
+K4HE	1	1	0	-	action,adventure
+K4HJ	1	1	0	-	action,adventure
+K4HV	1	1	0	-	action,adventure
+K4IE	1	1	0	-	puzzle
+K4IJ	1	1	0	-	puzzle
+K4IP	1	1	0	-	puzzle
+K4JE	1	1	0	-	
+K4JP	1	1	0	-	
+K4KE	1	1	0	-	puzzle
+K4KJ	1	1	0	-	puzzle
+K4KV	1	1	0	-	puzzle
+K4LE	1	1	0	-	puzzle
+K4LP	1	1	0	-	puzzle
+K4NE	1	1	0	-	
+K4NP	1	1	0	-	
+K4OJ	1	1	0	-	
+K4PE	1	1	0	-	adventure,puzzle,strategy
+K4PV	1	1	0	-	adventure,puzzle,strategy
+K4QE	1	1	0	-	
+K4QP	1	1	0	-	
+K4RE	1	1	0	-	action,adventure,platformer
+K4RJ	1	1	0	-	action,adventure,platformer
+K4RP	1	1	0	-	action,adventure,platformer
+K4SE	1	1	0	-	puzzle
+K4TE	1	1	0	-	action,adventure,platformer
+K4TV	1	1	0	-	action,adventure,platformer
+K4WE	1	1	0	-	puzzle
+K4WP	1	1	0	-	puzzle
+K4YE	1	1	0	-	simulation
+K4YP	1	1	0	-	simulation
+K4ZE	1	1	0	-	simulation
+K4ZP	1	1	0	-	simulation
+K54E	1	1	0	-	
+K54J	1	1	0	-	
+K56J	1	1	0	-	
+K59E	1	1	0	-	action,shooter
+K59J	1	1	0	-	action,shooter
+K59K	1	1	0	-	action,shooter
+K59V	1	1	0	-	action,shooter
+K5AE	1	1	0	-	music
+K5AV	1	1	0	-	music
+K5BE	1	1	0	-	puzzle
+K5BP	1	1	0	-	puzzle
+K5CE	1	1	0	-	puzzle,strategy
+K5DE	1	1	0	-	racing
+K5DJ	1	1	0	-	racing
+K5EE	1	1	0	-	puzzle,strategy
+K5EJ	1	1	0	-	puzzle,strategy
+K5FE	1	1	0	-	sports
+K5FJ	1	1	0	-	sports
+K5GE	1	1	0	-	action
+K5GJ	1	1	0	-	action
+K5HE	1	1	0	-	action,platformer
+K5HP	1	1	0	-	action,platformer
+K5IE	1	1	0	-	
+K5IP	1	1	0	-	
+K5JE	1	1	0	-	action,adventure
+K5JJ	1	1	0	-	action,adventure
+K5KE	1	1	0	-	action,adventure,puzzle
+K5KJ	1	1	0	-	action,adventure,puzzle
+K5KP	1	1	0	-	action,adventure,puzzle
+K5LE	1	1	0	-	role-playing
+K5LP	1	1	0	-	role-playing
+K5ME	1	1	0	-	action,adventure
+K5MJ	1	1	0	-	action,adventure
+K5NE	1	1	0	-	action,adventure,platformer
+K5NJ	1	1	0	-	action,adventure,platformer
+K5OE	1	1	0	-	puzzle
+K5OJ	1	1	0	-	puzzle
+K5PE	1	1	0	-	puzzle
+K5QE	1	1	0	-	action,adventure,puzzle
+K5QJ	1	1	0	-	action,adventure,puzzle
+K5QP	1	1	0	-	action,adventure,puzzle
+K5RJ	1	1	0	-	
+K5TJ	1	1	0	-	
+K5UE	1	1	0	-	puzzle
+K5VP	1	1	0	-	
+K64E	4	1	0	-	action,adventure,fighting
+K64V	4	4	0	-	action,adventure,fighting
+K69J	1	1	0	-	action,puzzle
+K6AJ	1	1	0	-	
+K6BE	1	1	0	-	
+K6JJ	1	1	0	-	
+K6KE	1	1	0	-	racing
+K6MJ	1	1	0	-	
+K6PJ	1	1	0	-	
+K6QE	1	1	0	-	action
+K6QJ	1	1	0	-	action
+K6SE	1	1	0	-	puzzle
+K6TE	1	1	0	-	puzzle
+K72E	1	1	0	-	simulation,sports
+K72V	1	1	0	-	simulation,sports
+K73E	1	1	0	-	
+K7AE	1	1	0	-	puzzle
+K7AV	1	1	0	-	puzzle
+K7BE	2	1	0	-	puzzle,strategy
+K7BV	2	1	0	-	puzzle,strategy
+K7CE	1	1	0	-	
+K7DE	1	1	0	-	action,adventure,shooter
+K7FE	1	1	0	-	puzzle
+K7GE	1	1	0	-	adventure,puzzle
+K7GV	1	1	0	-	adventure,puzzle
+K7HE	1	1	0	-	adventure,puzzle
+K7HP	1	1	0	-	adventure,puzzle
+K7KE	2	1	1	-	action,adventure,shooter
+K7LJ	1	1	0	-	
+K7SJ	1	1	0	-	
+K7TE	1	1	0	-	educational,puzzle,strategy
+K7TV	1	1	0	-	educational,puzzle,strategy
+K7WE	1	1	0	-	puzzle
+K7ZE	1	1	0	-	simulation
+K83J	1	1	0	-	
+K84J	1	1	0	-	
+K85J	1	1	0	-	
+K88E	1	1	0	-	educational,music,simulation
+K88P	1	1	0	-	educational,music,simulation
+K8BP	1	1	0	-	
+K8EJ	1	1	0	-	
+K8FJ	1	1	0	-	
+K8GE	2	1	0	-	action,adventure,fighting
+K8IJ	1	1	0	-	
+K8MP	1	1	0	-	
+K8PJ	1	1	0	-	
+K8TJ	1	1	0	-	
+K8UE	1	1	1	-	puzzle
+K8XJ	1	1	0	-	
+K95E	1	1	0	-	action,strategy
+K95V	1	1	0	-	action,strategy
+K96E	1	1	0	-	puzzle
+K96J	1	1	0	-	puzzle
+K97J	1	1	0	-	
+K98J	1	1	0	-	
+K99E	1	1	0	-	action,shooter
+K99J	1	1	0	-	action,shooter
+K99P	1	1	0	-	action,shooter
+K9AE	2	1	0	-	sports
+K9AP	2	1	0	-	sports
+K9BE	2	1	0	-	sports
+K9BJ	2	1	0	-	sports
+K9BK	2	1	0	-	sports
+K9BV	2	1	0	-	sports
+K9CJ	1	1	0	-	adventure,role-playing,simulation
+K9DJ	1	1	0	-	
+K9EE	1	1	0	-	action,puzzle
+K9FE	4	1	0	-	puzzle
+K9FP	4	1	0	-	puzzle
+K9GE	1	1	0	-	simulation,sports
+K9JE	1	1	0	-	action
+K9JJ	1	1	0	-	action
+K9LJ	1	1	0	-	
+K9NJ	1	1	0	-	
+K9PE	1	1	0	-	action,puzzle
+K9PP	1	1	0	-	action,puzzle
+K9QV	1	1	0	-	adventure,puzzle,strategy
+K9RJ	1	1	0	-	
+K9RP	1	1	0	-	
+K9SJ	1	1	0	-	
+K9TE	1	1	0	-	action,adventure,platformer,puzzle
+K9TP	1	1	0	-	action,adventure,platformer,puzzle
+K9UE	1	1	0	-	racing
+K9WE	1	1	0	-	action,puzzle,shooter
+K9WP	1	1	0	-	action,puzzle,shooter
+K9YE	1	1	0	-	puzzle,strategy
+K9YJ	1	1	0	-	puzzle,strategy
+K9YP	1	1	0	-	puzzle,strategy
+K9ZP	1	1	0	-	
+KA2E	1	1	0	-	educational,simulation
+KA2J	1	1	0	-	educational,simulation
+KA2V	1	1	0	-	educational,simulation
+KA4E	1	1	0	-	racing
+KA5E	1	1	0	-	
+KA6E	1	1	0	-	adventure
+KA6V	1	1	0	-	adventure
+KA7J	1	1	0	-	
+KA8E	2	1	0	-	
+KA8J	2	1	0	-	
+KA9J	1	1	0	-	
+KAAE	1	1	0	-	puzzle
+KAAJ	1	1	0	-	puzzle
+KAAV	1	1	0	-	puzzle
+KABE	1	1	0	-	action,shooter
+KABJ	1	1	0	-	action,shooter
+KACE	1	1	0	-	puzzle
+KACV	1	1	0	-	puzzle
+KADE	2	1	0	-	puzzle
+KADJ	2	1	0	-	puzzle
+KADV	2	1	0	-	puzzle
+KAEE	1	1	0	-	simulation,strategy
+KAEP	1	1	0	-	simulation,strategy
+KAFE	1	1	0	-	
+KAFV	1	1	0	-	
+KAGJ	1	1	0	-	
+KAHE	1	1	0	-	puzzle
+KAHJ	1	1	0	-	puzzle
+KAHV	1	1	0	-	puzzle
+KAIE	1	1	0	-	educational
+KAIJ	1	1	0	-	educational
+KAIV	1	1	0	-	educational
+KAKE	1	1	0	-	action,puzzle
+KAKJ	1	1	0	-	action,puzzle
+KAKV	1	1	0	-	action,puzzle
+KALE	1	1	0	-	action,adventure,role-playing
+KALP	1	1	0	-	action,adventure,role-playing
+KAME	1	2	0	-	action,racing,simulation
+KAMJ	1	2	0	-	action,racing,simulation
+KAMK	1	2	0	-	action,racing,simulation
+KAMV	2	1	0	-	action,racing,simulation
+KAOE	1	1	0	-	sports
+KAPE	1	1	0	-	puzzle
+KAPJ	1	1	0	-	puzzle
+KAPV	1	1	0	-	puzzle
+KAQE	1	1	0	-	action,adventure
+KAQJ	1	1	0	-	action,adventure
+KAQK	1	1	0	-	action,adventure
+KARE	6	1	0	-	racing
+KARV	6	1	0	-	racing
+KASE	1	1	0	-	puzzle
+KASJ	1	1	0	-	puzzle
+KASV	1	1	0	-	puzzle
+KATE	1	1	0	-	racing
+KATV	1	1	0	-	racing
+KAUE	1	1	0	-	
+KAUJ	1	1	0	-	
+KAUV	1	1	0	-	
+KAVE	1	1	0	-	puzzle
+KAVJ	1	1	0	-	puzzle
+KAVV	1	1	0	-	puzzle
+KAWE	1	1	0	-	
+KAWP	1	1	0	-	
+KAXE	2	1	0	-	fighting,sports
+KAXP	2	1	0	-	fighting,sports
+KAYE	1	1	0	-	action
+KAZE	2	2	0	-	sports
+KAZJ	2	2	0	-	sports
+KAZK	2	2	0	-	sports
+KAZV	2	2	0	-	sports
+KB3P	1	1	0	-	
+KB5E	1	1	0	-	action
+KB6E	1	1	0	-	
+KB7E	1	1	0	-	sports
+KB7P	1	1	0	-	sports
+KB8E	1	1	0	-	action,puzzle
+KB8J	1	1	0	-	action,puzzle
+KB8P	1	1	0	-	action,puzzle
+KB9J	1	1	0	-	
+KBAE	4	1	0	-	action,adventure,fighting
+KBAV	4	1	0	-	action,adventure,fighting
+KBBE	8	1	1	-	action,fighting,party
+KBBJ	8	1	1	-	action,fighting,party
+KBBV	8	1	1	-	action,fighting,party
+KBCE	1	1	0	-	puzzle
+KBCJ	1	1	0	-	puzzle
+KBCV	1	1	0	-	puzzle
+KBDE	1	1	0	-	puzzle
+KBDP	1	1	0	-	puzzle
+KBEE	2	1	0	-	puzzle
+KBEJ	2	1	0	-	puzzle
+KBEV	2	1	0	-	puzzle
+KBGJ	1	1	0	-	
+KBHE	1	1	0	-	adventure
+KBHP	1	1	0	-	adventure
+KBID	1	1	0	-	
+KBIE	1	1	0	-	
+KBIP	1	1	0	-	
+KBJE	1	1	0	-	
+KBJP	1	1	0	-	
+KBKE	1	1	0	-	educational,puzzle
+KBKV	1	1	0	-	educational,puzzle
+KBLE	1	1	0	-	puzzle
+KBLP	1	1	0	-	puzzle
+KBME	1	1	0	-	puzzle
+KBMJ	1	1	0	-	puzzle
+KBMV	1	1	0	-	puzzle
+KBNE	2	1	0	-	
+KBNJ	2	1	0	-	
+KBOE	1	1	0	-	puzzle
+KBOP	1	1	0	-	puzzle
+KBQE	1	1	0	-	
+KBQJ	1	1	0	-	
+KBQP	1	1	0	-	
+KBRJ	1	1	0	-	
+KBSJ	1	1	0	-	
+KBTE	1	1	0	-	action
+KBTJ	1	1	0	-	action
+KBXP	1	1	0	-	puzzle
+KBYP	1	1	0	-	puzzle
+KBZE	4	1	0	-	fighting
+KBZJ	4	1	0	-	fighting
+KBZK	4	1	0	-	fighting
+KC3E	1	1	0	-	action,platformer
+KC3V	1	1	0	-	action,platformer
+KC4E	1	1	0	-	puzzle
+KC4V	1	1	0	-	puzzle
+KC5E	1	1	0	-	strategy
+KC5J	1	1	0	-	strategy
+KC5V	1	1	0	-	strategy
+KC7E	1	1	0	-	action,shooter
+KC7P	1	1	0	-	action,shooter
+KC9J	1	1	0	-	
+KCAJ	1	1	0	-	
+KCBJ	1	1	0	-	
+KCCE	1	1	0	-	puzzle
+KCCP	1	1	0	-	puzzle
+KCDJ	1	1	0	-	educational
+KCDV	1	1	0	-	educational
+KCGV	2	1	0	-	action,adventure,fighting
+KCHJ	1	1	0	-	
+KCIE	1	1	0	-	
+KCIV	1	1	0	-	
+KCJE	1	1	0	-	action,adventure,racing
+KCJP	1	1	0	-	action,adventure,racing
+KCKJ	1	1	0	-	
+KCME	1	1	0	-	action,platformer
+KCMJ	1	1	0	-	action,platformer
+KCMV	1	1	0	-	action,platformer
+KCND	1	1	0	-	action,role-playing,strategy
+KCNE	1	1	0	-	action,role-playing,strategy
+KCNF	1	1	0	-	action,role-playing,strategy
+KCNI	1	1	0	-	action,role-playing,strategy
+KCNJ	1	1	0	-	action,role-playing,strategy
+KCNP	1	1	0	-	action,role-playing,strategy
+KCNS	1	1	0	-	action,role-playing,strategy
+KCOE	1	1	0	-	role-playing,simulation
+KCOJ	1	1	0	-	role-playing,simulation
+KCOV	1	1	0	-	role-playing,simulation
+KCPJ	1	1	0	-	
+KCQE	1	1	0	-	
+KCQP	1	1	0	-	
+KCRE	1	1	0	-	
+KCRV	1	1	0	-	
+KCSJ	1	1	0	-	
+KCTE	1	1	0	-	
+KCTV	1	1	0	-	
+KCUJ	1	1	0	-	
+KCVE	1	1	0	-	platformer
+KCXE	1	1	0	-	fighting
+KCXP	1	1	0	-	fighting
+KCYE	1	1	0	-	
+KCYV	1	1	0	-	
+KCZE	1	1	0	-	
+KCZJ	1	1	0	-	
+KD2E	1	1	0	-	
+KD2J	1	1	0	-	
+KD3J	1	1	0	-	
+KD4J	1	1	0	-	
+KD5J	1	1	0	-	
+KD6E	1	1	0	-	music
+KD7E	1	1	0	-	
+KD7J	1	1	0	-	
+KD8E	1	1	0	-	action,puzzle
+KD8P	1	1	0	-	action,puzzle
+KD9E	1	1	0	-	puzzle
+KD9J	1	1	0	-	puzzle
+KD9V	1	1	0	-	puzzle
+KDAE	1	1	0	-	
+KDAJ	1	1	0	-	
+KDBE	1	1	0	-	
+KDBJ	1	1	0	-	
+KDBV	1	1	0	-	
+KDCE	1	1	0	-	racing
+KDDE	1	1	0	-	
+KDEJ	1	1	0	-	
+KDFE	1	1	0	-	strategy
+KDGJ	1	1	0	-	
+KDHE	1	1	0	-	simulation
+KDIJ	1	1	0	-	
+KDJE	1	1	0	-	action,puzzle
+KDJV	1	1	0	-	action,puzzle
+KDKE	1	1	0	-	
+KDKP	1	1	0	-	
+KDLE	1	1	0	-	adventure
+KDLV	1	1	0	-	adventure
+KDME	2	1	1	-	action,puzzle
+KDMJ	2	1	1	-	action,puzzle
+KDMV	2	1	1	-	action,puzzle
+KDNJ	1	1	0	-	
+KDPE	1	1	0	-	sports
+KDQE	1	1	0	-	
+KDQJ	1	1	0	-	
+KDQV	1	1	0	-	
+KDRE	1	1	0	-	puzzle
+KDRJ	1	1	0	-	puzzle
+KDRV	1	1	0	-	puzzle
+KDSE	1	1	0	-	puzzle
+KDTE	4	1	1	-	simulation,strategy
+KDTV	4	1	1	-	simulation,strategy
+KDUJ	1	1	0	-	
+KDUK	1	1	0	-	
+KDVE	1	1	0	-	
+KDVV	1	1	0	-	
+KDWE	1	1	0	-	sports
+KDXE	1	1	0	-	action,adventure
+KDXJ	1	1	0	-	action,adventure
+KDXV	1	1	0	-	action,adventure
+KDYE	1	1	0	-	strategy
+KDYJ	1	1	0	-	strategy
+KDYV	1	1	0	-	strategy
+KDZE	1	1	0	-	action,puzzle,strategy
+KDZJ	1	1	0	-	action,puzzle,strategy
+KDZV	1	1	0	-	action,puzzle,strategy
+KE2J	1	1	0	-	
+KE3E	1	1	0	-	
+KE3J	1	1	0	-	
+KE3P	1	1	0	-	
+KE3V	1	1	0	-	
+KE4J	1	1	0	-	
+KE5J	1	1	0	-	
+KE6P	1	1	0	-	educational
+KE7P	1	1	0	-	educational
+KE8J	1	1	0	-	
+KE9E	1	1	0	-	sports
+KE9J	1	1	0	-	sports
+KEAE	1	1	0	-	music
+KEAJ	1	1	0	-	music
+KEAV	1	1	0	-	music
+KEBE	1	1	0	-	music
+KEBJ	1	1	0	-	music
+KEBV	1	1	0	-	music
+KECE	1	1	0	-	music
+KECJ	1	1	0	-	music
+KECV	1	1	0	-	music
+KEDE	1	1	0	-	music
+KEDJ	1	1	0	-	music
+KEDV	1	1	0	-	music
+KEEE	1	1	0	-	
+KEEJ	1	1	0	-	
+KEEV	1	1	0	-	
+KEFE	1	1	0	-	music
+KEFJ	1	1	0	-	music
+KEFV	1	1	0	-	music
+KEGE	1	1	0	-	
+KEGJ	1	1	0	-	
+KEGV	1	1	0	-	
+KEHE	1	1	0	-	
+KEHJ	1	1	0	-	
+KEHV	1	1	0	-	
+KEIE	1	1	0	-	
+KEIJ	1	1	0	-	
+KEIV	1	1	0	-	
+KEJE	1	1	0	-	
+KEJJ	1	1	0	-	
+KEJV	1	1	0	-	
+KEKJ	1	1	0	-	educational
+KEME	1	1	0	-	
+KEMP	1	1	0	-	
+KENJ	1	1	0	-	
+KEPJ	1	1	0	-	
+KERE	1	1	0	-	
+KERJ	1	1	0	-	
+KESE	1	1	0	-	
+KETJ	1	1	0	-	
+KEUP	1	1	0	-	educational
+KEVJ	1	1	0	-	
+KEWE	1	1	0	-	action
+KEWJ	1	1	0	-	action
+KEWV	1	1	0	-	action
+KEXE	2	1	0	-	puzzle
+KEXV	2	1	0	-	puzzle
+KEYJ	1	1	0	-	
+KEZP	1	1	0	-	educational
+KF2J	1	1	0	-	
+KF3E	1	1	0	-	
+KF3J	1	1	0	-	
+KF4E	1	1	0	-	educational
+KF4V	1	1	0	-	educational
+KF6E	1	1	0	-	educational
+KF6V	1	1	0	-	educational
+KF7E	2	1	0	-	simulation,sports
+KF7J	2	1	0	-	simulation,sports
+KF7P	2	1	0	-	simulation,sports
+KF8E	1	1	0	-	action,adventure,simulation,strategy
+KF8V	1	1	0	-	action,adventure,simulation,strategy
+KF9E	1	1	0	-	educational
+KF9V	1	1	0	-	educational
+KFAE	1	1	0	-	
+KFAV	1	1	0	-	
+KFBE	1	1	0	-	sports
+KFBJ	1	1	0	-	sports
+KFBP	1	1	0	-	sports
+KFDE	1	1	0	-	
+KFEP	1	1	0	-	
+KFFE	1	1	0	-	educational
+KFFV	1	1	0	-	educational
+KFGE	1	1	0	-	
+KFHE	1	1	0	-	educational
+KFHV	1	1	0	-	educational
+KFIE	2	1	0	-	simulation
+KFIV	2	1	0	-	simulation
+KFJJ	1	1	0	-	
+KFKE	1	1	0	-	
+KFME	1	1	0	-	
+KFMJ	1	1	0	-	
+KFMP	1	1	0	-	
+KFMU	1	1	0	-	
+KFOE	1	1	0	-	
+KFOP	1	1	0	-	
+KFPE	1	1	0	-	action,platformer,puzzle
+KFPP	1	1	0	-	action,platformer,puzzle
+KFQE	1	1	0	-	
+KFRE	2	1	0	-	racing
+KFRJ	2	1	0	-	racing
+KFRV	2	1	0	-	racing
+KFSE	1	1	0	-	
+KFSP	1	1	0	-	
+KFTE	1	1	0	-	educational
+KFTP	1	1	0	-	educational
+KFUE	1	1	0	-	educational
+KFUP	1	1	0	-	educational
+KFVE	1	1	0	-	
+KFVJ	1	1	0	-	
+KFWJ	1	1	0	-	
+KFXE	1	1	0	-	
+KFYV	1	1	0	-	simulation
+KFZE	1	1	0	-	
+KFZJ	1	1	0	-	
+KFZV	1	1	0	-	
+KG2E	1	1	0	-	puzzle
+KG3J	1	1	0	-	
+KG4J	1	1	0	-	
+KG5E	1	1	0	-	
+KG5J	1	1	0	-	
+KG5V	1	1	0	-	
+KG6E	1	1	0	-	
+KG6V	1	1	0	-	
+KG7E	1	1	0	-	
+KG7V	1	1	0	-	
+KG8E	1	1	0	-	
+KG8V	1	1	0	-	
+KG9J	1	1	0	-	
+KGBJ	1	1	0	-	action
+KGBO	1	1	0	-	action
+KGCJ	1	1	0	-	
+KGCO	1	1	0	-	
+KGDJ	1	1	0	-	action
+KGDO	1	1	0	-	action
+KGEJ	1	1	0	-	
+KGFJ	1	1	0	-	
+KGFO	1	1	0	-	
+KGGJ	1	1	0	-	
+KGGO	1	1	0	-	
+KGHJ	1	1	0	-	
+KGHO	1	1	0	-	
+KGJJ	2	1	0	-	action
+KGJO	2	1	0	-	action
+KGKE	1	1	0	-	action,strategy
+KGKP	1	1	0	-	action,strategy
+KGLE	1	1	0	-	
+KGLV	1	1	0	-	
+KGMJ	1	1	0	-	
+KGMO	1	1	0	-	
+KGNE	1	1	0	-	action,racing
+KGNJ	1	1	0	-	action,racing
+KGNV	1	1	0	-	action,racing
+KGQE	1	1	0	-	
+KGQV	1	1	0	-	
+KGRE	4	1	0	-	music
+KGRV	4	1	0	-	music
+KGSE	2	1	0	-	puzzle,sports,strategy
+KGSP	2	1	0	-	puzzle,sports,strategy
+KGTE	1	1	0	-	action,adventure,role-playing
+KGTV	1	1	0	-	action,adventure,role-playing
+KGUE	1	1	1	-	educational
+KGUJ	1	1	1	-	educational
+KGUV	1	1	1	-	educational
+KGVJ	1	1	0	-	
+KGVO	1	1	0	-	
+KGXE	1	1	0	-	action
+KGXJ	1	1	0	-	action
+KGZE	1	1	0	-	
+KH2J	1	1	0	-	
+KH3J	1	1	0	-	
+KH4J	1	1	0	-	
+KH5E	1	1	0	-	
+KH5J	1	1	0	-	
+KH6J	1	1	0	-	
+KH7J	1	1	0	-	
+KH8J	1	1	0	-	
+KH9J	1	1	0	-	
+KHBE	1	1	0	-	
+KHCE	1	1	0	-	
+KHDD	1	1	1	-	simulation
+KHDE	1	1	1	-	simulation
+KHDF	1	1	1	-	simulation
+KHDI	1	1	1	-	simulation
+KHDJ	1	1	1	-	simulation
+KHDK	1	1	1	-	simulation
+KHDS	1	1	1	-	simulation
+KHDV	1	1	1	-	simulation
+KHEE	1	1	0	-	action,puzzle,racing
+KHEJ	1	1	0	-	action,puzzle,racing
+KHEP	1	1	0	-	action,puzzle,racing
+KHFE	1	1	0	-	educational,role-playing,strategy
+KHFP	1	1	0	-	educational,role-playing,strategy
+KHGJ	1	1	0	-	
+KHHE	1	1	0	-	simulation
+KHHP	1	1	0	-	simulation
+KHIE	1	1	0	-	
+KHIP	1	1	0	-	
+KHJE	1	1	0	-	puzzle
+KHLE	2	1	0	-	simulation
+KHLV	2	1	0	-	simulation
+KHMJ	1	1	0	-	
+KHOJ	1	1	0	-	
+KHQE	4	1	0	-	party,puzzle
+KHQP	4	1	0	-	party,puzzle
+KHRE	1	1	0	-	simulation
+KHRV	1	1	0	-	simulation
+KHUP	1	1	0	-	
+KHVP	1	1	0	-	educational
+KHWE	1	1	0	-	puzzle
+KHYP	1	1	0	-	educational
+KHZP	1	1	0	-	
+KI2J	1	1	0	-	
+KI3E	1	1	0	-	
+KI4E	1	1	0	-	
+KI5J	1	1	0	-	
+KI6E	1	1	0	-	
+KI6J	1	1	0	-	
+KI6V	1	1	0	-	
+KI7E	1	1	0	-	
+KI7P	1	1	0	-	
+KI8P	1	1	0	-	puzzle,simulation
+KIBE	1	1	0	-	
+KIBV	1	1	0	-	
+KICE	1	1	0	-	music
+KICP	1	1	0	-	music
+KIDE	1	1	0	-	action
+KIDV	1	1	0	-	action
+KIEE	1	1	0	-	educational,music,simulation
+KIEJ	1	1	0	-	educational,music,simulation
+KIEV	1	1	0	-	educational,music,simulation
+KIFE	4	1	0	-	racing
+KIFV	4	1	0	-	racing
+KIHE	1	1	0	-	
+KIIE	1	1	0	-	
+KIIP	1	1	0	-	
+KIJE	1	1	0	-	
+KIKJ	1	1	0	-	action,adventure,platformer
+KIKV	1	1	0	-	action,adventure,platformer
+KIKX	1	1	0	-	action,adventure,platformer
+KILJ	1	1	0	-	
+KIMJ	1	1	0	-	
+KINP	1	1	0	-	
+KIOE	1	1	0	-	
+KIOP	1	1	0	-	
+KIRJ	1	1	0	-	
+KISP	1	1	0	-	
+KITE	1	1	0	-	
+KIUJ	1	1	0	-	
+KIVJ	1	1	0	-	
+KIWE	1	1	0	-	
+KIWJ	1	1	0	-	
+KIWP	1	1	0	-	
+KIWU	1	1	0	-	
+KIYJ	1	1	0	-	
+KJ2J	1	1	0	-	
+KJ3J	1	1	0	-	
+KJ4J	1	1	0	-	
+KJ5J	1	1	0	-	
+KJ6J	1	1	0	-	
+KJ7J	1	1	0	-	
+KJ8J	1	1	0	-	
+KJ9J	1	1	0	-	
+KJAJ	1	1	0	-	
+KJBE	1	1	0	-	puzzle
+KJBP	1	1	0	-	puzzle
+KJCJ	1	1	0	-	
+KJEJ	1	1	0	-	educational
+KJEP	1	1	0	-	educational
+KJFE	1	1	0	-	music,simulation
+KJFP	1	1	0	-	music,simulation
+KJGP	1	1	0	-	
+KJHE	1	1	0	-	platformer,puzzle
+KJHP	1	1	0	-	platformer,puzzle
+KJIJ	1	1	0	-	
+KJJE	2	1	0	-	puzzle
+KJJP	2	1	0	-	puzzle
+KJKJ	1	1	0	-	
+KJLJ	1	1	0	-	
+KJME	1	1	0	-	music
+KJNJ	1	1	0	-	
+KJOE	1	1	0	-	
+KJPE	1	1	0	-	platformer
+KJPJ	1	1	0	-	platformer
+KJQJ	1	1	0	-	
+KJRE	1	1	0	-	puzzle,simulation
+KJRP	1	1	0	-	puzzle,simulation
+KJSE	1	1	0	-	music,simulation
+KJSP	1	1	0	-	music,simulation
+KJTJ	1	1	0	-	
+KJUE	1	1	0	-	action,platformer
+KJUJ	1	1	0	-	action,platformer
+KJUP	1	1	0	-	action,platformer
+KJWJ	1	1	0	-	
+KJWK	1	1	0	-	
+KJYE	1	1	0	-	platformer
+KJZJ	1	1	0	-	
+KK2E	1	1	0	-	
+KK2J	1	1	0	-	
+KK2P	1	1	0	-	
+KK3J	1	1	0	-	
+KK4J	1	1	0	-	
+KK4V	1	1	0	-	
+KK5J	1	1	0	-	
+KK6J	1	1	0	-	
+KK7E	1	1	0	-	music
+KK7J	1	1	0	-	music
+KK7V	1	1	0	-	music
+KKAE	1	1	0	-	action
+KKBE	1	1	0	-	
+KKBJ	1	1	0	-	
+KKBP	1	1	0	-	
+KKCJ	1	1	0	-	
+KKDJ	1	1	0	-	
+KKEE	1	1	0	-	
+KKFE	2	1	0	-	action
+KKFJ	2	1	0	-	action
+KKGE	1	1	0	-	
+KKGJ	1	1	0	-	
+KKGP	1	1	0	-	
+KKHE	1	1	0	-	puzzle
+KKHJ	1	1	0	-	puzzle
+KKIE	1	1	0	-	
+KKIP	1	1	0	-	
+KKJJ	1	1	0	-	
+KKMJ	1	1	0	-	
+KKNE	1	1	0	-	
+KKNP	1	1	0	-	
+KKOJ	1	1	0	-	
+KKQE	1	1	0	-	
+KKQP	1	1	0	-	
+KKRE	1	1	0	-	
+KKRP	1	1	0	-	
+KKSJ	1	1	0	-	
+KKTE	1	1	0	-	puzzle,strategy
+KKTV	1	1	0	-	puzzle,strategy
+KKUP	1	1	0	-	educational
+KKVP	1	1	0	-	
+KKWP	1	1	0	-	educational
+KKXP	1	1	0	-	educational
+KKYJ	1	1	0	-	
+KKZE	1	1	0	-	
+KKZP	1	1	0	-	
+KL2E	1	1	0	-	action,puzzle
+KL2P	1	1	0	-	action,puzzle
+KL3E	1	1	0	-	
+KL3P	1	1	0	-	
+KL4E	1	1	0	-	
+KL4P	1	1	0	-	
+KL6J	1	1	0	-	
+KL7J	1	1	0	-	
+KL8J	1	1	0	-	
+KL9J	1	1	0	-	
+KLBE	1	1	0	-	action,adventure,puzzle,strategy
+KLBJ	1	1	0	-	action,adventure,puzzle,strategy
+KLBP	1	1	0	-	action,adventure,puzzle,strategy
+KLDE	1	1	0	-	
+KLDJ	1	1	0	-	
+KLDV	1	1	0	-	
+KLEE	1	1	0	-	
+KLEJ	1	1	0	-	
+KLFE	1	1	0	-	action
+KLFP	1	1	0	-	action
+KLGE	1	2	0	-	sports
+KLGJ	1	2	0	-	sports
+KLHJ	1	1	0	-	
+KLIE	1	1	0	-	action,strategy
+KLIP	1	1	0	-	action,strategy
+KLJE	1	1	0	-	
+KLJV	1	1	0	-	
+KLKE	1	1	0	-	educational,puzzle
+KLKP	1	1	0	-	educational,puzzle
+KLLE	1	1	0	-	
+KLLJ	1	1	0	-	
+KLLP	1	1	0	-	
+KLME	1	1	0	-	
+KLMP	1	1	0	-	
+KLNE	1	1	0	-	strategy
+KLNP	1	1	0	-	strategy
+KLOE	1	1	0	-	
+KLOJ	1	1	0	-	
+KLOV	1	1	0	-	
+KLPE	1	1	0	-	simulation
+KLPV	1	1	0	-	simulation
+KLQE	1	1	0	-	simulation
+KLQJ	1	1	0	-	simulation
+KLQK	1	1	0	-	simulation
+KLQP	1	1	0	-	simulation
+KLRE	4	1	0	-	racing
+KLRP	4	1	0	-	racing
+KLTE	1	1	0	-	
+KLTV	1	1	0	-	
+KLVE	1	1	0	-	action,adventure,platformer,puzzle
+KLVJ	1	1	0	-	action,adventure,platformer,puzzle
+KLVP	1	1	0	-	action,adventure,platformer,puzzle
+KLWP	1	1	0	-	
+KLXJ	1	1	0	-	
+KLYE	1	1	0	-	adventure
+KLYV	1	1	0	-	adventure
+KM3E	1	1	0	-	
+KM3P	1	1	0	-	
+KM4J	1	1	0	-	
+KM5J	1	1	0	-	
+KM6V	1	1	0	-	
+KM7P	1	1	0	-	
+KM8E	1	1	0	-	simulation
+KM8J	1	1	0	-	simulation
+KM8V	1	1	0	-	simulation
+KM9J	1	1	0	-	educational
+KM9P	1	1	0	-	educational
+KM9T	1	1	0	-	educational
+KM9X	1	1	0	-	educational
+KMAJ	1	1	0	-	
+KMBJ	1	1	0	-	puzzle
+KMDJ	1	1	0	-	educational
+KMDP	1	1	0	-	educational
+KMDT	1	1	0	-	educational
+KMEE	1	1	0	-	simulation
+KMEJ	1	1	0	-	simulation
+KMEV	1	1	0	-	simulation
+KMFJ	1	1	0	-	educational
+KMFP	1	1	0	-	educational
+KMFT	1	1	0	-	educational
+KMFX	1	1	0	-	educational
+KMGE	1	1	0	-	action,platformer,puzzle
+KMGJ	1	1	0	-	action,platformer,puzzle
+KMGV	1	1	0	-	action,platformer,puzzle
+KMHE	1	1	0	-	
+KMHV	1	1	0	-	
+KMIJ	1	1	0	-	educational
+KMIP	1	1	0	-	educational
+KMIT	1	1	0	-	educational
+KMJE	1	1	0	-	puzzle
+KMJP	1	1	0	-	puzzle
+KMKD	1	1	0	-	
+KMLE	1	1	0	-	
+KMLJ	1	1	0	-	
+KMME	1	21	0	-	party,puzzle
+KMMV	1	21	0	-	party,puzzle
+KMNJ	1	1	0	-	educational
+KMNP	1	1	0	-	educational
+KMNT	1	1	0	-	educational
+KMOE	1	1	0	-	puzzle
+KMOP	1	1	0	-	puzzle
+KMPJ	1	1	0	-	
+KMQF	1	1	0	-	puzzle
+KMRE	1	1	0	-	simulation
+KMRV	1	1	0	-	simulation
+KMSJ	1	1	0	-	educational
+KMSP	1	1	0	-	educational
+KMST	1	1	0	-	educational
+KMSX	1	1	0	-	educational
+KMTE	1	1	0	-	
+KMTJ	1	1	0	-	
+KMUE	1	1	0	-	
+KMVE	1	1	0	-	
+KMVV	1	1	0	-	
+KMXJ	1	1	0	-	
+KMYE	1	1	0	-	
+KMYJ	1	1	0	-	
+KMYV	1	1	0	-	
+KMZJ	1	1	0	-	
+KMZV	1	1	0	-	
+KN2E	1	1	0	-	
+KN2J	1	1	0	-	
+KN2V	1	1	0	-	
+KN3J	1	1	0	-	
+KN5E	1	1	0	-	
+KN5V	1	1	0	-	
+KN6E	1	1	0	-	
+KN6V	1	1	0	-	
+KN7E	1	1	0	-	
+KN7V	1	1	0	-	
+KN9E	1	1	0	-	educational,puzzle
+KN9H	1	1	0	-	educational,puzzle
+KN9J	1	1	0	-	educational,puzzle
+KN9V	1	1	0	-	educational,puzzle
+KNAE	1	1	0	-	
+KNAJ	1	1	0	-	
+KNAP	1	1	0	-	
+KNBE	1	1	0	-	
+KNBV	1	1	0	-	
+KNDE	1	1	0	-	educational
+KNDH	1	1	0	-	educational
+KNDJ	1	1	0	-	educational
+KNDV	1	1	0	-	educational
+KNEJ	1	1	0	-	
+KNGE	1	1	0	-	
+KNGV	1	1	0	-	
+KNHE	1	1	0	-	
+KNHJ	1	1	0	-	
+KNHV	1	1	0	-	
+KNKJ	1	1	0	-	
+KNLE	1	1	0	-	
+KNLV	1	1	0	-	
+KNOJ	1	1	0	-	
+KNPE	4	1	1	-	action,racing
+KNPV	4	1	1	-	action,racing
+KNRE	1	1	0	-	educational,puzzle
+KNRH	1	1	0	-	educational,puzzle
+KNRJ	1	1	0	-	educational,puzzle
+KNRK	1	1	0	-	educational,puzzle
+KNRV	1	1	0	-	educational,puzzle
+KNSJ	1	1	0	-	
+KNUP	1	1	0	-	
+KNVJ	1	1	0	-	
+KNWE	1	1	0	-	
+KNWP	1	1	0	-	
+KNYE	1	1	0	-	
+KNYJ	1	1	0	-	
+KNZE	1	1	0	-	
+KO1V	2	1	0	-	puzzle
+KO2V	2	1	0	-	puzzle
+KO3V	2	1	0	-	puzzle
+KO4E	1	1	0	-	platformer
+KO4V	1	1	0	-	platformer
+KO5J	1	1	0	-	
+KO6J	1	1	0	-	
+KO7J	1	1	0	-	
+KO8J	1	1	0	-	
+KO9E	1	1	0	-	action,platformer
+KO9P	1	1	0	-	action,platformer
+KOAJ	1	1	0	-	
+KOBJ	1	1	0	-	
+KOCJ	1	1	0	-	
+KODJ	1	1	0	-	
+KOEJ	1	1	0	-	
+KOFE	1	1	0	-	educational,puzzle
+KOFP	1	1	0	-	educational,puzzle
+KOGE	1	1	0	-	action,fighting
+KOGJ	1	1	0	-	action,fighting
+KOGK	1	1	0	-	action,fighting
+KOGP	1	1	0	-	action,fighting
+KOHJ	1	1	0	-	
+KOIV	2	1	0	-	puzzle
+KOJK	1	1	0	-	
+KOKE	1	1	0	-	
+KOKP	1	1	0	-	
+KOLJ	1	1	0	-	
+KONJ	1	1	0	-	
+KOOJ	1	1	0	-	
+KOPJ	1	1	0	-	
+KOQE	1	1	0	-	action,shooter,sports
+KOQJ	1	1	0	-	action,shooter,sports
+KOQP	1	1	0	-	action,shooter,sports
+KORE	1	1	0	-	simulation
+KOSJ	1	1	0	-	adventure,role-playing
+KOSK	1	1	0	-	adventure,role-playing
+KOTE	1	1	0	-	
+KOTP	1	1	0	-	
+KOUE	1	1	0	-	
+KOUP	1	1	0	-	
+KOWE	1	1	0	-	puzzle,strategy
+KOWP	1	1	0	-	puzzle,strategy
+KOXE	1	1	0	-	racing
+KOXV	1	1	0	-	racing
+KOYE	1	1	0	-	platformer
+KOYP	1	1	0	-	platformer
+KOZJ	1	1	0	-	
+KP2E	1	1	0	-	
+KP2V	1	1	0	-	
+KP3E	1	1	0	-	
+KP3V	1	1	0	-	
+KP5E	1	1	0	-	
+KP5V	1	1	0	-	
+KP6E	1	1	0	-	
+KP6J	1	1	0	-	
+KP6K	1	1	0	-	
+KP6V	1	1	0	-	
+KP7E	1	1	0	-	action,puzzle
+KP7V	1	1	0	-	action,puzzle
+KP8E	1	1	0	-	
+KP8P	1	1	0	-	
+KP9E	1	1	0	-	adventure
+KP9J	1	1	0	-	adventure
+KPAE	1	1	0	-	
+KPAJ	1	1	0	-	
+KPBD	1	1	0	-	action,fighting,simulation
+KPBE	1	1	0	-	action,fighting,simulation
+KPBF	1	1	0	-	action,fighting,simulation
+KPBI	1	1	0	-	action,fighting,simulation
+KPBJ	1	1	0	-	action,fighting,simulation
+KPBS	1	1	0	-	action,fighting,simulation
+KPBV	1	1	0	-	action,fighting,simulation
+KPCE	1	1	0	-	puzzle
+KPCJ	1	1	0	-	puzzle
+KPCV	1	1	0	-	puzzle
+KPDP	1	1	0	-	
+KPFE	8	1	1	-	action,racing
+KPFP	8	1	1	-	action,racing
+KPGE	1	1	0	-	educational
+KPHE	1	1	0	-	
+KPHJ	1	1	0	-	
+KPHV	1	1	0	-	
+KPIE	1	1	0	-	action
+KPIV	1	1	0	-	action
+KPJE	1	1	0	-	
+KPKE	1	1	0	-	simulation
+KPKV	1	1	0	-	simulation
+KPLE	1	1	0	-	
+KPLP	1	1	0	-	
+KPMJ	1	1	0	-	
+KPNE	1	1	0	-	puzzle
+KPNJ	1	1	0	-	puzzle
+KPNV	1	1	0	-	puzzle
+KPOE	1	1	0	-	
+KPPE	8	1	0	-	action,racing
+KPQE	1	1	0	-	
+KPQJ	1	1	0	-	
+KPSJ	1	1	0	-	action
+KPTE	1	1	0	-	puzzle
+KPTJ	1	1	0	-	puzzle
+KPTV	1	1	0	-	puzzle
+KPUP	1	1	0	-	puzzle
+KPWJ	1	1	0	-	
+KPYE	1	1	0	-	action
+KPYJ	1	1	0	-	action
+KPZE	2	1	0	-	adventure,puzzle,role-playing,strategy
+KPZV	2	1	0	-	adventure,puzzle,role-playing,strategy
+KQ2J	1	1	0	-	
+KQ3J	1	1	0	-	
+KQ4J	1	1	0	-	
+KQ6E	1	1	0	-	puzzle
+KQ6J	1	1	0	-	puzzle
+KQ6V	1	1	0	-	puzzle
+KQ7J	1	1	0	-	
+KQ8J	1	1	0	-	
+KQ9E	4	1	0	-	action,adventure
+KQ9J	4	1	0	-	action,adventure
+KQ9V	4	1	0	-	action,adventure
+KQAE	1	1	0	-	
+KQAJ	1	1	0	-	
+KQAP	1	1	0	-	
+KQBE	1	1	0	-	
+KQBP	1	1	0	-	
+KQCJ	1	1	0	-	
+KQDE	1	1	0	-	
+KQDJ	1	1	0	-	
+KQDV	1	1	0	-	
+KQEE	1	1	0	-	
+KQIJ	1	1	0	-	
+KQJJ	1	1	0	-	
+KQKE	1	1	0	-	
+KQKV	1	1	0	-	
+KQLJ	1	1	0	-	
+KQNE	1	1	0	-	
+KQNJ	1	1	0	-	
+KQNV	1	1	0	-	
+KQOE	1	1	0	-	
+KQOV	1	1	0	-	
+KQPE	1	1	0	-	action,shooter
+KQPP	1	1	0	-	action,shooter
+KQQE	1	1	0	-	action,puzzle
+KQQJ	1	1	0	-	action,puzzle
+KQQP	1	1	0	-	action,puzzle
+KQRE	1	1	0	-	
+KQRV	1	1	0	-	
+KQVE	1	1	0	-	
+KQVJ	1	1	0	-	
+KQVV	1	1	0	-	
+KQWJ	1	1	0	-	
+KQXJ	1	1	0	-	
+KQYJ	1	1	0	-	
+KQZE	1	1	0	-	action,puzzle,shooter
+KRCE	1	1	0	-	adventure,puzzle
+KRCV	1	1	0	-	adventure,puzzle
+KRDE	1	1	0	-	
+KREJ	1	1	0	-	
+KRFE	1	1	0	-	platformer,puzzle
+KRFV	1	1	0	-	platformer,puzzle
+KRGE	1	1	0	-	
+KRGJ	1	1	0	-	
+KRGK	1	1	0	-	
+KRGV	1	1	0	-	
+KRHE	1	1	0	-	
+KRHV	1	1	0	-	
+KRJE	1	1	0	-	
+KRJP	1	1	0	-	
+KRKE	1	1	0	-	
+KRKJ	1	1	0	-	
+KRKV	1	1	0	-	
+KRLE	1	1	0	-	action,adventure
+KRLJ	1	1	0	-	action,adventure
+KRME	1	1	0	-	action,adventure,platformer
+KRMV	1	1	0	-	action,adventure,platformer
+KRNE	1	1	0	-	
+KRNV	1	1	0	-	
+KRPJ	1	1	0	-	
+KRQE	1	1	0	-	
+KRQV	1	1	0	-	
+KRRE	1	1	0	-	
+KRRP	1	1	0	-	
+KRSJ	1	1	0	-	
+KRTE	1	1	0	-	puzzle
+KRTJ	1	1	0	-	puzzle
+KRTV	1	1	0	-	puzzle
+KRUE	4	1	0	-	
+KRUP	4	1	0	-	
+KRVE	1	1	0	-	
+KRVV	1	1	0	-	
+KRWE	1	1	0	-	
+KRWJ	1	1	0	-	
+KRWP	1	1	0	-	
+KRZE	1	1	0	-	action,simulation,strategy
+KRZV	1	1	0	-	action,simulation,strategy
+KS3E	1	1	0	-	action,adventure,platformer,puzzle
+KS3P	1	1	0	-	action,adventure,platformer,puzzle
+KS4P	1	1	0	-	
+KS9E	1	1	0	-	
+KSAE	1	1	0	-	sports
+KSBE	1	1	0	-	action,puzzle,strategy
+KSBV	1	1	0	-	action,puzzle,strategy
+KSCE	1	1	0	-	educational,puzzle
+KSCP	1	1	0	-	educational,puzzle
+KSDE	1	1	0	-	action
+KSDJ	1	1	0	-	action
+KSDP	1	1	0	-	action
+KSEJ	1	1	0	-	educational
+KSEP	1	1	0	-	educational
+KSFE	1	1	0	-	
+KSGP	1	1	0	-	
+KSHE	1	1	0	-	
+KSIE	4	1	0	-	
+KSJE	1	1	0	-	sports
+KSKE	1	1	0	-	action,adventure,platformer
+KSKJ	1	1	0	-	action,adventure,platformer
+KSKV	1	1	0	-	action,adventure,platformer
+KSLE	1	1	0	-	
+KSLJ	1	1	0	-	
+KSLV	1	1	0	-	
+KSME	1	1	0	-	
+KSOE	1	1	0	-	puzzle
+KSOP	1	1	0	-	puzzle
+KSPE	1	1	0	-	
+KSPJ	1	1	0	-	
+KSPK	1	1	0	-	
+KSPV	1	1	0	-	
+KSQE	1	1	0	-	simulation
+KSRE	1	1	0	-	action
+KSRJ	1	1	0	-	action
+KSRV	1	1	0	-	action
+KSSE	4	1	0	-	
+KSTE	1	1	0	-	
+KSUE	1	1	0	-	
+KSUJ	1	1	0	-	
+KSUV	1	1	0	-	
+KSVE	1	1	0	-	puzzle
+KSVP	1	1	0	-	puzzle
+KSWE	1	1	0	-	
+KSWV	1	1	0	-	
+KSXJ	1	1	0	-	
+KSYE	1	1	0	-	action
+KSYP	1	1	0	-	action
+KT2E	1	1	0	-	action,platformer,sports
+KT2J	1	1	0	-	action,platformer,sports
+KT2P	1	1	0	-	action,platformer,sports
+KT3E	1	1	0	-	
+KT3V	1	1	0	-	
+KT4J	1	1	0	-	
+KT5E	1	1	0	-	
+KT5P	1	1	0	-	
+KT8E	1	1	0	-	action,adventure,platformer
+KT8J	1	1	0	-	action,adventure,platformer
+KT8P	1	1	0	-	action,adventure,platformer
+KT9E	1	1	0	-	action,adventure,platformer
+KT9J	1	1	0	-	action,adventure,platformer
+KT9P	1	1	0	-	action,adventure,platformer
+KTAE	1	1	0	-	action
+KTAJ	1	1	0	-	action
+KTAK	1	1	0	-	action
+KTAP	1	1	0	-	action
+KTBJ	4	4	0	-	party,strategy
+KTBK	4	4	0	-	party,strategy
+KTBP	4	4	0	-	party,strategy
+KTCT	1	1	0	-	
+KTDT	1	1	0	-	
+KTEE	4	1	1	-	party,puzzle
+KTEV	4	1	1	-	party,puzzle
+KTFE	4	1	0	-	educational,strategy
+KTFP	4	1	0	-	educational,strategy
+KTFU	4	1	0	-	educational,strategy
+KTGJ	1	1	0	-	
+KTHE	8	1	1	-	simulation
+KTIE	1	1	0	-	puzzle
+KTJJ	1	1	0	-	
+KTKJ	1	1	0	-	
+KTLE	1	1	0	-	
+KTNJ	1	1	0	-	
+KTPJ	8	8	0	-	party
+KTPK	8	8	0	-	party
+KTPP	8	8	0	-	party
+KTQJ	1	1	0	-	
+KTRJ	8	8	0	-	party
+KTRK	8	8	0	-	party
+KTRP	8	8	0	-	party
+KTRT	8	8	0	-	party
+KTSE	1	1	0	-	educational,strategy
+KTSP	1	1	0	-	educational,strategy
+KTSU	1	1	0	-	educational,strategy
+KTUE	1	1	0	-	music
+KTUJ	1	1	0	-	music
+KTVJ	1	1	0	-	
+KTWE	1	1	0	-	
+KTXE	1	1	0	-	
+KTXJ	1	1	0	-	
+KTXV	1	1	0	-	
+KTYJ	1	1	0	-	action,puzzle
+KTYT	1	1	0	-	action,puzzle
+KTZJ	1	1	0	-	
+KU2J	1	1	0	-	
+KU3E	1	1	0	-	
+KU4J	1	1	0	-	
+KU5E	1	1	0	-	action,adventure,racing
+KU5P	1	1	0	-	action,adventure,racing
+KU6J	1	1	0	-	
+KU7E	1	1	0	-	puzzle,simulation
+KU7P	1	1	0	-	puzzle,simulation
+KU8J	1	1	0	-	
+KU9E	1	1	0	-	
+KU9J	1	1	0	-	
+KUAE	1	1	0	-	
+KUBE	2	1	0	-	puzzle
+KUBP	2	1	0	-	puzzle
+KUCE	1	1	0	-	
+KUDJ	1	1	0	-	
+KUGJ	1	1	0	-	
+KUIE	1	1	0	-	
+KUIP	1	1	0	-	
+KUJE	1	1	0	-	
+KUJJ	1	1	0	-	
+KUJV	1	1	0	-	
+KUKE	1	1	0	-	
+KUME	1	1	0	-	puzzle
+KUMJ	1	1	0	-	puzzle
+KUMP	1	1	0	-	puzzle
+KUNE	4	1	1	-	party,strategy
+KUNJ	4	1	1	-	party,strategy
+KUNV	4	1	1	-	party,strategy
+KUOE	1	1	0	-	
+KUPE	1	1	0	-	
+KUPP	1	1	0	-	
+KUQE	1	1	0	-	
+KURE	1	1	0	-	
+KURJ	1	1	0	-	
+KURP	1	1	0	-	
+KUSE	2	1	0	-	
+KUSJ	2	1	0	-	
+KUTJ	1	1	0	-	
+KUVE	1	1	0	-	
+KUVP	1	1	0	-	
+KUWE	2	1	0	-	action,party
+KUWJ	2	1	0	-	action,party
+KUWK	2	1	0	-	action,party
+KUWV	2	1	0	-	action,party
+KUXJ	1	1	0	-	
+KV2E	1	1	0	-	action,role-playing
+KV2J	1	1	0	-	action,role-playing
+KV2P	1	1	0	-	action,role-playing
+KV3E	1	1	0	-	
+KV3J	1	1	0	-	
+KV4E	1	1	0	-	
+KV4J	1	1	0	-	
+KV9E	1	1	0	-	
+KVCE	2	2	0	-	simulation,sports
+KVCP	2	2	0	-	simulation,sports
+KVEE	1	1	0	-	
+KVEJ	1	1	0	-	
+KVFJ	1	1	0	-	
+KVGE	1	1	0	-	simulation
+KVGJ	1	1	0	-	simulation
+KVGV	1	1	0	-	simulation
+KVHE	1	1	0	-	
+KVHP	1	1	0	-	
+KVIE	1	1	0	-	
+KVIJ	1	1	0	-	
+KVIP	1	1	0	-	
+KVKE	1	1	0	-	
+KVKV	1	1	0	-	
+KVLE	2	1	0	-	action,fighting,strategy
+KVLJ	2	1	0	-	action,fighting,strategy
+KVLP	2	1	0	-	action,fighting,strategy
+KVMJ	1	1	0	-	
+KVOV	1	1	0	-	educational,role-playing,strategy
+KVPE	1	1	0	-	action,racing
+KVPV	1	1	0	-	action,racing
+KVQE	1	1	0	-	
+KVQJ	1	1	0	-	
+KVSE	1	1	0	-	puzzle
+KVSJ	1	1	0	-	puzzle
+KVSP	1	1	0	-	puzzle
+KVTE	1	1	0	-	action,simulation,sports
+KVTV	1	1	0	-	action,simulation,sports
+KVUE	1	1	0	-	racing
+KVVE	1	1	0	-	
+KVWE	1	1	0	-	
+KVXE	1	1	0	-	puzzle,strategy
+KVXJ	1	1	0	-	puzzle,strategy
+KVXP	1	1	0	-	puzzle,strategy
+KW4J	1	1	0	-	
+KW6E	1	1	0	-	
+KW8E	1	1	0	-	
+KWBE	1	1	0	-	action,platformer
+KWBJ	1	1	0	-	action,platformer
+KWBV	1	1	0	-	action,platformer
+KWCE	1	1	0	-	
+KWCJ	1	1	0	-	
+KWCV	1	1	0	-	
+KWDE	1	1	0	-	
+KWDJ	1	1	0	-	
+KWDV	1	1	0	-	
+KWFE	1	1	0	-	educational
+KWFJ	1	1	0	-	educational
+KWFV	1	1	0	-	educational
+KWGE	1	1	0	-	
+KWGJ	1	1	0	-	
+KWGV	1	1	0	-	
+KWKE	1	1	0	-	
+KWKP	1	1	0	-	
+KWLE	1	1	0	-	action,adventure
+KWLJ	1	1	0	-	action,adventure
+KWLK	1	1	0	-	action,adventure
+KWME	1	1	0	-	action,adventure,platformer
+KWMJ	1	1	0	-	action,adventure,platformer
+KWMP	1	1	0	-	action,adventure,platformer
+KWNP	1	1	0	-	
+KWOE	6	1	1	-	simulation
+KWOP	6	1	1	-	simulation
+KWPJ	1	1	0	-	
+KWPK	1	1	0	-	
+KWQE	1	1	0	-	
+KWQJ	1	1	0	-	
+KWRE	1	1	0	-	
+KWSE	1	1	0	-	educational,puzzle
+KWSP	1	1	0	-	educational,puzzle
+KWTE	1	1	0	-	action
+KWTJ	1	1	0	-	action
+KWTP	1	1	0	-	action
+KWUD	1	1	0	-	puzzle
+KWVJ	1	1	0	-	
+KWWJ	1	1	0	-	
+KWYE	1	1	0	-	action,puzzle
+KWYP	1	1	0	-	action,puzzle
+KX2E	1	1	0	-	shooter
+KX2P	1	1	0	-	shooter
+KX3E	1	1	0	-	simulation
+KX3P	1	1	0	-	simulation
+KX4E	1	1	0	-	
+KX4P	1	1	0	-	
+KX5E	1	1	0	-	
+KX5P	1	1	0	-	
+KX6E	1	1	0	-	
+KX6P	1	1	0	-	
+KX7J	1	1	0	-	
+KX8J	1	1	0	-	
+KX9J	1	1	0	-	
+KXAE	1	1	0	-	
+KXAJ	1	1	0	-	
+KXAV	1	1	0	-	
+KXBE	1	1	0	-	
+KXBP	1	1	0	-	
+KXCE	1	1	0	-	role-playing,strategy
+KXCJ	1	1	0	-	role-playing,strategy
+KXCV	1	1	0	-	role-playing,strategy
+KXDE	1	1	0	-	
+KXDP	1	1	0	-	
+KXEE	1	1	0	-	puzzle,strategy
+KXEJ	1	1	0	-	puzzle,strategy
+KXEP	1	1	0	-	puzzle,strategy
+KXFE	1	1	0	-	
+KXFP	1	1	0	-	
+KXGE	1	1	0	-	
+KXGP	1	1	0	-	
+KXHE	1	1	0	-	
+KXHV	1	1	0	-	
+KXIE	8	1	0	-	sports
+KXIP	8	1	0	-	sports
+KXJE	1	1	0	-	educational,simulation
+KXJP	1	1	0	-	educational,simulation
+KXKE	1	1	0	-	
+KXKP	1	1	0	-	
+KXLE	1	1	0	-	
+KXLP	1	1	0	-	
+KXME	1	1	0	-	music
+KXMP	1	1	0	-	music
+KXNJ	1	1	0	-	
+KXOE	1	1	0	-	
+KXOV	1	1	0	-	
+KXPE	1	1	0	-	
+KXPP	1	1	0	-	
+KXQE	1	1	0	-	
+KXQP	1	1	0	-	
+KXRE	1	1	0	-	
+KXRP	1	1	0	-	
+KXSE	1	1	0	-	
+KXSJ	1	1	0	-	
+KXSP	1	1	0	-	
+KXTE	1	1	0	-	
+KXTP	1	1	0	-	
+KXUE	1	1	0	-	
+KXUJ	1	1	0	-	
+KXUP	1	1	0	-	
+KXWE	1	1	0	-	adventure,puzzle
+KXWP	1	1	0	-	adventure,puzzle
+KXXJ	1	1	0	-	
+KXYJ	1	1	0	-	
+KXZJ	1	1	0	-	
+KY3J	1	1	0	-	
+KY4E	1	1	0	-	
+KY4V	1	1	0	-	
+KY5P	1	1	0	-	puzzle
+KY6E	1	1	0	-	
+KY7E	1	1	0	-	
+KY8E	1	1	0	-	simulation
+KY8J	1	1	0	-	simulation
+KYAJ	1	1	0	-	strategy
+KYBJ	1	1	0	-	action,simulation
+KYBV	1	1	0	-	action,simulation
+KYEE	1	1	0	-	puzzle
+KYGE	1	1	0	-	puzzle
+KYHE	1	1	0	-	
+KYHV	1	1	0	-	
+KYIE	1	1	0	-	
+KYIV	1	1	0	-	
+KYJE	1	1	0	-	puzzle
+KYLE	1	1	0	-	simulation
+KYLP	1	1	0	-	simulation
+KYNE	1	1	0	-	
+KYNP	1	1	0	-	
+KYOJ	1	1	0	-	
+KYPE	1	1	0	-	
+KYPP	1	1	0	-	
+KYRE	1	1	0	-	
+KYRJ	1	1	0	-	
+KYRV	1	1	0	-	
+KYSE	1	1	0	-	puzzle
+KYSJ	1	1	0	-	puzzle
+KYSP	1	1	0	-	puzzle
+KYUE	1	1	0	-	action,simulation,strategy
+KYWE	1	1	0	-	
+KYYE	1	1	0	-	puzzle
+KZ2J	1	1	0	-	
+KZ3J	1	1	0	-	
+KZ4E	1	1	0	-	puzzle
+KZ6E	1	1	0	-	
+KZ6J	1	1	0	-	
+KZ6P	1	1	0	-	
+KZ7E	1	1	0	-	educational
+KZ8E	1	1	0	-	educational
+KZ9J	1	1	0	-	
+KZAE	1	1	0	-	action,adventure,role-playing,strategy
+KZAV	1	1	0	-	action,adventure,role-playing,strategy
+KZBE	1	1	0	-	
+KZBP	1	1	0	-	
+KZCE	1	1	0	-	
+KZCJ	1	1	0	-	
+KZEE	1	1	0	-	puzzle
+KZEP	1	1	0	-	puzzle
+KZFE	1	1	0	-	
+KZFJ	1	1	0	-	
+KZFV	1	1	0	-	
+KZGE	4	1	0	-	action,simulation,sports
+KZGV	4	1	0	-	action,simulation,sports
+KZHE	1	1	0	-	adventure,puzzle
+KZHP	1	1	0	-	adventure,puzzle
+KZJE	1	1	0	-	
+KZJJ	1	1	0	-	
+KZLE	2	2	0	-	action,strategy
+KZLV	2	2	0	-	action,strategy
+KZNJ	1	1	0	-	
+KZNK	1	1	0	-	
+KZOE	4	1	0	-	action,adventure,shooter
+KZOJ	4	1	0	-	action,adventure,shooter
+KZOP	4	1	0	-	action,adventure,shooter
+KZPE	1	1	0	-	
+KZPV	1	1	0	-	
+KZSE	1	1	0	-	action,platformer,puzzle
+KZSV	1	1	0	-	action,platformer,puzzle
+KZTE	1	1	0	-	action,adventure,puzzle
+KZTV	1	1	0	-	action,adventure,puzzle
+KZUE	1	1	0	-	educational
+KZVE	1	1	0	-	educational
+KZXJ	1	1	0	-	
+KZYE	1	1	0	-	action
+KZYP	1	1	0	-	action
+KZZE	1	1	0	-	puzzle
+NTRJ	1	1	0	0	
+SRLA	1	1	0	-	
+TA8J	8	8	0	1	puzzle
+TA9J	1	1	0	1	
+TAAJ	1	1	0	4	
+TACJ	1	1	0	2	
+TADE	1	1	0	5	action,adventure,platformer
+TADJ	1	1	0	5	action,adventure,platformer
+TADK	1	1	0	5	action,adventure,platformer
+TADP	1	1	0	5	action,adventure,platformer
+TAKJ	1	1	0	2	
+TAME	1	1	0	1	action,adventure
+TAMP	1	1	0	1	action,adventure
+TAQJ	1	1	0	4	
+TASE	1	1	0	1	
+TATE	1	1	0	1	action,adventure
+TAXE	1	1	0	1	action,platformer
+TAXP	1	1	0	1	action,platformer
+TB2D	1	1	0	2	simulation
+TB4J	4	1	1	6	simulation
+TB6E	1	1	0	1	action,platformer
+TB6P	1	1	0	1	action,platformer
+TB6X	1	1	0	1	action,platformer
+TBAE	1	1	0	1	party
+TBAP	1	1	0	1	party
+TBBX	1	1	0	1	adventure,puzzle
+TBCJ	1	1	0	1	
+TBDD	1	1	0	2	
+TBEE	1	1	0	1	action,adventure
+TBEP	1	1	0	1	action,adventure
+TBFJ	1	1	0	3	
+TBGE	1	1	0	1	
+TBGP	1	1	0	1	
+TBHE	1	1	0	1	
+TBLD	1	1	0	1	
+TBMP	1	1	0	1	action,platformer
+TBQJ	1	1	0	2	
+TBRE	1	1	0	1	action,adventure
+TBRP	1	1	0	1	action,adventure
+TBRY	1	1	0	1	action,adventure
+TBSJ	1	1	0	2	
+TBTE	1	1	0	1	action,shooter,strategy
+TBTP	1	1	0	1	action,shooter,strategy
+TBUD	1	1	0	1	
+TBWJ	1	1	0	1	
+TBXX	2	1	0	2	simulation
+TBYY	1	1	0	2	
+TBZZ	1	1	0	2	
+TC2E	1	1	0	1	puzzle
+TC2P	1	1	0	1	puzzle
+TC2X	1	1	0	1	puzzle
+TC3P	1	1	0	2	action,adventure,party
+TC4J	1	1	0	7	
+TC5J	1	1	0	2	
+TCBD	1	1	0	1	action,adventure
+TCBE	1	1	0	1	action,adventure
+TCBF	1	1	0	1	action,adventure
+TCBP	1	1	0	1	action,adventure
+TCCE	1	1	0	1	
+TCCP	1	1	0	1	
+TCDE	4	1	0	1	action,party,platformer
+TCDP	4	1	0	1	action,party,platformer
+TCFP	1	1	0	2	
+TCGE	1	1	0	1	
+TCGI	1	1	0	1	
+TCGP	1	1	0	1	
+TCGX	1	1	0	1	
+TCGY	1	1	0	1	
+TCHJ	1	1	0	2	
+TCJJ	1	1	0	-	
+TCKJ	1	1	0	1	
+TCLE	1	1	0	1	simulation
+TCLP	1	1	0	1	simulation
+TCME	1	4	0	2	simulation
+TCMJ	1	4	0	2	simulation
+TCMP	1	4	0	2	simulation
+TCNE	1	1	0	1	action
+TCNX	1	1	0	1	action
+TCRE	1	1	0	1	puzzle
+TCRP	1	1	0	1	puzzle
+TCRX	1	1	0	1	puzzle
+TCSE	1	1	0	5	
+TCTJ	1	1	0	5	
+TCWE	1	1	0	1	simulation
+TCWP	1	1	0	1	simulation
+TCXP	1	1	0	1	puzzle
+TCYE	1	1	0	2	
+TCZE	1	1	0	2	
+TD4J	1	1	0	1	
+TDBJ	1	1	0	2	
+TDDP	1	1	0	1	educational
+TDJE	1	1	0	1	action,platformer
+TDTE	1	1	0	8	
+TDUE	1	1	0	1	educational
+TDUP	1	1	0	1	educational
+TDUX	1	1	0	1	educational
+TDVE	1	1	0	3	role-playing,strategy
+TDVJ	1	1	0	3	role-playing,strategy
+TDVP	1	1	0	3	role-playing,strategy
+TECJ	1	1	0	5	
+TEDJ	1	1	0	3	
+TENJ	1	1	0	2	
+TERP	1	1	0	1	
+TF2E	1	1	0	0	
+TF4J	1	1	0	5	
+TFBE	1	1	0	1	action,adventure,platformer,puzzle
+TFBP	1	1	0	1	action,adventure,platformer,puzzle
+TFBX	1	1	0	1	action,adventure,platformer,puzzle
+TFLJ	1	1	0	3	
+TFNE	2	1	0	2	adventure
+TFNP	2	1	0	2	adventure
+TFNY	2	1	0	2	adventure
+TFPJ	1	1	0	5	
+TFQJ	1	1	0	7	
+TFSJ	1	1	0	3	
+TFTJ	1	1	0	2	
+TG3D	1	1	0	2	
+TG4J	1	1	0	3	
+TGAP	1	1	0	1	adventure,simulation
+TGBJ	4	1	0	2	
+TGCJ	1	1	0	3	
+TGDJ	1	1	0	2	adventure
+TGGE	1	1	0	1	
+TGGP	1	1	0	1	
+TGJF	1	1	0	1	educational
+TGKJ	1	1	0	1	action
+TGKK	1	1	0	-	action
+TGPE	1	1	0	1	action
+TGPP	1	1	0	1	action
+TGRP	1	1	0	1	music
+TGSE	1	1	0	1	
+TGTP	1	1	0	2	
+TH2E	1	1	0	1	adventure,music
+TH2P	1	1	0	1	adventure,music
+TH3J	1	1	0	2	
+THEP	1	1	0	1	
+THGJ	1	1	0	2	
+THLJ	1	1	0	2	
+THMJ	1	1	0	5	simulation
+THRJ	1	1	0	3	
+THTJ	1	1	0	3	
+THUE	1	1	0	1	
+THUP	1	1	0	1	
+THVE	1	1	0	1	action,platformer
+THVP	1	1	0	1	action,platformer
+THVX	1	1	0	1	action,platformer
+THVY	1	1	0	1	action,platformer
+THZJ	1	1	0	2	
+TJ3P	1	1	0	1	
+TJ5P	1	1	0	2	puzzle
+TJ7J	1	1	0	2	
+TJ8J	1	1	0	2	
+TJ9J	1	1	0	2	
+TJAP	1	1	0	1	
+TJDP	1	1	0	1	
+TJDX	1	1	0	1	
+TJHJ	1	1	0	5	
+TJLP	1	1	0	1	
+TJMP	1	1	0	1	puzzle
+TJMX	1	1	0	1	puzzle
+TJSP	1	1	0	1	puzzle
+TJSX	1	1	0	1	puzzle
+TK2J	1	1	0	1	
+TK3H	1	1	0	1	
+TK5J	1	1	0	3	
+TK9J	1	1	0	2	
+TKAH	1	1	0	1	
+TKDJ	1	1	0	2	
+TKFJ	1	1	0	5	
+TKGJ	1	1	0	2	
+TKLE	1	1	0	2	
+TKMJ	1	1	0	5	
+TKNJ	1	1	0	2	
+TKSE	1	1	0	2	
+TKTJ	1	1	0	2	
+TKZJ	1	1	0	2	
+TLAP	1	1	0	1	
+TLBD	1	1	0	1	
+TLCD	1	1	0	1	
+TLDP	1	1	0	1	educational
+TLEP	1	1	0	1	
+TLFP	1	1	0	1	educational
+TLHP	1	1	0	1	educational
+TLJE	1	1	0	2	
+TLJP	1	1	0	2	
+TLKE	4	1	1	2	action,adventure,shooter
+TLKP	4	1	1	2	action,adventure,shooter
+TLLE	1	1	0	1	
+TLMD	1	1	0	1	action,adventure
+TLME	1	1	0	1	action,adventure
+TLMF	1	1	0	1	action,adventure
+TLMP	1	1	0	1	action,adventure
+TLND	1	1	0	2	
+TLPE	1	1	0	1	
+TLQD	1	1	0	2	
+TLRE	1	1	0	1	action,adventure
+TLRP	1	1	0	1	action,adventure
+TLRW	1	1	0	-	action,adventure
+TLRX	1	1	0	1	action,adventure
+TLRY	1	1	0	1	action,adventure
+TLRZ	1	1	0	-	action,adventure
+TLSE	1	1	0	1	
+TLSP	1	1	0	1	
+TLTJ	1	1	0	3	
+TLUE	1	1	0	1	action
+TLUP	1	1	0	1	action
+TLVE	1	1	0	2	action,platformer
+TLVP	1	1	0	2	action,platformer
+TLWP	1	1	0	2	
+TLXJ	1	1	0	2	
+TM3E	1	1	1	1	action,adventure,platformer
+TM3P	1	1	1	1	action,adventure,platformer
+TM4J	1	1	0	2	
+TM5X	1	1	0	3	simulation
+TM6E	1	1	0	1	action,adventure
+TM6P	1	1	0	1	action,adventure
+TM7P	1	1	0	2	
+TMAP	1	1	0	1	
+TMCP	4	1	0	3	simulation
+TMDP	1	1	0	2	simulation
+TMED	1	1	0	2	
+TMGP	1	1	0	2	simulation
+TMHE	1	1	0	1	action,racing,sports
+TMHP	1	1	0	1	action,racing,sports
+TMJI	1	1	0	1	
+TMJX	1	1	0	1	
+TMJY	1	1	0	1	
+TMKJ	1	1	0	2	
+TMLE	1	1	0	2	
+TMNE	1	1	0	2	adventure
+TMNP	1	1	0	2	adventure
+TMPJ	1	1	0	3	
+TMQP	1	1	0	2	
+TMSE	1	1	0	1	
+TMSP	1	1	0	1	
+TMTE	1	1	0	2	simulation
+TMTP	1	1	0	3	simulation
+TMUP	2	1	0	3	simulation
+TMVP	1	1	0	2	
+TMWP	1	1	0	1	
+TMXJ	1	1	0	3	
+TMYP	1	1	0	1	
+TMZP	1	1	0	2	strategy
+TN3J	1	1	0	5	
+TN7J	1	1	0	5	
+TNRJ	1	1	0	3	
+TP2J	1	1	0	2	
+TP4J	8	8	1	2	puzzle
+TPAE	1	1	0	1	
+TPAP	1	1	0	1	
+TPBP	1	1	0	2	
+TPCJ	1	1	0	2	
+TPDD	1	1	0	1	simulation
+TPDE	1	1	0	1	simulation
+TPDF	1	1	0	1	simulation
+TPDP	1	1	0	1	simulation
+TPDX	1	1	0	1	simulation
+TPDY	1	1	0	1	simulation
+TPFE	1	1	0	1	action,adventure
+TPFP	1	1	0	1	action,adventure
+TPGJ	1	1	0	3	
+TPHJ	1	1	0	5	
+TPLP	4	1	0	1	adventure,educational
+TPPJ	1	1	0	7	
+TPQJ	1	1	0	2	
+TPRP	1	1	0	1	
+TPSJ	1	1	0	5	
+TPTE	1	1	0	1	
+TPTP	1	1	0	1	
+TPTX	1	1	0	1	
+TPTY	1	1	0	1	
+TPTZ	1	1	0	1	
+TPUE	1	1	0	1	
+TPUP	1	1	0	1	
+TPWP	1	1	0	2	
+TPXP	1	1	0	2	
+TPZD	1	1	0	2	
+TQ3P	1	1	0	1	
+TQ5J	1	1	0	1	action
+TQ5K	1	1	0	1	action
+TQ8J	1	1	0	3	educational
+TQAJ	1	1	0	4	
+TQBJ	1	1	0	3	
+TQCJ	1	1	0	4	
+TQDJ	1	1	0	3	
+TQEJ	1	1	0	-	
+TQFJ	1	1	0	3	
+TQGJ	1	1	0	4	
+TQHJ	1	1	0	4	
+TQJJ	1	1	0	3	
+TQKJ	1	1	0	3	
+TQLJ	1	1	0	3	
+TQMJ	1	1	0	4	
+TQNJ	1	1	0	0	
+TQSP	1	1	0	1	action
+TQTP	1	1	0	2	
+TQUP	1	1	0	1	
+TQUY	1	1	0	1	
+TR2E	1	1	0	2	party
+TR2P	1	1	0	2	party
+TR3D	1	1	0	2	
+TR4D	1	1	0	1	
+TRAP	1	1	0	1	
+TRBF	1	1	0	1	
+TRCP	1	1	0	1	action,adventure,party,platformer
+TREJ	1	1	0	-	
+TRGJ	1	1	0	2	
+TRHP	1	1	0	1	
+TRHX	1	1	0	1	
+TRKP	1	1	0	-	adventure
+TRKS	1	1	0	-	adventure
+TRRE	1	1	0	1	
+TRRP	1	1	0	1	
+TRWE	1	1	0	2	action,platformer
+TRWP	1	1	0	2	action,platformer
+TRYE	1	1	0	1	action,adventure
+TRYP	1	1	0	1	action,adventure
+TRZE	1	1	0	2	
+UAMA	1	1	0	8	
+UBRJ	1	1	1	5	educational
+UBRP	1	1	1	5	educational
+UEIJ	1	1	0	2	
+UNSJ	1	1	0	6	
+UORE	2	1	1	9	action,party
+UORJ	2	1	1	9	action,party
+UORP	2	1	1	9	action,party
+USKV	1	1	0	10	
+UXBP	8	8	1	8	music
+UZCJ	1	7	1	-	party,simulation
+UZPD	1	1	0	3	educational
+UZPF	1	1	0	3	educational
+UZPI	1	1	0	-	educational
+UZPJ	1	1	0	3	educational
+UZPP	1	1	0	3	educational
+UZPS	1	1	0	-	educational
+V29J	1	1	0	5	
+V2GE	2	1	1	6	puzzle
+V2GJ	2	1	1	6	puzzle
+V2GV	2	1	1	6	puzzle
+V3JP	2	1	0	1	music
+V3RJ	1	1	0	3	
+V9AE	1	1	0	0	puzzle
+V9AV	1	1	0	0	puzzle
+VAAE	1	1	0	7	educational,simulation
+VAAJ	1	1	0	8	educational,simulation
+VAAK	1	1	0	8	educational,simulation
+VAAV	1	1	0	8	educational,simulation
+VACE	1	1	0	2	action,adventure
+VACV	1	1	0	2	action,adventure
+VADP	1	1	0	1	educational
+VAEP	1	1	0	1	
+VAFP	1	1	0	1	
+VALE	1	1	1	2	action,adventure
+VALV	1	1	1	2	action,adventure
+VAMP	1	1	0	1	
+VANJ	1	1	0	7	
+VAOE	1	1	0	1	
+VAOP	1	1	0	1	
+VAOV	1	1	0	1	
+VAOX	1	1	0	1	
+VASP	1	1	0	1	
+VATE	1	1	1	1	simulation
+VATV	1	1	1	1	simulation
+VAVE	1	1	0	1	
+VAVJ	1	1	0	1	
+VAVV	1	1	0	1	
+VBAE	1	1	0	1	
+VBAV	1	1	0	1	
+VBLE	1	1	0	2	
+VBLV	1	1	0	2	
+VBRE	1	1	0	1	
+VBSE	1	1	0	1	
+VBSV	1	1	0	1	
+VBTE	2	1	0	2	puzzle
+VBTP	2	1	0	2	puzzle
+VBTU	2	1	0	2	puzzle
+VBTX	2	1	0	2	puzzle
+VBVE	1	1	0	1	racing
+VBVS	1	1	0	1	racing
+VBVV	1	1	0	1	racing
+VC2E	1	1	0	1	party
+VC2V	1	1	0	1	party
+VC6E	1	1	0	2	adventure
+VC6V	1	1	0	2	adventure
+VCAE	4	4	1	1	racing
+VCAJ	4	4	1	1	racing
+VCAV	4	4	1	1	racing
+VCAW	4	4	1	1	racing
+VCAX	4	4	1	1	racing
+VCAY	4	4	1	1	racing
+VCAZ	4	4	1	1	racing
+VCDE	4	1	1	2	action,adventure,role-playing
+VCDJ	4	1	1	2	action,adventure,role-playing
+VCDV	4	1	1	2	action,adventure,role-playing
+VCGE	1	1	0	2	
+VCGJ	1	1	0	2	
+VCKD	1	1	0	2	
+VCKE	1	1	0	2	
+VCKF	1	1	0	2	
+VCKI	1	1	0	2	
+VCKS	1	1	0	2	
+VCKV	1	1	0	2	
+VCME	1	1	0	2	music
+VCMP	1	1	0	2	music
+VCMV	1	1	0	2	music
+VCPJ	1	1	0	3	
+VCTJ	1	1	0	3	
+VCTK	1	1	0	-	
+VCWE	1	1	0	2	
+VCWF	1	1	0	2	
+VCWV	1	1	0	2	
+VD2E	1	1	0	1	action,adventure,platformer,puzzle
+VD2V	1	1	0	1	action,adventure,platformer,puzzle
+VD4P	4	1	0	1	music
+VDEE	4	4	1	6	action,role-playing
+VDEJ	4	4	1	6	action,role-playing
+VDXE	1	1	0	1	action
+VEBJ	1	1	0	7	
+VELE	4	1	1	3	sports
+VELV	4	1	1	3	sports
+VEMP	1	1	0	1	
+VESE	1	1	0	1	adventure,puzzle
+VESP	1	1	0	1	adventure,puzzle
+VESV	1	1	0	1	adventure,puzzle
+VESX	1	1	0	1	adventure,puzzle
+VETP	2	1	0	7	simulation
+VFBE	1	1	0	1	
+VFNE	1	1	0	2	
+VFOD	1	1	0	2	
+VFSE	2	1	0	3	
+VFSP	2	1	0	-	
+VFSV	2	1	0	3	
+VFUJ	1	1	0	5	
+VFZE	1	1	0	1	simulation
+VFZV	1	1	0	1	simulation
+VG3D	1	1	0	2	simulation
+VGED	1	1	0	2	
+VGRE	1	1	0	1	music
+VGRV	1	1	0	1	music
+VGYE	1	1	0	2	
+VH9E	1	1	0	2	simulation,sports
+VH9V	1	1	0	2	simulation,sports
+VHDD	1	1	0	2	
+VHRJ	1	1	0	2	
+VHWE	4	1	0	2	racing
+VHWV	4	1	0	2	racing
+VHWX	4	1	0	-	racing
+VI2J	1	1	0	5	
+VICE	1	1	0	2	party
+VICP	1	1	0	2	party
+VICU	1	1	0	2	party
+VIDE	1	1	0	2	simulation,strategy
+VIDV	1	1	0	2	simulation,strategy
+VIFE	1	1	0	2	simulation,strategy
+VIFV	1	1	0	2	simulation,strategy
+VIJE	1	1	0	3	adventure
+VIJV	1	1	0	3	adventure
+VIMJ	1	1	0	3	
+VJ2P	1	1	0	1	
+VJ3E	1	1	0	1	
+VJ3P	1	1	0	1	
+VJ4E	1	1	0	1	
+VJ4P	1	1	0	1	
+VJ6E	1	1	0	1	
+VJ6P	1	1	0	1	
+VJCE	1	1	0	1	
+VJSE	1	1	0	3	
+VJTE	1	1	0	1	
+VJTP	1	1	0	1	
+VJVP	1	1	0	1	
+VJVV	1	1	0	1	
+VJWE	1	1	0	3	
+VJWV	1	1	0	3	
+VK5J	1	1	0	3	
+VKGE	1	1	0	5	
+VKGJ	1	1	0	5	
+VKHE	1	1	0	2	
+VKHP	1	1	0	2	
+VKNJ	1	1	0	3	
+VKPJ	1	1	0	5	
+VKUE	1	1	0	1	action,adventure
+VKUV	1	1	0	1	action,adventure
+VKUY	1	1	0	1	action,adventure
+VL3J	1	1	0	5	
+VLAE	1	1	0	2	action,adventure
+VLAV	1	1	0	2	action,adventure
+VLCE	1	1	0	2	
+VLCJ	1	1	0	2	
+VLIP	1	1	0	1	adventure
+VLIV	1	1	0	1	adventure
+VM2E	1	1	0	2	adventure,simulation
+VM2V	1	1	0	2	adventure,simulation
+VM2X	1	1	0	2	adventure,simulation
+VM4E	1	1	0	2	
+VM4P	1	1	0	2	
+VMAD	1	1	0	1	simulation
+VMCE	1	1	0	1	puzzle
+VMCV	1	1	0	1	puzzle
+VMEE	1	1	0	1	simulation
+VMEP	1	1	0	1	simulation
+VMGE	1	1	0	2	
+VMKV	1	1	0	3	
+VMMJ	1	1	0	3	
+VMOE	1	1	0	3	
+VMTJ	1	1	0	2	
+VMYE	1	1	0	1	puzzle
+VMYV	1	1	0	1	puzzle
+VMZE	1	1	0	1	simulation
+VMZP	1	1	0	1	simulation
+VMZV	1	1	0	1	simulation
+VMZX	1	1	0	1	simulation
+VMZY	1	1	0	-	simulation
+VOSJ	1	1	0	7	
+VP4J	1	1	0	6	
+VP9E	1	1	0	1	action
+VP9V	1	1	0	1	action
+VP9X	1	1	0	1	action
+VP9Y	1	1	0	1	action
+VPEE	1	1	0	1	action,adventure
+VPEV	1	1	0	1	action,adventure
+VPEX	1	1	0	1	action,adventure
+VPEY	1	1	0	1	action,adventure
+VPFE	1	1	0	2	
+VPFV	1	1	0	1	
+VPGJ	1	1	0	2	
+VPIE	1	1	0	2	
+VPIP	1	1	0	2	
+VPLJ	1	1	0	6	
+VPOD	1	1	0	2	music,simulation
+VPPE	1	1	0	1	action,adventure
+VPPV	1	1	0	1	action,adventure
+VPTJ	1	1	0	6	
+VPVE	1	1	0	2	simulation
+VPVV	1	1	0	2	simulation
+VPYJ	2	1	1	5	action,strategy
+VPYP	2	1	1	5	action,strategy
+VPYT	2	1	1	5	action,strategy
+VRGE	2	1	0	2	adventure,puzzle
+VRGV	2	1	0	2	adventure,puzzle
+VRIE	1	1	0	1	
+VRIV	1	1	0	1	
+VRPE	1	1	0	1	simulation
+VRPV	1	1	0	1	simulation
+VS3E	1	1	0	5	simulation
+VS3V	1	1	0	5	simulation
+VS5E	1	1	0	2	
+VSGE	1	1	0	1	
+VSKE	1	1	0	1	action,adventure
+VSKI	1	1	0	1	action,adventure
+VSKV	1	1	0	1	action,adventure
+VSKX	1	1	0	1	action,adventure
+VSKY	1	1	0	1	action,adventure
+VSNE	1	1	0	2	
+VSNV	1	1	0	2	
+VSOE	1	1	0	3	action,platformer
+VSOV	1	1	0	3	action,platformer
+VSPE	1	1	0	2	educational,party,puzzle
+VT3E	2	1	0	2	action,adventure,platformer
+VT3J	2	1	0	1	action,adventure,platformer
+VT3V	2	1	0	1	action,adventure,platformer
+VT3X	2	1	0	1	action,adventure,platformer
+VT3Z	2	1	0	1	action,adventure,platformer
+VT4E	1	2	1	3	puzzle
+VT4V	1	2	1	3	puzzle
+VTEE	4	1	0	2	action,adventure
+VTEV	4	1	0	2	action,adventure
+VTEX	4	1	0	2	action,adventure
+VTIE	1	1	0	1	
+VTIP	1	1	0	1	
+VTPV	1	1	0	2	
+VTTP	1	1	0	1	
+VVNP	1	1	0	2	
+VWVE	1	1	0	1	
+VWVP	1	1	0	1	
+VWVV	1	1	0	1	
+VXHJ	1	1	0	2	
+VYFP	1	1	0	1	
+VYFX	1	1	0	1	
+VYGP	1	1	0	1	puzzle
+VYGX	1	1	0	1	puzzle
+VYGZ	1	1	0	1	puzzle
+VYLP	1	1	0	1	
+VZUE	1	1	0	2	action,party,platformer,simulation
+VZUV	1	1	0	2	action,party,platformer,simulation
+Y23E	1	1	0	8	
+Y28E	1	1	0	8	action,adventure,platformer
+Y28P	1	1	0	8	action,adventure,platformer
+Y2FP	1	1	0	8	sports
+Y2JE	1	1	0	8	
+Y2JP	1	1	0	8	
+Y2LE	1	1	0	5	
+Y2ME	1	1	0	8	
+Y2WE	1	1	0	8	
+Y2WP	1	1	0	8	
+Y2YP	1	1	0	8	educational,puzzle
+Y36E	1	1	0	8	puzzle,strategy
+Y37E	1	1	0	1	action,adventure
+Y3EJ	1	1	0	-	
+Y44E	1	1	0	0	
+Y49E	1	1	0	8	
+Y49P	1	1	0	8	
+Y4AP	1	1	0	8	
+Y4CE	1	1	0	8	action,adventure
+Y4CP	1	1	0	8	action,adventure
+Y4GE	1	1	0	8	educational,puzzle
+Y4GP	1	1	0	8	educational,puzzle
+Y4IE	1	1	0	8	
+Y4RE	1	1	0	8	action,role-playing
+Y4RP	1	1	0	8	action,role-playing
+Y4SE	4	1	1	8	action,role-playing
+Y4UE	1	1	0	8	action,adventure,role-playing
+Y4UP	1	1	0	8	action,adventure,role-playing
+Y4YE	1	1	0	8	party
+Y52E	1	1	0	8	
+Y54E	1	1	0	0	
+Y54J	1	1	0	0	
+Y54P	1	1	0	8	
+Y56E	1	1	0	8	
+Y56X	1	1	0	8	
+Y58E	8	1	1	0	
+Y5EE	1	1	0	0	
+Y5GP	1	1	0	2	
+Y5HE	1	1	0	0	
+Y5JE	1	1	0	0	
+Y5OE	1	1	0	0	
+Y5RE	1	1	0	8	music
+Y5RP	1	1	0	8	music
+Y5RX	1	1	0	8	music
+Y5SE	1	1	0	8	
+Y5TE	1	1	0	8	
+Y5UE	1	1	0	0	adventure,simulation
+Y5VE	1	1	0	8	
+Y5XP	1	1	0	8	
+Y5YE	1	1	0	8	
+Y6DE	1	1	0	8	
+Y6FE	1	1	0	0	
+Y6OE	1	1	0	0	
+Y6PE	1	1	0	0	
+Y6PP	1	1	0	8	
+Y6RE	1	1	0	8	
+Y6SE	1	1	0	-	
+Y6SP	1	1	0	8	
+Y6UE	1	1	0	0	
+Y6UP	1	1	0	8	
+Y6XE	1	1	0	0	
+Y6XP	1	1	0	8	
+Y6ZD	1	1	0	0	adventure,puzzle
+Y6ZE	1	1	0	0	adventure,puzzle
+Y6ZF	1	1	0	8	adventure,puzzle
+Y6ZI	1	1	0	8	adventure,puzzle
+Y6ZP	1	1	0	0	adventure,puzzle
+Y73E	1	1	0	8	simulation
+Y7DE	1	1	0	8	
+Y7GE	1	1	0	0	simulation
+Y7GP	1	1	0	8	simulation
+Y7QJ	1	1	0	-	
+Y7SE	1	1	0	8	action,adventure
+Y7SP	1	1	0	8	action,adventure
+Y7WE	1	1	0	1	
+Y7WP	1	1	0	1	
+Y7YE	1	1	0	8	
+Y82E	1	1	0	0	
+Y83E	1	1	0	0	
+Y85P	1	1	0	0	
+Y85Z	1	1	0	8	
+Y86P	1	1	0	0	
+Y8AP	1	1	0	0	
+Y8CE	1	1	0	8	
+Y8CP	1	1	0	8	
+Y8FE	1	1	0	8	action,adventure,role-playing,strategy
+Y8GE	1	1	0	0	adventure,role-playing
+Y8IE	1	1	0	0	
+Y8KP	1	1	0	8	
+Y8LE	1	1	0	0	adventure,role-playing
+Y8LP	1	1	0	0	adventure,role-playing
+Y8PE	1	1	0	8	
+Y8QP	1	1	0	0	
+Y8SE	1	1	0	0	
+Y9BF	1	1	0	-	adventure,puzzle
+Y9BP	1	1	0	0	adventure,puzzle
+Y9HE	1	1	0	8	
+Y9JZ	1	1	0	8	
+Y9OE	1	1	0	0	
+Y9OP	1	1	0	0	
+Y9OZ	1	1	0	0	
+YA2J	1	1	0	1	
+YA3E	1	1	0	1	adventure
+YA3P	1	1	0	1	adventure
+YA7E	1	1	0	2	
+YA7P	1	1	0	2	
+YA8E	4	2	1	2	party,sports
+YA8P	4	2	1	2	party,sports
+YA9P	1	1	0	1	action
+YAAE	4	4	1	2	action
+YAAJ	4	4	1	2	action
+YAAP	4	4	1	2	action
+YABE	1	1	0	1	
+YACJ	1	1	0	3	
+YADP	1	1	0	1	party
+YAEJ	1	1	0	2	
+YAFE	2	1	1	2	sports
+YAFP	2	1	1	2	sports
+YAGE	1	1	0	1	
+YAGP	1	1	0	1	
+YAHE	1	1	0	2	action,adventure
+YAHP	1	1	0	2	action,adventure
+YAIE	4	1	0	1	music
+YAIP	4	1	0	1	music
+YAJE	1	1	0	2	
+YAKD	1	1	0	2	
+YAKF	1	1	0	2	
+YAKP	1	1	0	2	
+YALJ	1	1	0	3	
+YAME	1	1	0	1	
+YAMP	1	1	0	1	
+YANJ	1	1	0	2	
+YAPP	1	1	0	1	
+YAQJ	1	1	0	3	
+YARE	1	1	0	1	
+YASJ	1	1	0	5	
+YATE	1	1	0	2	
+YATF	1	1	0	2	
+YATP	1	1	0	2	
+YAUE	1	1	0	3	
+YAUP	1	1	0	3	
+YAUX	1	1	0	3	
+YAVD	1	1	0	2	action,adventure
+YAVE	1	1	0	2	action,adventure
+YAVP	1	1	0	2	action,adventure
+YAVX	1	1	0	2	action,adventure
+YAWE	2	1	0	2	action,role-playing
+YAWJ	2	1	0	2	action,role-playing
+YAWP	2	1	0	2	action,role-playing
+YAXP	1	2	0	2	educational
+YAYD	2	2	0	1	action,platformer
+YAYE	2	2	0	1	action,platformer
+YAYJ	2	2	0	1	action,platformer
+YAYP	2	2	0	1	action,platformer
+YAYX	2	2	0	1	action,platformer
+YAYY	2	2	0	1	action,platformer
+YAZE	1	1	0	1	educational,simulation
+YAZP	1	1	0	1	educational,simulation
+YB2E	8	8	1	2	action,adventure
+YB2J	8	8	1	2	action,adventure
+YB2P	8	8	1	2	action,adventure
+YB3E	1	1	0	5	simulation,strategy
+YB3J	1	1	0	5	simulation,strategy
+YB3P	1	1	0	5	simulation,strategy
+YB4D	1	1	0	1	adventure
+YB4E	1	1	0	1	adventure
+YB4F	1	1	0	1	adventure
+YB4H	1	1	0	1	adventure
+YB4I	1	1	0	1	adventure
+YB4P	1	1	0	1	adventure
+YB4S	1	1	0	1	adventure
+YB5D	2	1	0	2	simulation
+YB5E	2	1	0	2	simulation
+YB5P	2	1	0	2	simulation
+YB5X	2	1	0	2	simulation
+YB6J	1	1	0	2	
+YB7E	1	1	0	2	
+YB7P	1	1	0	2	
+YB8J	1	1	0	3	
+YB9D	2	1	0	3	adventure
+YB9E	2	1	0	3	adventure
+YB9P	2	1	0	3	adventure
+YB9X	2	1	0	3	adventure
+YB9Y	2	1	0	3	adventure
+YBAJ	8	8	1	2	action
+YBAP	8	8	1	2	action
+YBBP	1	1	0	1	
+YBBY	1	1	0	-	
+YBBZ	1	1	0	1	
+YBCE	1	1	0	2	
+YBCP	1	1	0	2	
+YBDJ	1	1	0	2	
+YBEY	1	1	0	3	
+YBEZ	1	1	0	3	
+YBFJ	1	1	0	3	
+YBGP	1	1	0	1	
+YBHF	2	1	0	2	simulation
+YBHP	2	1	0	2	simulation
+YBIJ	1	1	0	2	adventure,simulation
+YBJP	1	1	0	1	
+YBLE	2	1	0	1	sports
+YBLP	2	1	0	1	sports
+YBMJ	1	1	0	2	
+YBND	1	1	1	7	educational,simulation
+YBNE	1	1	1	7	educational,simulation
+YBNF	1	1	1	7	educational,simulation
+YBNJ	1	1	1	7	educational,simulation
+YBNP	1	1	1	7	educational,simulation
+YBOE	2	2	0	3	music,party
+YBOP	4	4	0	3	music,party
+YBPE	1	1	0	1	
+YBPP	1	1	0	1	
+YBPX	1	1	0	1	
+YBQP	2	1	0	2	action,puzzle
+YBRE	1	1	0	1	simulation
+YBRJ	1	1	0	1	simulation
+YBRP	1	1	0	1	simulation
+YBSJ	1	1	0	3	
+YBTE	1	1	0	3	fighting,role-playing,strategy
+YBTJ	1	1	0	3	fighting,role-playing,strategy
+YBTP	1	1	0	3	fighting,role-playing,strategy
+YBUD	3	1	1	3	action,role-playing
+YBUE	3	1	1	3	action,role-playing
+YBUF	3	1	1	3	action,role-playing
+YBUI	3	1	1	3	action,role-playing
+YBUJ	3	1	1	3	action,role-playing
+YBUP	3	1	1	3	action,role-playing
+YBUS	3	1	1	3	action,role-playing
+YBVE	1	1	0	2	
+YBWE	1	1	0	2	
+YBWP	1	1	0	2	
+YBXE	1	1	0	1	
+YBXP	1	1	0	1	
+YBYE	1	1	0	1	
+YBYP	1	1	0	1	
+YBYX	1	1	0	1	
+YBZE	1	1	0	1	
+YBZP	1	1	0	1	
+YC2E	2	1	0	6	simulation,strategy
+YC2J	2	1	0	6	simulation,strategy
+YC2K	2	1	0	6	simulation,strategy
+YC2P	2	1	0	6	simulation,strategy
+YC3K	4	1	0	6	
+YC4J	1	1	0	3	
+YC5E	1	1	0	8	
+YC5P	1	1	0	8	
+YC6J	1	1	0	3	
+YC7J	1	1	0	2	
+YC8E	1	1	0	2	simulation
+YC8J	1	1	0	2	simulation
+YC8P	1	1	0	2	simulation
+YCBJ	1	1	0	1	
+YCDF	1	1	0	1	
+YCDX	1	1	0	1	
+YCEE	2	2	0	2	strategy
+YCEP	2	2	0	2	strategy
+YCGE	1	1	0	1	
+YCHJ	1	1	0	5	
+YCIE	1	1	0	1	
+YCIP	1	1	0	1	
+YCJP	1	1	0	5	
+YCLF	1	1	0	2	
+YCMD	4	4	0	1	racing
+YCME	4	4	0	1	racing
+YCMI	4	4	0	1	racing
+YCMP	4	4	0	1	racing
+YCMS	4	4	0	1	racing
+YCMX	4	4	0	1	racing
+YCNJ	1	1	0	1	
+YCOD	4	4	0	1	action,shooter,simulation
+YCOE	4	4	0	1	action,shooter,simulation
+YCOF	4	4	0	1	action,shooter,simulation
+YCOI	4	4	0	1	action,shooter,simulation
+YCOJ	4	1	0	1	action,shooter,simulation
+YCOK	4	1	0	1	action,shooter,simulation
+YCOP	4	4	0	1	action,shooter,simulation
+YCOS	4	4	0	1	action,shooter,simulation
+YCPJ	1	1	0	1	
+YCQE	1	4	0	2	simulation
+YCQJ	1	4	0	2	simulation
+YCQP	1	4	0	2	simulation
+YCRF	1	1	0	1	
+YCSE	1	1	0	1	
+YCSP	1	1	0	1	
+YCTE	2	1	0	1	action,platformer
+YCTJ	2	1	0	1	action,platformer
+YCUE	1	1	0	3	puzzle
+YCUP	1	1	0	3	puzzle
+YCVE	1	1	0	3	
+YCVP	1	1	0	3	
+YCWJ	1	1	0	2	
+YCXE	1	1	0	2	
+YCXJ	1	1	0	2	
+YCYE	1	1	0	1	
+YCYP	1	1	0	1	
+YCZP	1	1	0	1	
+YD2E	1	1	0	3	simulation
+YD2P	1	1	0	3	simulation
+YD4P	2	1	0	-	simulation
+YD5J	8	1	0	2	
+YD5K	8	1	0	2	
+YD7J	1	1	0	2	
+YD8J	1	1	0	3	
+YDAJ	1	1	0	3	
+YDCE	1	1	0	3	
+YDCJ	1	1	0	3	
+YDDE	1	1	0	1	puzzle
+YDDJ	1	1	0	1	puzzle
+YDDP	1	1	0	1	puzzle
+YDFF	1	1	0	1	
+YDHE	1	1	0	5	
+YDHP	1	1	0	5	
+YDIE	2	1	1	2	strategy
+YDIJ	2	1	1	2	strategy
+YDIK	2	1	1	2	strategy
+YDJE	1	1	0	1	
+YDKJ	1	1	0	2	
+YDLE	1	1	0	8	
+YDME	1	1	0	2	adventure
+YDMP	1	1	0	2	adventure
+YDNJ	2	1	0	2	action,adventure
+YDOJ	1	1	0	2	
+YDPJ	1	1	0	1	
+YDPP	1	1	0	1	
+YDQE	4	1	1	3	adventure,role-playing
+YDQJ	4	1	1	3	adventure,role-playing
+YDQP	4	1	1	3	adventure,role-playing
+YDRE	1	1	0	1	
+YDRP	1	1	0	1	
+YDRX	1	1	0	1	
+YDRY	1	1	0	1	
+YDSJ	1	1	0	2	adventure
+YDTE	1	1	0	3	action,adventure,shooter
+YDTJ	1	1	0	3	action,adventure,shooter
+YDTP	1	1	0	3	action,adventure,shooter
+YDUJ	1	1	0	3	
+YDVE	1	1	0	2	
+YDWE	2	1	0	5	action,platformer
+YDWJ	2	1	0	5	action,platformer
+YDWK	2	1	0	5	action,platformer
+YDWP	2	1	0	5	action,platformer
+YDXP	1	1	0	1	party
+YDYP	1	1	0	1	
+YDZJ	1	1	0	2	
+YDZK	1	1	0	2	
+YDZP	1	1	0	2	
+YE2J	1	1	0	2	
+YE3J	1	1	0	2	
+YE4F	1	1	0	1	educational
+YE4H	1	1	0	1	educational
+YE6J	1	1	0	3	
+YE7F	4	4	0	1	puzzle
+YE9J	2	1	0	3	
+YE9K	2	1	0	3	
+YEAE	1	1	0	3	
+YEAJ	1	1	0	3	
+YEBJ	1	1	0	2	
+YECE	2	1	0	1	action,platformer
+YECJ	2	1	0	1	action,platformer
+YECP	2	1	0	1	action,platformer
+YEDE	1	1	0	1	strategy
+YEDP	1	1	0	1	strategy
+YEED	4	1	1	3	role-playing,sports
+YEEF	4	1	1	3	role-playing,sports
+YEEI	4	1	1	3	role-playing,sports
+YEEJ	2	1	1	3	role-playing,sports
+YEEP	4	1	1	3	role-playing,sports
+YEES	4	1	1	3	role-playing,sports
+YEGJ	1	1	0	3	
+YEHP	1	1	0	1	educational
+YEIJ	1	1	0	2	
+YEJP	1	1	0	2	puzzle
+YEKE	1	1	0	5	
+YEKJ	1	1	0	5	
+YELJ	1	1	0	1	
+YEMJ	1	1	0	3	
+YEMP	1	1	0	3	
+YENP	1	1	0	1	
+YENX	1	1	0	1	
+YEOJ	2	1	0	3	
+YEOK	2	1	0	3	
+YEPE	2	2	0	-	educational
+YEQE	1	1	0	1	educational
+YEQP	1	1	0	1	educational
+YEQX	1	1	0	1	educational
+YEQY	1	1	0	1	educational
+YERE	4	1	1	3	adventure,role-playing
+YERJ	4	1	1	3	adventure,role-playing
+YERK	4	1	1	3	adventure,role-playing
+YERP	4	1	1	3	adventure,role-playing
+YESJ	1	1	0	3	
+YETE	1	1	0	1	
+YETP	1	1	0	1	
+YEUF	1	1	0	1	
+YEVF	2	2	0	1	educational
+YEWJ	1	1	0	8	
+YEXE	1	1	0	2	
+YEXJ	1	1	0	2	
+YEXK	1	1	0	2	
+YEXP	1	1	0	2	
+YEYH	1	1	0	1	
+YEZJ	1	1	0	2	
+YF2J	1	1	0	3	
+YF3E	1	1	0	2	
+YF3P	1	1	0	2	
+YF4E	2	1	0	3	role-playing
+YF4J	2	1	0	3	role-playing
+YF4P	2	1	0	3	role-playing
+YF5D	1	1	0	1	
+YF6J	1	1	0	3	
+YF7E	1	1	0	2	simulation
+YF7P	1	1	0	2	simulation
+YF8E	2	1	1	3	sports
+YF8K	2	1	1	3	sports
+YF8P	4	2	1	3	sports
+YF9E	1	1	0	1	
+YF9P	1	1	0	1	
+YFAJ	2	2	1	3	sports
+YFBF	1	1	0	1	
+YFCE	4	1	0	2	puzzle
+YFCP	4	1	0	2	puzzle
+YFEE	2	1	1	5	role-playing,strategy
+YFEJ	2	1	1	5	role-playing,strategy
+YFEP	2	1	1	5	role-playing,strategy
+YFGP	1	1	0	1	
+YFHE	2	1	0	2	simulation
+YFHP	2	1	0	2	simulation
+YFIE	1	1	0	1	
+YFIP	1	1	0	1	
+YFJJ	1	1	0	3	
+YFKJ	1	1	0	2	
+YFLJ	1	1	0	3	
+YFME	1	1	0	3	
+YFMJ	1	1	0	3	
+YFPE	1	1	0	1	
+YFQJ	1	1	0	2	
+YFRE	4	4	0	1	racing
+YFRP	4	4	0	1	racing
+YFSJ	1	1	0	2	
+YFTE	2	1	1	5	role-playing
+YFTJ	2	1	1	5	role-playing
+YFTK	2	1	1	5	role-playing
+YFTP	2	1	1	5	role-playing
+YFUJ	1	1	0	2	
+YFWE	1	1	0	1	
+YFXE	1	1	0	1	
+YFYE	2	1	1	5	role-playing
+YFYJ	2	1	1	5	role-playing
+YFYK	2	1	1	5	role-playing
+YFYP	2	1	1	5	role-playing
+YG2E	8	1	0	1	action,strategy
+YG2J	8	1	0	1	action,strategy
+YG2P	8	1	0	1	action,strategy
+YG3E	1	1	0	3	adventure,simulation
+YG3J	1	1	0	3	adventure,simulation
+YG3P	1	1	0	3	adventure,simulation
+YG3X	1	1	0	3	adventure,simulation
+YG3Y	1	1	0	3	adventure,simulation
+YG4E	2	1	1	3	role-playing
+YG4J	2	1	1	3	role-playing
+YG4K	2	1	1	3	role-playing
+YG4P	2	1	1	3	role-playing
+YG5K	3	1	0	3	
+YG6E	4	4	0	2	
+YG6P	4	4	0	2	
+YG7J	1	1	0	2	
+YG8E	4	1	1	5	strategy
+YG8J	4	1	1	5	strategy
+YG8K	4	1	1	5	strategy
+YG8P	4	1	1	5	strategy
+YGAF	1	1	0	1	
+YGAP	1	1	0	1	
+YGBJ	1	1	0	2	
+YGCE	1	1	0	2	
+YGCP	1	1	0	2	
+YGDE	4	2	1	3	simulation
+YGDP	4	2	1	2	simulation
+YGEJ	1	1	0	2	
+YGFE	1	1	0	1	
+YGFP	1	1	0	1	
+YGHE	2	1	0	1	music
+YGHJ	2	1	0	1	music
+YGHK	2	1	0	1	music
+YGHP	2	1	0	1	music
+YGHX	2	1	0	1	music
+YGIH	1	1	0	2	
+YGIP	1	1	0	2	
+YGJE	1	1	0	1	action
+YGJP	1	1	0	1	action
+YGLE	2	2	1	2	action
+YGLP	2	2	1	2	action
+YGMJ	1	1	0	2	
+YGNE	1	1	0	2	
+YGNP	1	1	0	2	
+YGOP	1	1	0	1	
+YGPJ	1	1	0	3	
+YGQE	1	1	0	2	action,adventure
+YGQP	1	1	0	2	action,adventure
+YGRJ	1	1	0	2	
+YGSE	1	1	0	3	
+YGSP	1	1	0	3	
+YGTE	1	1	0	1	
+YGTP	1	1	0	1	
+YGUJ	1	1	0	2	
+YGVJ	1	1	0	2	
+YGWE	1	1	0	1	
+YGWP	1	1	0	1	
+YGXE	2	1	1	2	action,adventure
+YGXJ	2	1	1	2	action,adventure
+YGXP	2	1	1	2	action,adventure
+YGYJ	1	1	0	2	
+YGZP	1	1	0	1	
+YH2E	4	1	0	3	action,music
+YH2P	4	1	0	3	action,music
+YH2X	4	1	0	3	action,music
+YH3J	1	1	0	2	
+YH4J	1	1	0	1	
+YH5J	1	1	0	2	
+YH6J	1	1	0	1	
+YH7J	1	1	0	1	
+YH9J	1	1	0	2	
+YHAJ	1	1	0	3	
+YHBJ	1	1	0	3	
+YHCP	1	1	0	1	
+YHDE	1	1	0	1	
+YHDP	1	1	0	1	
+YHEJ	1	1	0	3	
+YHFE	1	1	0	2	
+YHFP	1	1	0	2	
+YHGJ	1	1	0	3	
+YHHJ	1	1	0	2	
+YHIJ	1	1	0	1	
+YHJJ	1	1	0	3	
+YHKJ	1	1	0	2	
+YHLE	1	1	0	3	
+YHLJ	1	1	0	3	
+YHLP	1	1	0	3	
+YHMJ	1	1	0	2	
+YHNE	1	1	0	3	action,adventure
+YHNJ	1	1	0	3	action,adventure
+YHNP	1	1	0	3	action,adventure
+YHOJ	1	1	0	2	
+YHPJ	1	1	0	2	
+YHQJ	1	1	0	3	
+YHRE	1	1	0	2	
+YHSE	1	1	0	3	simulation,sports
+YHSP	1	1	0	3	simulation,sports
+YHTJ	1	1	0	1	
+YHUE	1	1	0	1	
+YHUP	1	1	0	8	
+YHVD	1	1	0	1	
+YHVF	1	1	0	1	
+YHWE	1	1	0	1	racing
+YHWP	1	1	0	1	racing
+YHWX	1	1	0	1	racing
+YHXE	1	1	0	1	simulation
+YHXP	1	1	0	1	simulation
+YHYP	1	1	0	1	
+YHZE	1	1	0	2	simulation,sports
+YHZP	1	1	0	2	simulation,sports
+YI2P	1	1	0	1	puzzle
+YI3E	1	1	0	2	
+YI3P	1	1	0	2	
+YI5E	1	1	0	2	
+YI6I	1	1	0	2	
+YI7D	1	1	0	2	
+YI8E	1	1	0	1	
+YIAE	1	1	0	1	
+YIBE	1	1	0	1	simulation
+YIBP	1	1	0	1	simulation
+YICE	1	1	0	2	
+YIDE	1	1	0	5	
+YIEF	2	2	0	2	educational
+YIES	2	2	0	2	educational
+YIFE	1	1	0	2	educational
+YIFP	1	1	0	2	educational
+YIFS	1	1	0	2	educational
+YIGP	1	1	0	1	sports
+YIHE	2	1	0	2	action,adventure
+YIHP	2	1	0	2	action,adventure
+YIIE	1	1	0	1	
+YIIJ	1	1	0	1	
+YIIP	1	1	0	1	
+YIJF	1	1	0	2	
+YIJP	1	1	0	2	
+YIKE	1	1	0	5	
+YIKJ	1	1	0	5	
+YILJ	1	1	0	2	
+YIME	1	1	0	1	action,adventure
+YIMP	1	1	0	1	action,adventure
+YINJ	1	1	0	1	
+YIOP	5	1	0	1	
+YIPJ	1	1	0	1	
+YIQJ	1	1	0	2	
+YIRE	1	1	0	1	
+YISE	2	2	0	2	educational
+YISF	2	2	0	2	educational
+YISP	2	2	0	2	educational
+YITE	1	1	0	1	
+YIUD	1	1	0	1	
+YIVE	2	1	0	3	role-playing
+YIVJ	2	1	0	3	role-playing
+YIVP	2	1	0	3	role-playing
+YIWF	1	1	0	1	
+YIXJ	1	1	0	3	
+YIYE	1	1	0	1	
+YIYP	1	1	0	1	
+YIZE	1	1	0	2	
+YIZJ	1	1	0	2	
+YJ2E	1	1	0	2	
+YJ2P	1	1	0	2	
+YJ3J	1	1	0	2	
+YJ4J	4	1	0	2	
+YJ5P	1	1	0	2	educational
+YJ7J	1	1	0	2	
+YJ8D	1	1	0	2	
+YJ9E	8	1	0	5	
+YJ9J	8	1	0	5	
+YJ9P	8	1	0	5	
+YJAE	1	1	0	2	
+YJAJ	1	1	0	2	
+YJBE	1	1	0	1	action,adventure
+YJBJ	1	1	0	1	action,adventure
+YJBP	1	1	0	1	action,adventure
+YJCE	1	1	0	2	action,platformer
+YJCP	1	1	0	2	action,platformer
+YJDE	1	1	0	2	
+YJDP	1	1	0	2	
+YJEE	2	1	0	1	party,puzzle
+YJEP	2	1	0	1	party,puzzle
+YJFP	1	1	0	2	educational
+YJGE	1	1	0	2	
+YJGJ	1	1	0	2	
+YJHJ	4	1	0	2	
+YJJJ	1	1	0	2	
+YJKE	4	1	0	2	action,party
+YJKP	4	1	0	2	action,party
+YJLE	1	1	0	2	
+YJLP	1	1	0	2	
+YJLX	1	1	0	2	
+YJLY	1	1	0	2	
+YJME	1	1	0	2	
+YJNJ	1	1	0	2	
+YJPF	8	1	0	1	
+YJPH	8	1	0	1	
+YJPS	8	1	0	1	
+YJPU	8	1	0	1	
+YJQD	8	8	0	1	puzzle
+YJQE	8	8	0	1	puzzle
+YJQP	8	8	0	1	puzzle
+YJQX	8	8	0	1	puzzle
+YJRJ	1	1	0	2	
+YJSJ	1	1	0	2	
+YJTJ	1	1	0	2	
+YJUE	1	1	0	2	action,fighting
+YJUJ	1	1	0	2	action,fighting
+YJVD	1	1	0	2	
+YJVE	1	1	0	2	
+YJWP	1	1	0	1	
+YJXP	2	1	0	1	puzzle
+YJYD	1	1	0	1	
+YJYF	1	1	0	1	
+YJYP	1	1	0	1	
+YJZE	1	1	0	5	educational
+YJZJ	1	1	0	5	educational
+YJZP	1	1	0	5	educational
+YJZX	1	1	0	5	educational
+YJZY	1	1	0	5	educational
+YK2J	1	1	0	3	
+YK3J	1	1	0	3	
+YK3P	1	1	0	3	
+YK4J	1	1	0	2	
+YK6E	1	1	0	8	
+YK6J	1	1	0	3	
+YK6P	1	1	0	8	
+YK7J	1	1	0	2	
+YK8J	1	1	0	3	
+YK9J	1	1	0	2	
+YKAJ	1	1	0	3	educational,simulation
+YKBE	4	1	0	3	
+YKBJ	4	1	0	3	
+YKBK	4	1	0	3	
+YKCJ	1	1	0	2	
+YKDJ	1	1	0	5	
+YKEJ	1	1	0	2	
+YKFD	1	1	0	1	action,platformer
+YKFE	1	1	0	1	action,platformer
+YKFF	1	1	0	1	action,platformer
+YKFH	1	1	0	1	action,platformer
+YKFI	1	1	0	1	action,platformer
+YKFJ	1	1	0	1	action,platformer
+YKFK	1	1	0	1	action,platformer
+YKFL	1	1	0	1	action,platformer
+YKFM	1	1	0	-	action,platformer
+YKFP	1	1	0	1	action,platformer
+YKFS	1	1	0	1	action,platformer
+YKGE	4	1	0	3	action,role-playing
+YKGJ	4	1	0	3	action,role-playing
+YKGP	4	1	0	3	action,role-playing
+YKHE	1	1	0	5	
+YKHJ	1	1	0	5	
+YKIJ	1	1	0	3	
+YKJJ	1	1	0	2	
+YKKJ	1	1	0	2	
+YKMJ	1	1	0	5	
+YKNJ	1	1	0	2	
+YKOJ	1	1	0	6	
+YKPX	1	1	0	1	
+YKQJ	1	1	0	3	
+YKRJ	1	1	0	5	
+YKTJ	1	1	0	2	
+YKUJ	1	1	0	3	educational,simulation
+YKVJ	1	1	0	3	
+YKWE	4	4	0	3	action,platformer
+YKWJ	4	1	0	3	action,platformer
+YKWK	4	1	0	3	action,platformer
+YKWP	4	4	0	3	action,platformer
+YKXJ	1	1	0	2	
+YKYJ	1	1	0	2	
+YKZJ	1	1	0	2	
+YL2E	2	1	1	3	role-playing,strategy
+YL2J	2	1	1	3	role-playing,strategy
+YL2P	2	1	1	3	role-playing,strategy
+YL3E	4	4	0	2	role-playing
+YL3J	4	4	0	2	role-playing
+YL3P	4	4	0	2	role-playing
+YL4J	1	1	0	2	
+YL5J	1	1	0	3	
+YL6J	1	1	0	1	
+YL6K	1	1	0	1	
+YL7J	1	1	0	3	
+YL8E	1	1	0	1	
+YL8F	1	1	0	1	
+YL8H	1	1	0	1	
+YL8I	1	1	0	1	
+YL9J	1	1	0	3	
+YLAD	1	1	0	2	
+YLAF	1	1	0	2	
+YLAH	1	1	0	2	
+YLAI	1	1	0	2	
+YLAP	1	1	0	2	
+YLAU	1	1	0	2	
+YLBE	1	1	0	2	
+YLDE	1	1	0	5	
+YLDJ	1	1	0	5	
+YLDP	1	1	0	5	
+YLEE	1	1	0	1	
+YLEJ	1	1	0	1	
+YLEP	1	1	0	1	
+YLFP	1	1	0	1	
+YLGE	2	1	0	1	action,adventure
+YLGP	2	1	0	1	action,adventure
+YLHE	1	1	0	2	
+YLHJ	1	1	0	2	
+YLIE	1	1	0	2	
+YLIJ	1	1	0	2	
+YLIP	1	1	0	2	
+YLJE	2	1	0	1	action
+YLJP	2	1	0	1	action
+YLKE	1	1	0	2	action,platformer
+YLKJ	1	1	0	2	action,platformer
+YLKP	1	1	0	2	action,platformer
+YLLJ	1	1	0	2	
+YLNE	1	1	0	2	music
+YLNP	1	1	0	2	music
+YLPE	1	1	0	2	
+YLPJ	1	1	0	2	
+YLPP	1	1	0	2	
+YLQF	1	1	0	1	
+YLRE	1	2	0	2	educational
+YLSJ	1	1	0	1	
+YLTD	1	1	1	2	adventure,puzzle
+YLTE	1	1	1	2	adventure,puzzle
+YLTF	1	1	1	2	adventure,puzzle
+YLTH	1	1	1	2	adventure,puzzle
+YLTI	1	1	1	2	adventure,puzzle
+YLTJ	1	1	1	2	adventure,puzzle
+YLTK	1	1	1	2	adventure,puzzle
+YLTP	1	1	1	2	adventure,puzzle
+YLTS	1	1	1	2	adventure,puzzle
+YLUJ	1	1	0	5	adventure
+YLUP	1	1	0	5	adventure
+YLVJ	1	1	0	2	
+YLVK	1	1	0	2	
+YLWP	1	2	0	1	party
+YLXE	1	1	0	1	
+YLXP	1	1	0	1	
+YLYE	1	1	0	2	
+YLYP	1	1	0	2	
+YLZE	1	1	0	2	music
+YLZJ	1	1	0	2	music
+YLZK	1	1	0	2	music
+YLZP	1	1	0	2	music
+YLZX	1	1	0	2	music
+YM2E	1	1	0	1	
+YM3J	1	1	0	2	
+YM4J	1	1	0	2	
+YM6P	1	1	0	1	
+YM7E	1	1	0	2	
+YM7J	1	1	0	2	
+YM7K	1	1	0	2	
+YM7P	1	1	0	2	
+YM8J	1	1	0	2	
+YM9E	1	1	0	1	adventure,simulation
+YM9P	1	1	0	1	adventure,simulation
+YM9X	1	1	0	1	adventure,simulation
+YMAJ	1	1	0	2	
+YMDJ	1	1	0	3	
+YMEJ	1	1	0	2	
+YMFE	1	1	0	3	
+YMFP	1	1	0	3	
+YMHJ	1	1	0	3	
+YMJE	2	1	0	1	adventure
+YMJJ	2	1	0	1	adventure
+YMJP	2	1	0	1	adventure
+YMKJ	1	1	0	1	
+YMLF	1	1	0	1	
+YMME	1	1	0	1	
+YMMP	1	1	0	1	
+YMNP	2	2	0	2	action,adventure
+YMOE	1	1	0	1	
+YMOP	1	1	0	1	
+YMOX	1	1	0	1	
+YMPJ	1	1	0	5	
+YMPK	1	1	0	5	
+YMQX	2	1	0	1	simulation
+YMQY	2	1	0	1	simulation
+YMRP	1	1	0	1	action,platformer
+YMSJ	1	1	0	5	
+YMTP	2	1	0	2	simulation
+YMTX	2	1	0	2	simulation
+YMTZ	2	1	0	2	simulation
+YMUD	1	1	0	2	simulation
+YMUE	1	1	0	2	simulation
+YMUP	1	1	0	2	simulation
+YMVE	1	1	0	1	
+YMVJ	1	1	0	1	
+YMWP	1	1	0	2	
+YMXD	1	1	0	1	puzzle
+YMXE	1	1	0	1	puzzle
+YMXP	1	1	0	1	puzzle
+YMXX	1	1	0	1	puzzle
+YMYE	1	1	0	2	adventure,puzzle,strategy
+YMYP	1	1	0	5	adventure,puzzle,strategy
+YMZE	1	1	0	1	
+YN5E	1	1	0	2	
+YN9J	1	1	0	2	
+YNAJ	1	1	0	2	
+YNBJ	1	1	0	2	
+YNDE	1	1	0	1	
+YNED	1	1	0	2	
+YNGE	1	1	0	3	action
+YNGJ	1	1	0	3	action
+YNGK	1	1	0	3	action
+YNGP	1	1	0	3	action
+YNHJ	1	1	0	3	
+YNIE	4	4	0	2	action,fighting
+YNIP	4	4	0	2	action,fighting
+YNJE	1	2	0	1	action,adventure
+YNJP	1	2	0	1	action,adventure
+YNKE	1	1	0	2	action,adventure
+YNKJ	1	1	0	2	action,adventure
+YNKP	1	1	0	2	action,adventure
+YNLE	1	1	0	1	simulation
+YNLP	1	1	0	1	simulation
+YNLX	1	1	0	1	simulation
+YNLY	1	1	0	1	simulation
+YNLZ	1	1	0	1	simulation
+YNME	4	4	0	2	
+YNMJ	4	4	0	2	
+YNMP	4	4	0	2	
+YNNE	4	1	1	3	adventure,role-playing,simulation
+YNNJ	4	1	1	3	adventure,role-playing,simulation
+YNNP	4	1	1	3	adventure,role-playing,simulation
+YNOK	4	1	0	3	
+YNPE	8	8	1	2	racing
+YNPK	8	8	1	2	racing
+YNPP	8	8	1	2	racing
+YNQJ	1	1	0	2	
+YNRJ	4	1	0	2	
+YNRK	4	1	0	2	
+YNTJ	1	1	0	1	
+YNUJ	1	1	0	3	
+YNVJ	4	1	0	2	
+YNWE	1	1	0	1	adventure
+YNWP	1	1	0	1	adventure
+YNXE	2	1	1	2	action,platformer,puzzle
+YNYE	1	1	0	1	
+YNYP	1	1	0	1	
+YNZE	1	1	0	2	
+YNZJ	1	1	0	2	
+YNZP	1	1	0	2	
+YO2J	1	1	0	2	
+YO3J	1	1	0	1	
+YO4J	1	1	0	2	
+YO5J	1	1	0	3	
+YO6J	1	1	0	1	
+YO7J	1	1	0	2	
+YO8E	1	1	0	3	
+YO8P	1	1	0	3	
+YO9J	1	1	0	3	
+YOAJ	1	1	0	2	
+YOCJ	1	1	0	2	
+YODJ	1	1	0	2	
+YOEE	1	1	0	5	action,role-playing
+YOEP	1	1	0	5	action,role-playing
+YOFJ	1	1	0	3	
+YOGE	1	1	0	3	
+YOGJ	1	1	0	3	
+YOGP	1	1	0	3	
+YOHJ	2	1	0	2	
+YOJJ	1	1	0	2	
+YOKJ	1	1	0	2	
+YOLJ	1	1	0	2	
+YOMJ	1	1	0	2	
+YONJ	1	1	0	3	
+YONP	1	1	0	3	
+YOOJ	1	1	0	3	
+YOPE	1	1	0	1	
+YOQJ	1	1	0	2	
+YOSJ	1	1	0	2	
+YOTJ	1	1	0	3	
+YOUF	1	1	0	1	
+YOVE	1	1	0	1	
+YOWJ	1	1	0	2	
+YOXJ	1	1	0	3	
+YOYJ	1	1	0	2	
+YOZP	1	1	0	2	educational
+YP2E	1	1	1	5	action,adventure,role-playing
+YP2J	1	1	1	5	action,adventure,role-playing
+YP2P	1	1	1	5	action,adventure,role-playing
+YP3P	1	1	0	8	
+YP4E	1	1	0	2	
+YP4J	1	1	0	2	
+YP4P	1	1	0	2	
+YP5E	1	1	0	1	
+YP5P	1	1	0	1	
+YP5X	1	1	0	1	
+YP6P	1	1	0	1	action,simulation
+YP8E	1	1	0	1	action
+YP8P	1	1	0	1	action
+YP9E	1	1	0	3	
+YP9J	1	1	0	3	
+YPBJ	1	1	0	3	
+YPDJ	2	1	0	5	simulation
+YPDK	2	1	0	3	simulation
+YPDP	2	1	0	3	simulation
+YPEJ	1	1	0	2	
+YPFF	1	1	0	1	
+YPGE	4	1	0	2	party,sports
+YPGK	4	1	0	2	party,sports
+YPGP	4	1	0	2	party,sports
+YPHE	1	1	0	2	
+YPIE	1	1	0	3	
+YPIJ	1	1	0	3	
+YPIP	1	1	0	3	
+YPJJ	4	2	1	5	sports
+YPKJ	1	1	0	2	
+YPLD	1	1	0	1	simulation
+YPLE	1	1	0	1	simulation
+YPLP	1	1	0	1	simulation
+YPLX	1	1	0	1	simulation
+YPNE	1	1	0	1	
+YPOE	1	1	0	3	
+YPOJ	1	1	0	3	
+YPOP	1	1	0	3	
+YPPJ	1	1	0	1	
+YPQJ	1	1	0	1	
+YPRE	1	1	0	2	
+YPRP	1	1	0	2	
+YPSJ	1	1	0	2	
+YPTE	2	1	0	5	simulation
+YPTJ	2	1	0	5	simulation
+YPTP	2	1	0	5	simulation
+YPUP	1	1	0	8	
+YPVE	2	1	0	1	simulation
+YPVP	2	1	0	1	simulation
+YPXF	1	1	0	3	puzzle
+YPXI	1	1	0	3	puzzle
+YPXP	1	1	0	3	puzzle
+YPZP	1	1	0	1	simulation
+YPZX	1	1	0	1	simulation
+YPZY	1	1	0	1	simulation
+YQ2J	1	1	0	2	
+YQ3D	1	1	0	2	simulation
+YQ3E	1	1	0	2	simulation
+YQ3F	1	1	0	2	simulation
+YQ3H	1	1	0	2	simulation
+YQ3I	1	1	0	2	simulation
+YQ3P	1	1	0	2	simulation
+YQ3S	1	1	0	2	simulation
+YQ4J	1	1	0	2	
+YQ4P	1	1	0	2	
+YQ5J	1	1	0	2	
+YQ8J	1	1	0	3	
+YQAE	1	1	0	-	educational
+YQBE	1	1	0	1	
+YQBP	1	1	0	1	
+YQCD	1	1	0	1	strategy
+YQCE	1	1	0	1	strategy
+YQCP	1	1	0	1	strategy
+YQDJ	1	1	0	2	
+YQEE	2	2	0	-	educational
+YQFP	2	2	0	2	educational
+YQGE	1	1	0	-	educational
+YQHJ	1	1	0	2	
+YQIE	2	2	0	-	educational
+YQJK	4	1	0	5	
+YQKE	1	1	0	1	
+YQKP	1	1	0	1	
+YQLE	2	1	0	2	role-playing
+YQLP	2	1	0	2	role-playing
+YQMJ	1	1	0	2	
+YQNE	1	1	1	2	adventure,role-playing
+YQNJ	1	1	1	2	adventure,role-playing
+YQNP	1	1	1	2	adventure,role-playing
+YQNX	1	1	1	2	adventure,role-playing
+YQNY	1	1	1	2	adventure,role-playing
+YQOP	1	1	0	1	puzzle
+YQPE	1	1	0	2	
+YQPJ	1	1	0	2	
+YQRP	4	1	0	1	racing
+YQSP	1	2	0	2	educational
+YQUE	2	1	0	3	adventure,fighting,role-playing,strategy
+YQUJ	2	1	0	3	adventure,fighting,role-playing,strategy
+YQUP	2	1	0	3	adventure,fighting,role-playing,strategy
+YQVE	1	1	0	1	adventure,simulation
+YQVP	1	1	0	1	adventure,simulation
+YQWP	1	1	0	1	
+YQXE	1	1	0	1	
+YQXP	1	1	0	1	
+YQYJ	1	1	0	2	
+YQZJ	1	1	0	1	
+YR2P	1	1	0	3	
+YR3J	1	1	0	3	
+YR4J	1	1	0	3	
+YR5E	1	1	0	2	
+YR5P	1	1	0	2	
+YR5X	1	1	0	2	
+YR6E	1	1	0	2	simulation
+YR6P	1	1	0	2	simulation
+YR6X	1	1	0	2	simulation
+YR7J	1	1	0	2	
+YR7P	1	1	0	2	
+YR8E	1	1	0	2	
+YR8P	1	1	0	2	
+YR9E	4	1	1	2	action,platformer,role-playing
+YR9J	4	1	1	2	action,platformer,role-playing
+YR9K	4	1	1	2	action,platformer,role-playing
+YR9P	4	1	1	2	action,platformer,role-playing
+YRAE	1	1	0	1	
+YRBE	3	1	0	3	role-playing
+YRBJ	3	1	0	3	role-playing
+YRBK	3	1	0	3	role-playing
+YRCJ	1	1	0	2	action,platformer
+YRCK	1	1	0	2	action,platformer
+YRCS	1	1	0	2	action,platformer
+YRDP	1	1	0	1	racing,simulation
+YREJ	1	1	0	2	
+YRFE	4	1	0	2	simulation,sports
+YRFP	4	1	0	2	simulation,sports
+YRGJ	1	1	0	2	
+YRHJ	2	1	0	1	
+YRIE	2	1	0	2	adventure
+YRIP	2	2	0	2	adventure
+YRIX	2	2	0	2	adventure
+YRJP	1	1	0	2	educational
+YRLE	1	1	0	1	
+YRLP	1	1	0	1	
+YRME	2	1	1	3	simulation
+YRMP	2	1	1	3	simulation
+YROE	1	1	0	2	
+YROJ	1	1	0	2	
+YROK	1	1	0	2	
+YROP	1	1	0	2	
+YRQE	1	1	0	1	simulation
+YRQP	1	1	0	1	simulation
+YRRE	4	4	0	2	action,party
+YRRP	4	4	0	2	action,party
+YRTE	1	1	0	2	simulation
+YRTP	1	1	0	2	simulation
+YRTX	1	1	0	2	simulation
+YRTY	1	1	0	2	simulation
+YRUJ	1	1	0	1	
+YRVE	7	1	0	5	
+YRVJ	7	1	0	5	
+YRVP	7	1	0	5	
+YRWE	7	1	0	5	
+YRWJ	7	1	0	5	
+YRWP	7	1	0	5	
+YRXJ	1	1	0	2	
+YRYJ	2	1	0	1	
+YRZP	1	1	0	2	sports
+YS2E	1	1	0	5	simulation
+YS2J	1	1	0	5	simulation
+YS2K	1	1	0	5	simulation
+YS2P	1	1	0	5	simulation
+YS3E	1	1	0	1	
+YS3P	1	1	0	1	
+YS4J	1	1	0	2	
+YS5E	1	1	0	1	party
+YS5P	1	1	0	1	party
+YS6E	4	1	1	5	simulation,strategy
+YS6J	4	1	1	5	simulation,strategy
+YS6P	4	1	1	5	simulation,strategy
+YS7D	1	1	0	1	
+YS7E	1	1	0	1	
+YS7P	1	1	0	1	
+YS8E	2	1	0	1	action,role-playing
+YS8P	2	1	0	1	action,role-playing
+YS9J	1	1	0	3	
+YSAE	1	1	0	2	adventure
+YSAX	1	1	0	2	adventure
+YSAY	1	1	0	2	adventure
+YSBP	1	1	0	2	
+YSCD	1	1	0	1	educational
+YSCE	1	1	0	1	educational
+YSCX	1	1	0	1	educational
+YSDJ	1	1	0	5	
+YSFD	1	1	0	1	
+YSFE	1	1	0	1	
+YSFF	1	1	0	1	
+YSFI	1	1	0	1	
+YSFP	1	1	0	1	
+YSFS	1	1	0	1	
+YSHE	1	1	0	1	
+YSIE	1	1	0	-	
+YSJP	2	1	0	1	sports
+YSKJ	1	1	0	3	
+YSLE	1	1	0	5	
+YSLJ	1	1	0	5	
+YSMJ	1	1	0	3	
+YSNP	1	1	0	2	
+YSOP	1	1	0	2	
+YSPE	2	1	1	5	simulation,strategy
+YSPJ	2	1	1	5	simulation,strategy
+YSPK	2	1	1	5	simulation,strategy
+YSPP	2	1	1	5	simulation,strategy
+YSQE	1	1	0	2	educational,puzzle
+YSQP	1	1	0	2	educational,puzzle
+YSRD	1	1	0	5	educational
+YSRE	1	1	0	5	educational
+YSRF	1	1	0	5	educational
+YSRI	1	1	0	5	educational
+YSRJ	1	1	0	5	educational
+YSRP	1	1	0	5	educational
+YSRS	1	1	0	5	educational
+YSSE	4	4	0	3	action,platformer
+YSSJ	4	4	0	3	action,platformer
+YSTE	4	1	0	1	action,adventure
+YSTJ	4	1	0	1	action,adventure
+YSTK	4	1	0	1	action,adventure
+YSTP	4	1	0	1	action,adventure
+YSUJ	1	1	0	3	
+YSVJ	1	1	0	3	
+YSWE	1	1	0	1	
+YSXE	1	1	0	1	
+YSXP	1	1	0	1	
+YSYE	1	1	0	1	sports
+YSYP	1	1	0	1	sports
+YSZD	4	4	0	1	action
+YSZE	4	4	0	1	action
+YSZF	4	4	0	1	action
+YSZI	4	4	0	1	action
+YSZP	4	4	0	1	action
+YSZS	4	4	0	1	action
+YT2E	1	1	0	1	
+YT2P	1	1	0	1	
+YT3E	4	6	0	3	party,simulation
+YT3J	4	6	0	3	party,simulation
+YT3P	4	6	0	3	party,simulation
+YT4E	1	1	0	1	
+YT5P	1	1	0	2	
+YT6J	1	1	0	3	
+YT7E	1	1	0	2	
+YT7P	1	1	0	2	
+YT8E	1	1	0	2	
+YT8P	1	1	0	2	
+YT9E	4	1	1	3	sports
+YT9P	4	1	1	3	sports
+YTAX	1	1	0	1	
+YTAY	1	1	0	1	
+YTBJ	1	1	0	3	
+YTCJ	1	1	0	3	
+YTDD	1	1	0	2	
+YTEE	2	1	0	3	strategy
+YTEP	2	1	0	3	strategy
+YTFJ	1	1	0	3	
+YTGJ	1	1	0	3	
+YTHJ	1	1	0	3	
+YTIJ	1	1	0	3	
+YTJE	1	1	0	2	
+YTKJ	1	1	0	3	
+YTLE	1	1	0	2	educational,puzzle
+YTLH	1	1	0	2	educational,puzzle
+YTLP	1	1	0	2	educational,puzzle
+YTME	4	4	0	2	puzzle
+YTMJ	4	4	0	2	puzzle
+YTMP	4	4	0	2	puzzle
+YTNJ	1	1	0	3	
+YTOJ	1	1	0	2	
+YTQX	1	1	0	1	action,platformer
+YTRE	1	1	0	1	
+YTRP	1	1	0	1	
+YTSP	1	1	0	1	
+YTTJ	1	1	0	3	
+YTUJ	1	1	0	3	
+YTVE	4	1	0	3	simulation,strategy
+YTVP	4	1	0	3	simulation,strategy
+YTWJ	1	1	0	3	
+YTXJ	1	1	0	2	
+YTZE	1	1	0	1	adventure
+YTZP	1	1	0	1	adventure
+YU2J	1	1	0	5	
+YU2P	1	1	0	3	
+YU3J	1	1	0	1	
+YU3P	1	1	0	1	
+YU4J	1	1	0	3	
+YU5J	1	1	0	2	
+YU6E	1	1	0	2	
+YU6J	1	1	0	2	
+YU6P	1	1	0	2	
+YU9J	1	1	0	2	
+YUAJ	1	1	0	1	
+YUBE	1	1	0	2	
+YUBP	1	1	0	2	
+YUCD	2	2	0	2	
+YUDJ	1	1	0	5	
+YUFJ	1	1	0	2	
+YUGJ	1	1	0	3	
+YUHE	1	1	0	2	
+YUIE	2	1	0	2	sports
+YUIJ	2	1	0	2	sports
+YUIP	2	1	0	2	sports
+YUJJ	1	1	0	1	
+YUKE	1	1	0	1	adventure
+YUKP	1	1	0	1	adventure
+YUKX	1	1	0	1	adventure
+YULJ	1	1	0	2	action,adventure,strategy
+YUMJ	1	1	0	2	
+YUNJ	1	1	0	3	
+YUOJ	1	1	0	3	
+YUPJ	1	1	0	2	
+YUQJ	4	1	0	2	
+YURJ	1	1	0	3	
+YUSE	1	1	0	1	
+YUSP	1	1	0	1	
+YUTE	2	2	1	2	action,fighting
+YUTP	2	2	1	2	action,fighting
+YUUJ	1	1	0	2	
+YUVJ	1	1	0	3	
+YUWP	1	1	0	2	
+YUXE	1	1	0	3	
+YUXJ	1	1	0	3	
+YUXP	1	1	0	3	
+YUYF	1	1	0	1	
+YV2J	1	1	0	2	
+YV4E	4	1	0	3	role-playing
+YV4J	4	1	0	3	role-playing
+YV4P	4	1	0	3	role-playing
+YV5E	2	1	0	3	role-playing
+YV5J	2	1	0	3	role-playing
+YV5P	2	1	0	3	role-playing
+YV6J	1	1	0	1	
+YV7J	1	1	0	1	
+YV8J	1	1	0	1	
+YV9J	1	1	0	1	
+YVBJ	1	1	0	2	
+YVCE	2	2	0	-	educational
+YVFP	1	1	0	1	
+YVGJ	1	1	0	2	
+YVHJ	1	1	0	3	
+YVIE	1	1	0	3	adventure,role-playing
+YVIJ	1	1	0	3	adventure,role-playing
+YVIP	1	1	0	3	adventure,role-playing
+YVJE	1	1	0	1	
+YVJP	1	1	0	1	
+YVKK	1	1	0	2	simulation
+YVLJ	1	1	0	3	
+YVOJ	1	1	0	2	adventure,simulation
+YVPE	1	1	0	3	
+YVPJ	1	1	0	3	
+YVPP	1	1	0	3	
+YVRJ	1	1	0	2	
+YVSE	2	1	0	3	role-playing
+YVSJ	2	1	0	3	role-playing
+YVSK	2	1	0	3	role-playing
+YVSP	2	1	0	3	role-playing
+YVTD	1	1	0	1	
+YVTE	1	1	0	1	
+YVTP	1	1	0	1	
+YVUJ	1	1	0	5	
+YVVJ	2	2	0	1	party
+YVWJ	1	1	0	3	
+YVXJ	1	1	0	2	
+YVYJ	1	1	0	1	
+YVZJ	1	1	0	1	
+YW2E	4	1	1	5	strategy
+YW2P	4	1	1	5	strategy
+YW3E	1	1	0	1	party
+YW3J	1	1	0	1	party
+YW3P	1	1	0	1	party
+YW4E	1	1	0	3	role-playing,simulation,strategy
+YW4J	1	1	0	3	role-playing,simulation,strategy
+YW4K	1	1	0	3	role-playing,simulation,strategy
+YW4P	1	1	0	3	role-playing,simulation,strategy
+YW5P	1	1	0	1	
+YW6J	1	1	0	2	
+YW7E	1	1	0	1	
+YW8E	4	2	1	5	sports
+YW8J	4	2	1	5	sports
+YW8P	4	2	1	5	sports
+YW9K	2	1	0	1	fighting
+YW9P	2	1	0	1	fighting
+YW9X	2	1	0	1	fighting
+YWBE	1	1	0	2	simulation
+YWBP	1	1	0	2	simulation
+YWCE	2	1	0	2	action
+YWCP	2	1	0	2	action
+YWDE	1	1	0	2	simulation
+YWDP	1	1	0	2	simulation
+YWDW	1	1	0	2	simulation
+YWDX	1	1	0	2	simulation
+YWDZ	1	1	0	2	simulation
+YWEJ	1	1	0	2	
+YWFJ	1	1	0	3	
+YWGD	1	1	0	1	
+YWHP	1	1	0	1	
+YWIJ	1	1	0	2	
+YWJE	1	1	0	2	
+YWJF	1	1	0	2	
+YWJP	1	1	0	2	
+YWKE	1	1	0	2	
+YWKP	1	1	0	2	
+YWLE	2	1	0	1	action,platformer
+YWLJ	2	1	0	1	action,platformer
+YWLK	2	1	0	1	action,platformer
+YWLP	2	1	0	1	action,platformer
+YWLW	2	1	0	1	action,platformer
+YWLX	2	1	0	1	action,platformer
+YWLY	2	1	0	1	action,platformer
+YWLZ	2	1	0	1	action,platformer
+YWNF	1	1	0	1	
+YWOP	1	1	0	1	
+YWPJ	4	1	0	2	
+YWPK	4	1	0	2	
+YWQE	1	1	0	1	
+YWRE	1	1	0	1	racing
+YWRP	1	1	0	1	racing
+YWSE	1	1	0	3	
+YWTD	1	1	0	1	
+YWUJ	1	1	0	1	
+YWVJ	1	1	0	2	
+YWWJ	1	1	0	2	
+YWXP	1	1	0	2	puzzle
+YWYH	2	2	0	2	educational
+YWZE	2	1	0	1	action,music
+YWZJ	2	1	0	1	action,music
+YWZP	2	1	0	1	action,music
+YX2J	16	1	0	2	
+YX2K	16	1	0	2	
+YX7J	1	1	0	3	
+YX8E	1	1	0	1	action,adventure
+YX8P	1	1	0	1	action,adventure
+YX8X	1	1	0	1	action,adventure
+YX9J	1	1	0	3	
+YXAJ	1	1	0	3	
+YXBJ	1	1	0	3	
+YXCJ	1	1	0	3	
+YXDJ	1	1	0	3	
+YXEJ	1	1	0	3	
+YXFJ	1	1	0	3	
+YXGJ	1	1	0	3	
+YXHJ	1	1	0	3	
+YXIJ	1	1	0	3	
+YXJJ	1	1	0	5	
+YXKJ	1	1	0	5	
+YXLJ	1	1	0	5	
+YXMJ	1	1	0	3	
+YXNJ	1	1	0	3	
+YXOJ	1	1	0	5	
+YXPJ	1	1	0	3	
+YXQJ	1	1	0	3	
+YXSJ	1	1	0	3	
+YXTJ	1	1	0	3	
+YXUJ	1	1	0	3	
+YXVP	1	1	0	1	
+YXWJ	1	1	0	3	
+YXXE	2	1	0	2	action
+YXXJ	2	1	0	2	action
+YXXP	2	1	0	2	action
+YXYE	1	1	0	1	
+YY2F	1	1	0	1	
+YY3J	1	1	0	2	
+YY4J	1	1	0	3	
+YY5J	1	1	0	3	
+YY7F	1	1	0	1	
+YY8J	1	1	0	2	
+YY9J	1	1	0	2	
+YYAJ	1	1	0	3	
+YYBE	1	1	0	5	role-playing
+YYBJ	1	1	0	5	role-playing
+YYBP	1	1	0	5	role-playing
+YYCE	1	1	0	1	party
+YYCP	1	1	0	1	party
+YYEP	1	1	0	2	
+YYFF	1	1	0	1	
+YYGJ	1	1	0	2	
+YYHP	1	1	0	1	
+YYIH	1	1	0	1	
+YYJE	4	1	0	2	
+YYJJ	4	1	0	2	
+YYKE	1	1	0	2	adventure,simulation
+YYKJ	1	1	0	2	adventure,simulation
+YYLX	2	1	0	2	
+YYLZ	2	1	0	2	
+YYMJ	1	1	0	3	
+YYNJ	1	1	0	1	
+YYQJ	1	1	0	2	
+YYRE	2	1	0	1	racing
+YYRJ	2	1	0	1	racing
+YYRP	6	1	0	1	racing
+YYSJ	1	1	0	2	
+YYTE	1	1	0	2	
+YYTP	1	1	0	2	
+YYUE	1	1	0	1	strategy
+YYUP	1	1	0	1	strategy
+YYWE	1	1	0	1	
+YYWF	1	1	0	1	
+YYXF	1	1	0	1	
+YYYJ	1	1	0	3	
+YZ2J	1	1	0	2	
+YZ3J	1	1	0	2	
+YZ4J	1	1	0	1	
+YZ5J	1	1	0	2	
+YZ6J	1	1	0	2	
+YZ7J	1	1	0	1	
+YZ8J	1	1	0	2	
+YZ9J	1	1	0	2	
+YZAJ	1	1	0	2	
+YZBJ	1	1	0	2	
+YZCJ	1	1	0	2	
+YZDJ	1	1	0	2	adventure
+YZEJ	1	1	0	3	
+YZFJ	1	1	0	2	
+YZGJ	1	1	0	2	
+YZHE	1	1	0	1	
+YZHP	1	1	0	1	
+YZHX	1	1	0	1	
+YZIJ	1	1	0	2	
+YZJJ	1	1	0	2	
+YZKJ	1	1	0	3	
+YZLJ	1	1	0	1	
+YZMJ	1	1	0	2	
+YZNJ	1	1	0	2	
+YZOJ	1	1	0	2	
+YZPJ	1	1	0	2	
+YZQJ	1	1	0	5	
+YZRJ	1	1	0	2	
+YZSJ	1	1	0	2	
+YZTE	2	1	0	5	simulation
+YZTJ	2	1	0	5	simulation
+YZTK	2	1	0	5	simulation
+YZTP	2	1	0	5	simulation
+YZUJ	1	1	0	1	
+YZVJ	1	1	0	2	
+YZWJ	1	1	0	2	
+YZXE	2	2	0	2	action,platformer
+YZXJ	2	2	0	2	action,platformer
+YZXP	2	1	0	2	action,platformer
+YZYE	1	1	0	2	
+YZZJ	1	1	0	1	action,shooter
+ZBBJ	1	1	0	-	
+ZMDE	1	1	0	-	music

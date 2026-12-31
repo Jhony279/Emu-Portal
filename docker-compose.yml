@@ -1,0 +1,91 @@
+name: emu-portal
+
+services:
+  emu-portal:
+    build: .
+    image: emu-portal:local
+    container_name: emu-portal
+    restart: unless-stopped
+    depends_on:
+      - docker-socket-proxy
+    env_file: .env
+    environment:
+      DOCKER_HOST: tcp://docker-socket-proxy:2375
+      GAME_NETWORK: emu_lan
+      HOST_SNES_ROMS_PATH: "${HOST_SNES_ROMS_PATH:-/media/media/Romm/library/roms/snes}"
+      HOST_N64_ROMS_PATH: "${HOST_N64_ROMS_PATH:-/media/media/Romm/library/roms/n64}"
+      HOST_GBA_ROMS_PATH: "${HOST_GBA_ROMS_PATH:-/media/media/Romm/library/roms/gba}"
+      HOST_GB_ROMS_PATH: "${HOST_GB_ROMS_PATH:-/media/media/Romm/library/roms/gb}"
+      HOST_3DS_ROMS_PATH: "${HOST_3DS_ROMS_PATH:-/media/media/Romm/library/roms/3ds}"
+      HOST_PSX_ROMS_PATH: "${HOST_PSX_ROMS_PATH:-/media/media/Romm/library/roms/psx}"
+      HOST_WII_ROMS_PATH: "${HOST_WII_ROMS_PATH:-/media/media/Romm/library/roms/wii}"
+    ports:
+      - "${PORTAL_PORT:-8080}:8080"
+    volumes:
+      - "${HOST_DATA_PATH:?set HOST_DATA_PATH in .env}:/data"
+      - "${HOST_NDS_ROMS_PATH:?set HOST_NDS_ROMS_PATH in .env}:/roms:ro"
+      - "${HOST_SNES_ROMS_PATH:-/media/media/Romm/library/roms/snes}:/roms-snes:ro"
+      - "${HOST_N64_ROMS_PATH:-/media/media/Romm/library/roms/n64}:/roms-n64:ro"
+      - "${HOST_GBA_ROMS_PATH:-/media/media/Romm/library/roms/gba}:/roms-gba:ro"
+      - "${HOST_GB_ROMS_PATH:-/media/media/Romm/library/roms/gb}:/roms-gb:ro"
+      - "${HOST_3DS_ROMS_PATH:-/media/media/Romm/library/roms/3ds}:/roms-3ds:ro"
+      - "${HOST_PSX_ROMS_PATH:-/media/media/Romm/library/roms/psx}:/roms-psx:ro"
+      - "${HOST_WII_ROMS_PATH:-/media/media/Romm/library/roms/wii}:/roms-wii:ro"
+      # For consoles that are added in the admin panel. Each has its own folder in here.
+      - "${HOST_LIBRARY_PATH:-/media/media/Romm/library/roms}:/library:ro"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    networks:
+      - emu_lan
+      - emu_control
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    cap_add: # used once at start to hand /data to PUID:PGID and drop root
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETGID
+      - SETUID
+
+  docker-socket-proxy:
+    image: tecnativa/docker-socket-proxy:latest
+    container_name: emu-portal-docker-proxy
+    restart: unless-stopped
+    environment:
+      CONTAINERS: 1
+      NETWORKS: 1
+      IMAGES: 1
+      INFO: 1
+      POST: 1
+      AUTH: 0
+      BUILD: 0
+      COMMIT: 0
+      CONFIGS: 0
+      DISTRIBUTION: 0
+      EXEC: 0
+      GRPC: 0
+      NODES: 0
+      PLUGINS: 0
+      SECRETS: 0
+      SERVICES: 0
+      SESSION: 0
+      SWARM: 0
+      SYSTEM: 0
+      TASKS: 0
+      VOLUMES: 0
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    networks:
+      - emu_control
+
+networks:
+  # The portal and every game container. An ordinary bridge: melonDS finds LAN games
+  # by broadcast, which needs a default route.
+  emu_lan:
+    name: emu_lan
+    driver: bridge
+  # Only the portal can reach the Docker API. Game containers never join this network.
+  emu_control:
+    internal: true
